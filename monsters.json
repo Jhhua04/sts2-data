@@ -13,8 +13,8 @@
                 "name": "Ebb",
                 "intent": "Attack + Defend",
                 "damage": {
-                    "normal": 26,
-                    "ascension": 32,
+                    "normal": 22,
+                    "ascension": 26,
                     "hit_count": null
                 },
                 "block": 33,
@@ -46,8 +46,8 @@
         ],
         "damage_values": {
             "Ebb": {
-                "normal": 26,
-                "ascension": 32,
+                "normal": 22,
+                "ascension": 26,
                 "hit_count": null
             },
             "EyeLasers": {
@@ -106,6 +106,7 @@
             ],
             "description": "Ebb \u2192 Eye Lasers \u2192 Increasing Intensity \u2192 repeat"
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/aeonglass.webp",
         "beta_image_url": null
     },
@@ -155,6 +156,7 @@
             ],
             "description": "Always uses Nothing"
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/architect.webp",
         "beta_image_url": null
     },
@@ -214,6 +216,7 @@
             ],
             "description": "Always uses Killshot"
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/assassin_ruby_raider.webp",
         "beta_image_url": null
     },
@@ -320,6 +323,7 @@
             ],
             "description": "Swing 1 \u2192 Swing 2 \u2192 Big Swing \u2192 repeat"
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/axe_ruby_raider.webp",
         "beta_image_url": null
     },
@@ -328,9 +332,9 @@
         "name": "Axebot",
         "type": "Normal",
         "min_hp": 70,
-        "max_hp": 78,
-        "min_hp_ascension": 76,
-        "max_hp_ascension": 86,
+        "max_hp": null,
+        "min_hp_ascension": 80,
+        "max_hp_ascension": null,
         "moves": [
             {
                 "id": "BOOT_UP",
@@ -352,8 +356,8 @@
                 "name": "The One-Two",
                 "intent": "Attack",
                 "damage": {
-                    "normal": 9,
-                    "ascension": 10,
+                    "normal": 10,
+                    "ascension": 11,
                     "hit_count": 2
                 },
                 "block": null,
@@ -365,8 +369,8 @@
                 "name": "Hammer Uppercut",
                 "intent": "Attack + Debuff",
                 "damage": {
-                    "normal": 12,
-                    "ascension": 14,
+                    "normal": 14,
+                    "ascension": 18,
                     "hit_count": null
                 },
                 "block": null,
@@ -387,13 +391,13 @@
         ],
         "damage_values": {
             "OneTwo": {
-                "normal": 9,
-                "ascension": 10,
+                "normal": 10,
+                "ascension": 11,
                 "hit_count": 2
             },
             "HammerUppercut": {
-                "normal": 12,
-                "ascension": 14,
+                "normal": 14,
+                "ascension": 18,
                 "hit_count": null
             }
         },
@@ -407,7 +411,13 @@
                 "is_weak": false
             }
         ],
-        "innate_powers": null,
+        "innate_powers": [
+            {
+                "power_id": "STOCK",
+                "amount": 2,
+                "amount_ascension": null
+            }
+        ],
         "attack_pattern": {
             "type": "cycle",
             "initial_move": "BOOT_UP",
@@ -439,6 +449,7 @@
             ],
             "description": "Always uses Boot Up"
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/axebot.webp",
         "beta_image_url": null
     },
@@ -465,7 +476,7 @@
         "block_values": null,
         "encounters": [
             {
-                "encounter_id": "BATTLEWORN_DUMMY_EVENT_ENCOUNTER",
+                "encounter_id": "BATTLEWORN_DUMMY_EVENT_V1_ENCOUNTER",
                 "encounter_name": "Battleworn Dummy",
                 "room_type": "Monster",
                 "act": null,
@@ -494,6 +505,7 @@
             ],
             "description": ""
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/battle_friend_v1.webp",
         "beta_image_url": null
     },
@@ -520,7 +532,7 @@
         "block_values": null,
         "encounters": [
             {
-                "encounter_id": "BATTLEWORN_DUMMY_EVENT_ENCOUNTER",
+                "encounter_id": "BATTLEWORN_DUMMY_EVENT_V2_ENCOUNTER",
                 "encounter_name": "Battleworn Dummy",
                 "room_type": "Monster",
                 "act": null,
@@ -549,6 +561,7 @@
             ],
             "description": ""
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/battle_friend_v2.webp",
         "beta_image_url": null
     },
@@ -575,7 +588,7 @@
         "block_values": null,
         "encounters": [
             {
-                "encounter_id": "BATTLEWORN_DUMMY_EVENT_ENCOUNTER",
+                "encounter_id": "BATTLEWORN_DUMMY_EVENT_V3_ENCOUNTER",
                 "encounter_name": "Battleworn Dummy",
                 "room_type": "Monster",
                 "act": null,
@@ -604,6 +617,7 @@
             ],
             "description": ""
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/battle_friend_v3.webp",
         "beta_image_url": null
     },
@@ -670,6 +684,7 @@
             ],
             "description": "Always uses Bite"
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/bowlbug_egg.webp",
         "beta_image_url": null
     },
@@ -780,6 +795,7 @@
             ],
             "description": "Thrash \u2192 Buff \u2192 Thrash2 \u2192 repeat"
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/bowlbug_nectar.webp",
         "beta_image_url": null
     },
@@ -884,6 +900,7 @@
             ],
             "description": "Starts with Headbutt"
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/bowlbug_rock.webp",
         "beta_image_url": null
     },
@@ -973,6 +990,7 @@
             ],
             "description": ""
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/bowlbug_silk.webp",
         "beta_image_url": null
     },
@@ -1055,6 +1073,7 @@
             ],
             "description": "Always uses Beat"
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/brute_ruby_raider.webp",
         "beta_image_url": null
     },
@@ -1093,7 +1112,7 @@
             },
             {
                 "id": "SLEEP_MOVE_2",
-                "name": "Sleep Move 2",
+                "name": "Sleep",
                 "intent": "Sleep",
                 "damage": null,
                 "block": null,
@@ -1177,7 +1196,61 @@
             ],
             "description": "Sleep \u2192 Wake \u2192 Slashes \u2192 repeat"
         },
+        "quotes": [
+            {
+                "key": "speakLine1",
+                "move": "Sleep",
+                "text": "Your journey ends here..."
+            },
+            {
+                "key": "speakLine2",
+                "move": "Sleep",
+                "text": "Shall we begin?"
+            }
+        ],
         "image_url": "/static/images/monsters/bygone_effigy.webp",
+        "beta_image_url": null
+    },
+    {
+        "id": "BYRDINE_MONSTER",
+        "name": "Byrdine",
+        "type": "Normal",
+        "min_hp": 9999,
+        "max_hp": 9999,
+        "min_hp_ascension": null,
+        "max_hp_ascension": null,
+        "moves": [
+            {
+                "id": "NOTHING",
+                "name": "Nothing",
+                "intent": "Unknown",
+                "damage": null,
+                "block": null,
+                "heal": null,
+                "powers": null
+            }
+        ],
+        "damage_values": null,
+        "block_values": null,
+        "encounters": null,
+        "innate_powers": null,
+        "attack_pattern": {
+            "type": "cycle",
+            "initial_move": null,
+            "states": [
+                {
+                    "id": "NOTHING_MOVE",
+                    "type": "move",
+                    "move_id": "NOTHING",
+                    "must_perform_once": null,
+                    "next": "NOTHING_MOVE",
+                    "branches": null
+                }
+            ],
+            "description": ""
+        },
+        "quotes": null,
+        "image_url": "/static/images/beta/v0.114.0/monsters/byrdine_monster.webp",
         "beta_image_url": null
     },
     {
@@ -1247,14 +1320,14 @@
         ],
         "attack_pattern": {
             "type": "cycle",
-            "initial_move": null,
+            "initial_move": "SWOOP",
             "states": [
                 {
                     "id": "PECK_MOVE",
                     "type": "move",
                     "move_id": "PECK",
                     "must_perform_once": null,
-                    "next": null,
+                    "next": "SWOOP_MOVE",
                     "branches": null
                 },
                 {
@@ -1262,12 +1335,13 @@
                     "type": "move",
                     "move_id": "SWOOP",
                     "must_perform_once": null,
-                    "next": null,
+                    "next": "PECK_MOVE",
                     "branches": null
                 }
             ],
-            "description": ""
+            "description": "Swoop \u2192 Peck \u2192 repeat"
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/byrdonis.webp",
         "beta_image_url": null
     },
@@ -1309,6 +1383,7 @@
             ],
             "description": ""
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/byrdpip.webp",
         "beta_image_url": null
     },
@@ -1398,6 +1473,13 @@
             ],
             "description": "Always uses Incantation"
         },
+        "quotes": [
+            {
+                "key": "banter",
+                "move": "Incantation",
+                "text": "OUR POWER IS UNMATCHED!"
+            }
+        ],
         "image_url": "/static/images/monsters/calcified_cultist.webp",
         "beta_image_url": null
     },
@@ -1436,13 +1518,7 @@
                 },
                 "block": null,
                 "heal": null,
-                "powers": [
-                    {
-                        "power_id": "STRENGTH",
-                        "target": "self",
-                        "amount": 2
-                    }
-                ]
+                "powers": null
             },
             {
                 "id": "STUN",
@@ -1584,6 +1660,7 @@
             ],
             "description": "Stamp \u2192 Plow \u2192 repeat"
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/ceremonial_beast.webp",
         "beta_image_url": null
     },
@@ -1673,6 +1750,7 @@
             ],
             "description": ""
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/chomper.webp",
         "beta_image_url": null
     },
@@ -1794,6 +1872,7 @@
             ],
             "description": ""
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/corpse_slug.webp",
         "beta_image_url": null
     },
@@ -1870,6 +1949,7 @@
             ],
             "description": ""
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/crossbow_ruby_raider.webp",
         "beta_image_url": null
     },
@@ -2052,6 +2132,7 @@
             ],
             "description": "Thrash \u2192 Enlarging Strike \u2192 Bug Sting \u2192 Adapt \u2192 Guarded Strike \u2192 repeat"
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/crusher.webp",
         "beta_image_url": null
     },
@@ -2100,7 +2181,7 @@
             },
             {
                 "id": "REPEATER_BLAST_MOVE_2",
-                "name": "Repeater Blast Move 2",
+                "name": "Repeater Blast",
                 "intent": "Attack + Buff",
                 "damage": {
                     "normal": 7,
@@ -2204,8 +2285,9 @@
                     "branches": null
                 }
             ],
-            "description": "Charge Up \u2192 Repeater Blast \u2192 Repeater Blast Move 2 \u2192 Expel \u2192 repeat"
+            "description": "Charge Up \u2192 Repeater Blast \u2192 Repeater Blast \u2192 Expel \u2192 repeat"
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/cubex_construct.webp",
         "beta_image_url": null
     },
@@ -2288,6 +2370,13 @@
             ],
             "description": "Always uses Incantation"
         },
+        "quotes": [
+            {
+                "key": "banter",
+                "move": "Incantation",
+                "text": "CAW!\nCAAAW"
+            }
+        ],
         "image_url": "/static/images/monsters/damp_cultist.webp",
         "beta_image_url": null
     },
@@ -2451,6 +2540,7 @@
             ],
             "description": ""
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/decimillipede.webp",
         "beta_image_url": null
     },
@@ -2470,7 +2560,13 @@
                 "damage": null,
                 "block": null,
                 "heal": null,
-                "powers": null
+                "powers": [
+                    {
+                        "power_id": "RITUAL",
+                        "target": "self",
+                        "amount": 9
+                    }
+                ]
             },
             {
                 "id": "SAVAGE",
@@ -2527,6 +2623,13 @@
             ],
             "description": "Always uses Forbidden Incantation"
         },
+        "quotes": [
+            {
+                "key": "banter",
+                "move": "Forbidden Incantation",
+                "text": "CAAAAW!!"
+            }
+        ],
         "image_url": "/static/images/monsters/devoted_sculptor.webp",
         "beta_image_url": null
     },
@@ -2536,7 +2639,7 @@
         "type": "Elite",
         "min_hp": 145,
         "max_hp": null,
-        "min_hp_ascension": 155,
+        "min_hp_ascension": 165,
         "max_hp_ascension": null,
         "moves": [
             {
@@ -2548,6 +2651,11 @@
                 "heal": null,
                 "powers": [
                     {
+                        "power_id": "STRENGTH",
+                        "target": "self",
+                        "amount": 2
+                    },
+                    {
                         "power_id": "PERSONAL_HIVE",
                         "target": "self",
                         "amount": 1
@@ -2556,11 +2664,6 @@
                         "power_id": "STRENGTH",
                         "target": "self",
                         "amount": 1
-                    },
-                    {
-                        "power_id": "STRENGTH",
-                        "target": "self",
-                        "amount": 2
                     }
                 ]
             },
@@ -2651,6 +2754,7 @@
             ],
             "description": "Always uses Beeeees!"
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/entomancer.webp",
         "beta_image_url": null
     },
@@ -2660,8 +2764,8 @@
         "type": "Normal",
         "min_hp": 24,
         "max_hp": 28,
-        "min_hp_ascension": 25,
-        "max_hp_ascension": 29,
+        "min_hp_ascension": 26,
+        "max_hp_ascension": 30,
         "moves": [
             {
                 "id": "SKITTER",
@@ -2832,6 +2936,7 @@
             ],
             "description": "then random: Skitter (no repeat), Mandibles (no repeat); then conditional: Skitter (if in first slot) / Mandibles (if in second slot) / Enrage (if in third slot) / Rand (if in fourth slot)"
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/exoskeleton.webp",
         "beta_image_url": null
     },
@@ -2887,6 +2992,7 @@
             ],
             "description": "Always uses Distract"
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/eye_with_teeth.webp",
         "beta_image_url": null
     },
@@ -3035,6 +3141,7 @@
             ],
             "description": "then random: Fabricate, Fabricating Strike; then conditional: Rand (if can fabricate) / Disintegrate (if cannot fabricate)"
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/fabricator.webp",
         "beta_image_url": null
     },
@@ -3067,7 +3174,7 @@
                 "damage": {
                     "normal": 2,
                     "ascension": null,
-                    "hit_count": null
+                    "hit_count": 8
                 },
                 "block": null,
                 "heal": null,
@@ -3191,6 +3298,33 @@
             ],
             "description": "Starts with Swipe"
         },
+        "quotes": [
+            {
+                "key": "speakLine1",
+                "move": "Enrage",
+                "text": "Oh, you'll pay alright..."
+            },
+            {
+                "key": "speakLine2",
+                "move": "Enrage",
+                "text": "You'll be sleeping with the fyshes!"
+            },
+            {
+                "key": "speakLine1",
+                "move": "Spew Coins",
+                "text": "KA-CHING!"
+            },
+            {
+                "key": "speakLine1",
+                "move": "Swipe",
+                "text": "Put 'em up!"
+            },
+            {
+                "key": "speakLine1",
+                "move": "Throw Relic",
+                "text": "You want it? Take it!"
+            }
+        ],
         "image_url": "/static/images/monsters/fake_merchant.webp",
         "beta_image_url": null
     },
@@ -3257,6 +3391,13 @@
             ],
             "description": "Always uses Wake Up"
         },
+        "quotes": [
+            {
+                "key": "banter",
+                "move": "Flee",
+                "text": "I'm outta here!"
+            }
+        ],
         "image_url": "/static/images/monsters/fat_gremlin.webp",
         "beta_image_url": null
     },
@@ -3381,6 +3522,7 @@
             ],
             "description": "Starts with Ram"
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/flail_knight.webp",
         "beta_image_url": null
     },
@@ -3522,6 +3664,7 @@
             ],
             "description": ""
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/flyconid.webp",
         "beta_image_url": null
     },
@@ -3678,8 +3821,9 @@
                     ]
                 }
             ],
-            "description": "Starts with Illusory Spores, then random: Swipe Random (no repeat, 40%), Headbutt (no repeat, 60%)"
+            "description": "Opens with Illusory Spores. Every turn after that it picks Swipe Random 40 percent of the time or Headbutt 60 percent of the time. An attack never repeats back to back."
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/fogmog.webp",
         "beta_image_url": null
     },
@@ -3819,6 +3963,7 @@
             ],
             "description": "Starts with Latch"
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/fossil_stalker.webp",
         "beta_image_url": null
     },
@@ -3988,6 +4133,7 @@
             ],
             "description": "Starts: Tongue Lash \u2192 Strike Down Evil \u2192 For the Queen; then conditional: Tongue Lash (if HasBeetleCharged || CurrentHp >= MaxHp / 2) / Beetle Charge (if !HasBeetleCharged && CurrentHp < MaxHp / 2)"
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/frog_knight.webp",
         "beta_image_url": null
     },
@@ -4098,6 +4244,7 @@
             ],
             "description": "Always uses First Acid Goop"
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/fuzzy_wurm_crawler.webp",
         "beta_image_url": null
     },
@@ -4163,6 +4310,7 @@
             ],
             "description": "Always uses Explode"
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/gas_bomb.webp",
         "beta_image_url": null
     },
@@ -4258,7 +4406,7 @@
             {
                 "power_id": "GALVANIC",
                 "amount": 6,
-                "amount_ascension": null
+                "amount_ascension": 8
             }
         ],
         "attack_pattern": {
@@ -4292,6 +4440,7 @@
             ],
             "description": "Shocking Slap \u2192 Channel Lightning \u2192 Galvanic Burst \u2192 repeat"
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/orb_head.webp",
         "beta_image_url": null
     },
@@ -4421,6 +4570,18 @@
             ],
             "description": "Gimme \u2192 Double Smash \u2192 Hehe \u2192 repeat"
         },
+        "quotes": [
+            {
+                "key": "banter",
+                "move": "Gimme",
+                "text": "Money!\nMoney!"
+            },
+            {
+                "key": "banter",
+                "move": "Gimme Blitz",
+                "text": "Wha - this one's got no money!"
+            }
+        ],
         "image_url": "/static/images/monsters/gremlin_merc.webp",
         "beta_image_url": null
     },
@@ -4462,6 +4623,7 @@
             ],
             "description": "Always uses Guard"
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/guardbot.webp",
         "beta_image_url": null
     },
@@ -4564,12 +4726,13 @@
                     "type": "move",
                     "move_id": "HAUNT",
                     "must_perform_once": null,
-                    "next": null,
+                    "next": "SWIPE_MOVE",
                     "branches": null
                 }
             ],
-            "description": "Always uses Haunt"
+            "description": "Haunt \u2192 Swipe \u2192 Stomp \u2192 repeat"
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/haunted_ship.webp",
         "beta_image_url": null
     },
@@ -4694,6 +4857,7 @@
             ],
             "description": "Starts with Tenderizing Goop"
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/hunter_killer.webp",
         "beta_image_url": null
     },
@@ -4720,15 +4884,15 @@
                 "powers": null
             },
             {
-                "id": "RADIATE",
-                "name": "Radiate",
-                "intent": "Attack + Defend",
+                "id": "JAB_MOVE_2",
+                "name": "Jab",
+                "intent": "Attack",
                 "damage": {
-                    "normal": 11,
-                    "ascension": 13,
+                    "normal": 15,
+                    "ascension": 17,
                     "hit_count": null
                 },
-                "block": 11,
+                "block": null,
                 "heal": null,
                 "powers": null
             },
@@ -4748,15 +4912,20 @@
             {
                 "id": "PULSATE",
                 "name": "Pulsate",
-                "intent": "Attack + Buff + Defend",
+                "intent": "Attack + Debuff + Buff",
                 "damage": {
                     "normal": 8,
                     "ascension": 10,
                     "hit_count": null
                 },
-                "block": 20,
+                "block": null,
                 "heal": null,
                 "powers": [
+                    {
+                        "power_id": "VULNERABLE",
+                        "target": "player",
+                        "amount": 1
+                    },
                     {
                         "power_id": "VITAL_SPARK",
                         "target": "self",
@@ -4774,11 +4943,6 @@
             "Pulsate": {
                 "normal": 8,
                 "ascension": 10,
-                "hit_count": null
-            },
-            "Radiate": {
-                "normal": 11,
-                "ascension": 13,
                 "hit_count": null
             },
             "Whirlwind": {
@@ -4813,13 +4977,13 @@
                     "type": "move",
                     "move_id": "JAB",
                     "must_perform_once": null,
-                    "next": "RADIATE_MOVE",
+                    "next": "JAB_MOVE_2",
                     "branches": null
                 },
                 {
-                    "id": "RADIATE_MOVE",
+                    "id": "JAB_MOVE_2",
                     "type": "move",
-                    "move_id": "RADIATE",
+                    "move_id": "JAB_MOVE_2",
                     "must_perform_once": null,
                     "next": "WHIRLWIND_MOVE",
                     "branches": null
@@ -4841,8 +5005,9 @@
                     "branches": null
                 }
             ],
-            "description": "Jab \u2192 Radiate \u2192 Whirlwind \u2192 Pulsate \u2192 repeat"
+            "description": "Jab \u2192 Jab \u2192 Whirlwind \u2192 Pulsate \u2192 repeat"
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/infested_prism.webp",
         "beta_image_url": null
     },
@@ -5014,6 +5179,7 @@
             ],
             "description": "Starts: Whirlwind \u2192 Jab; then random: Jab, Whirlwind (no repeat); then random: Piercing Gaze (no repeat), Whirlwind (no repeat)"
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/inklet.webp",
         "beta_image_url": null
     },
@@ -5099,7 +5265,7 @@
         ],
         "attack_pattern": {
             "type": "cycle",
-            "initial_move": "POWER_DANCE",
+            "initial_move": null,
             "states": [
                 {
                     "id": "QUICK_SLASH_MOVE",
@@ -5126,8 +5292,9 @@
                     "branches": null
                 }
             ],
-            "description": "Power Dance \u2192 Quick Slash \u2192 Boomerang \u2192 repeat"
+            "description": ""
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/kin_follower.webp",
         "beta_image_url": null
     },
@@ -5274,6 +5441,18 @@
             ],
             "description": "Orb of Frailty \u2192 Orb of Weakness \u2192 Soul Beam \u2192 Dark Ritual \u2192 repeat"
         },
+        "quotes": [
+            {
+                "key": "followersDeathLine",
+                "move": null,
+                "text": "It cannot be!"
+            },
+            {
+                "key": "speakLine1",
+                "move": "Dark Ritual",
+                "text": "Ka Quaww!!"
+            }
+        ],
         "image_url": "/static/images/monsters/kin_priest.webp",
         "beta_image_url": null
     },
@@ -5431,6 +5610,18 @@
             ],
             "description": "Starts: Curse of Knowledge \u2192 Slap \u2192 Knowledge Overwhelming \u2192 Ponder; then conditional: Curse of Knowledge (if curse of knowledge counter < 3) / Slap (if curse of knowledge counter >= 3)"
         },
+        "quotes": [
+            {
+                "key": "doneLine",
+                "move": "Curse of Knowledge",
+                "text": "It is done."
+            },
+            {
+                "key": "startLine",
+                "move": "Curse of Knowledge",
+                "text": "Make your choice."
+            }
+        ],
         "image_url": "/static/images/monsters/knowledge_demon.webp",
         "beta_image_url": null
     },
@@ -5601,6 +5792,7 @@
             ],
             "description": "Starts with Sleep"
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/lagavulin_matriarch.webp",
         "beta_image_url": null
     },
@@ -5677,14 +5869,14 @@
         "innate_powers": null,
         "attack_pattern": {
             "type": "cycle",
-            "initial_move": null,
+            "initial_move": "STICKY_SHOT",
             "states": [
                 {
                     "id": "CLUMP_SHOT",
                     "type": "move",
                     "move_id": "CLUMP_SHOT",
                     "must_perform_once": null,
-                    "next": null,
+                    "next": "STICKY_SHOT",
                     "branches": null
                 },
                 {
@@ -5692,12 +5884,13 @@
                     "type": "move",
                     "move_id": "STICKY_SHOT",
                     "must_perform_once": null,
-                    "next": null,
+                    "next": "CLUMP_SHOT",
                     "branches": null
                 }
             ],
-            "description": ""
+            "description": "Sticky Shot \u2192 Clump Shot \u2192 repeat"
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/leaf_slime_m.webp",
         "beta_image_url": null
     },
@@ -5804,6 +5997,7 @@
             ],
             "description": ""
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/leaf_slime_s.webp",
         "beta_image_url": null
     },
@@ -5921,6 +6115,7 @@
             ],
             "description": "Advanced Gas \u2192 Bloat \u2192 Super Gas Blast \u2192 repeat"
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/living_smog.webp",
         "beta_image_url": null
     },
@@ -6041,6 +6236,7 @@
             ],
             "description": "Starts with Shield Slam; then conditional: Shield Slam (if has allies) / Smash (if no allies)"
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/living_shield.webp",
         "beta_image_url": null
     },
@@ -6161,6 +6357,7 @@
             ],
             "description": "Always uses Web Cannon"
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/louse_progenitor.webp",
         "beta_image_url": null
     },
@@ -6306,6 +6503,7 @@
             ],
             "description": "Power Shield \u2192 Dampen \u2192 Ram \u2192 Prep \u2192 Magic Bomb \u2192 repeat"
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/magi_knight.webp",
         "beta_image_url": null
     },
@@ -6452,6 +6650,7 @@
             ],
             "description": "Starts with Claw; then random: Rip and Tear (no repeat), Roar (once), Claw (no repeat)"
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/mawler.webp",
         "beta_image_url": null
     },
@@ -6480,8 +6679,12 @@
             {
                 "id": "FLAMETHROWER",
                 "name": "Flamethrower",
-                "intent": "Status",
-                "damage": null,
+                "intent": "Attack + Status",
+                "damage": {
+                    "normal": 8,
+                    "ascension": 12,
+                    "hit_count": null
+                },
                 "block": null,
                 "heal": null,
                 "powers": null
@@ -6519,6 +6722,11 @@
             "Charge": {
                 "normal": 25,
                 "ascension": 30,
+                "hit_count": null
+            },
+            "Flamethrower": {
+                "normal": 8,
+                "ascension": 12,
                 "hit_count": null
             },
             "HeavyCleave": {
@@ -6585,6 +6793,18 @@
             ],
             "description": "Charge \u2192 Flamethrower \u2192 Windup \u2192 Heavy Cleave \u2192 repeat"
         },
+        "quotes": [
+            {
+                "key": "dialogue",
+                "move": null,
+                "text": "Shields are down!"
+            },
+            {
+                "key": "dialogue",
+                "move": null,
+                "text": "Shield is back online!"
+            }
+        ],
         "image_url": "/static/images/monsters/mecha_knight.webp",
         "beta_image_url": null
     },
@@ -6716,6 +6936,7 @@
             ],
             "description": "then conditional: Toxic Cornucopia (if in first slot) / Suck (if in second slot)"
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/myte.webp",
         "beta_image_url": null
     },
@@ -6861,6 +7082,7 @@
             ],
             "description": "then conditional: Butt (if alone) / Hiss (if not in front) / Slice (if in front)"
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/nibbit.webp",
         "beta_image_url": null
     },
@@ -6902,6 +7124,7 @@
             ],
             "description": "Always uses Noise"
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/noisebot.webp",
         "beta_image_url": null
     },
@@ -6943,6 +7166,7 @@
             ],
             "description": ""
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/osty.webp",
         "beta_image_url": null
     },
@@ -7103,6 +7327,7 @@
             ],
             "description": "Starts: Lay Eggs \u2192 Smash \u2192 Tenderizer; then conditional: Lay Eggs (if can lay) / Nutritional Paste (if cannot lay)"
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/ovicopter.webp",
         "beta_image_url": null
     },
@@ -7243,6 +7468,7 @@
             ],
             "description": "Magistrate Scrutiny \u2192 Peck Assault \u2192 Judicial Flight \u2192 Verdict \u2192 repeat"
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/owl_magistrate.webp",
         "beta_image_url": null
     },
@@ -7284,8 +7510,9 @@
             ],
             "description": ""
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/paels_legion.webp",
-        "beta_image_url": "/static/images/monsters/beta/paels_legion.webp"
+        "beta_image_url": "/static/images/monsters/beta/paels_legion.png"
     },
     {
         "id": "PARAFRIGHT",
@@ -7349,6 +7576,7 @@
             ],
             "description": "Always uses Slam"
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/parafright.webp",
         "beta_image_url": null
     },
@@ -7526,6 +7754,7 @@
             ],
             "description": "then conditional: Flail (if in first slot) / Bite (if in second slot) / Lash (if in third slot) / Enlarge (if in fourth slot)"
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/phantasmal_gardener.webp",
         "beta_image_url": null
     },
@@ -7616,6 +7845,7 @@
             ],
             "description": "Starts: Infect \u2192 Lash"
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/phrog_parasite.webp",
         "beta_image_url": null
     },
@@ -7744,6 +7974,7 @@
             ],
             "description": ""
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/punch_construct.webp",
         "beta_image_url": null
     },
@@ -7793,6 +8024,36 @@
                         "power_id": "VULNERABLE",
                         "target": "player",
                         "amount": 99
+                    }
+                ]
+            },
+            {
+                "id": "DREAD_INITIAL",
+                "name": "Dread Initial",
+                "intent": "Debuff",
+                "damage": null,
+                "block": null,
+                "heal": null,
+                "powers": [
+                    {
+                        "power_id": "FRAIL",
+                        "target": "player",
+                        "amount": 99
+                    },
+                    {
+                        "power_id": "WEAK",
+                        "target": "player",
+                        "amount": 99
+                    },
+                    {
+                        "power_id": "VULNERABLE",
+                        "target": "player",
+                        "amount": 99
+                    },
+                    {
+                        "power_id": "CHAINS_OF_BINDING",
+                        "target": "player",
+                        "amount": 3
                     }
                 ]
             },
@@ -7872,7 +8133,7 @@
         "innate_powers": null,
         "attack_pattern": {
             "type": "conditional",
-            "initial_move": "PUPPET_STRINGS",
+            "initial_move": null,
             "states": [
                 {
                     "id": "PUPPET_STRINGS_MOVE",
@@ -7886,6 +8147,14 @@
                     "id": "YOU_ARE_MINE_MOVE",
                     "type": "move",
                     "move_id": "YOU_ARE_MINE",
+                    "must_perform_once": null,
+                    "next": "YOURE_MINE_NOW_BRANCH",
+                    "branches": null
+                },
+                {
+                    "id": "DREAD_INITIAL_MOVE",
+                    "type": "move",
+                    "move_id": "DREAD_INITIAL",
                     "must_perform_once": null,
                     "next": "YOURE_MINE_NOW_BRANCH",
                     "branches": null
@@ -7969,8 +8238,20 @@
                     ]
                 }
             ],
-            "description": "Starts: Puppet Strings \u2192 You Are Mine; then conditional: Burn Bright for Me (if does not have amalgam died) / Off with Your Head (if has amalgam died); then conditional: Burn Bright for Me (if does not have amalgam died) / Off with Your Head (if has amalgam died)"
+            "description": ""
         },
+        "quotes": [
+            {
+                "key": "amalgamDeathSpeakLine",
+                "move": null,
+                "text": "..."
+            },
+            {
+                "key": "banter",
+                "move": null,
+                "text": "You are mine!"
+            }
+        ],
         "image_url": "/static/images/monsters/queen.webp",
         "beta_image_url": null
     },
@@ -7984,8 +8265,8 @@
         "max_hp_ascension": null,
         "moves": [
             {
-                "id": "TARGETING_RETICLE",
-                "name": "Targeting Reticle",
+                "id": "CALCULATING",
+                "name": "Calculating",
                 "intent": "Attack",
                 "damage": {
                     "normal": 3,
@@ -7997,8 +8278,21 @@
                 "powers": null
             },
             {
-                "id": "PRECISION_BEAM",
-                "name": "Precision Beam",
+                "id": "PRECISE_SMASH",
+                "name": "Precise Smash",
+                "intent": "Attack",
+                "damage": {
+                    "normal": 18,
+                    "ascension": 20,
+                    "hit_count": null
+                },
+                "block": null,
+                "heal": null,
+                "powers": null
+            },
+            {
+                "id": "PRECISE_SMASH_MOVE_2",
+                "name": "Precise Smash",
                 "intent": "Attack",
                 "damage": {
                     "normal": 18,
@@ -8025,8 +8319,8 @@
                 ]
             },
             {
-                "id": "LASER",
-                "name": "Laser",
+                "id": "ROCKET_CLAW",
+                "name": "Rocket Claw",
                 "intent": "Attack",
                 "damage": {
                     "normal": 31,
@@ -8048,17 +8342,17 @@
             }
         ],
         "damage_values": {
-            "TargetingReticle": {
+            "Calculating": {
                 "normal": 3,
                 "ascension": 4,
                 "hit_count": null
             },
-            "PrecisionBeam": {
+            "PreciseSmash": {
                 "normal": 18,
                 "ascension": 20,
                 "hit_count": null
             },
-            "Laser": {
+            "RocketClaw": {
                 "normal": 31,
                 "ascension": 35,
                 "hit_count": null
@@ -8088,22 +8382,30 @@
         ],
         "attack_pattern": {
             "type": "cycle",
-            "initial_move": "TARGETING_RETICLE",
+            "initial_move": "CALCULATING",
             "states": [
                 {
-                    "id": "TARGETING_RETICLE_MOVE",
+                    "id": "CALCULATING_MOVE",
                     "type": "move",
-                    "move_id": "TARGETING_RETICLE",
+                    "move_id": "CALCULATING",
                     "must_perform_once": null,
-                    "next": "PRECISION_BEAM_MOVE",
+                    "next": "PRECISE_SMASH_MOVE",
                     "branches": null
                 },
                 {
-                    "id": "PRECISION_BEAM_MOVE",
+                    "id": "PRECISE_SMASH_MOVE",
                     "type": "move",
-                    "move_id": "PRECISION_BEAM",
+                    "move_id": "PRECISE_SMASH",
                     "must_perform_once": null,
                     "next": "CHARGE_UP_MOVE",
+                    "branches": null
+                },
+                {
+                    "id": "PRECISE_SMASH_MOVE_2",
+                    "type": "move",
+                    "move_id": "PRECISE_SMASH_MOVE_2",
+                    "must_perform_once": null,
+                    "next": null,
                     "branches": null
                 },
                 {
@@ -8111,13 +8413,13 @@
                     "type": "move",
                     "move_id": "CHARGE_UP",
                     "must_perform_once": null,
-                    "next": "LASER_MOVE",
+                    "next": "ROCKET_CLAW_MOVE",
                     "branches": null
                 },
                 {
-                    "id": "LASER_MOVE",
+                    "id": "ROCKET_CLAW_MOVE",
                     "type": "move",
-                    "move_id": "LASER",
+                    "move_id": "ROCKET_CLAW",
                     "must_perform_once": null,
                     "next": "RECHARGE_MOVE",
                     "branches": null
@@ -8127,12 +8429,13 @@
                     "type": "move",
                     "move_id": "RECHARGE",
                     "must_perform_once": null,
-                    "next": "TARGETING_RETICLE_MOVE",
+                    "next": "CALCULATING_MOVE",
                     "branches": null
                 }
             ],
-            "description": "Targeting Reticle \u2192 Precision Beam \u2192 Charge Up \u2192 Laser \u2192 Recharge \u2192 repeat"
+            "description": "Calculating \u2192 Precise Smash \u2192 Charge Up \u2192 Rocket Claw \u2192 Recharge \u2192 repeat"
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/rocket.webp",
         "beta_image_url": null
     },
@@ -8262,6 +8565,7 @@
             ],
             "description": ""
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/scroll_of_biting.webp",
         "beta_image_url": null
     },
@@ -8377,6 +8681,7 @@
             ],
             "description": "Sea Kick \u2192 Spinning Kick \u2192 Bubble Burp \u2192 repeat"
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/seapunk.webp",
         "beta_image_url": null
     },
@@ -8459,6 +8764,7 @@
             ],
             "description": ""
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/sewer_clam.webp",
         "beta_image_url": null
     },
@@ -8568,6 +8874,7 @@
             ],
             "description": "Shrinker \u2192 Chomp \u2192 Stomp \u2192 repeat"
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/shrinker_beetle.webp",
         "beta_image_url": null
     },
@@ -8595,7 +8902,7 @@
             },
             {
                 "id": "ZOOM_MOVE_2",
-                "name": "Zoom Move 2",
+                "name": "Zoom",
                 "intent": "Attack",
                 "damage": {
                     "normal": 14,
@@ -8710,8 +9017,9 @@
                     "branches": null
                 }
             ],
-            "description": "Zoom \u2192 Zoom Move 2 \u2192 Inertia \u2192 Piercing Stabs \u2192 repeat"
+            "description": "Zoom \u2192 Zoom \u2192 Inertia \u2192 Piercing Stabs \u2192 repeat"
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/skulkling_colomy.webp",
         "beta_image_url": null
     },
@@ -8842,6 +9150,7 @@
             ],
             "description": "Always uses Vomit Ichor"
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/slimed_berserker.webp",
         "beta_image_url": null
     },
@@ -8966,6 +9275,7 @@
             ],
             "description": "Starts with Constrict"
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/slithering_strangler.webp",
         "beta_image_url": null
     },
@@ -9105,6 +9415,7 @@
             ],
             "description": "Starts with Oil Spray"
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/sludge_spinner.webp",
         "beta_image_url": null
     },
@@ -9206,6 +9517,7 @@
             ],
             "description": "Starts with Snore"
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/slumbering_beetle.webp",
         "beta_image_url": null
     },
@@ -9278,6 +9590,7 @@
             ],
             "description": "Always uses Energy Orb"
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/snapping_jaxfruit.webp",
         "beta_image_url": null
     },
@@ -9354,6 +9667,7 @@
             ],
             "description": "Always uses Wake Up"
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/sneaky_gremlin.webp",
         "beta_image_url": null
     },
@@ -9381,7 +9695,7 @@
                 "intent": "Attack",
                 "damage": {
                     "normal": 16,
-                    "ascension": 17,
+                    "ascension": 18,
                     "hit_count": null
                 },
                 "block": null,
@@ -9439,7 +9753,7 @@
         "damage_values": {
             "DeGas": {
                 "normal": 16,
-                "ascension": 17,
+                "ascension": 18,
                 "hit_count": null
             },
             "Scream": {
@@ -9511,6 +9825,7 @@
             ],
             "description": "Beckon \u2192 De-Gas \u2192 Gaze \u2192 Fade \u2192 Scream \u2192 repeat"
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/soul_fysh.webp",
         "beta_image_url": null
     },
@@ -9671,6 +9986,7 @@
             ],
             "description": "Starts with Soul Burn; then random: Soul Burn (no repeat), Maelstrom (no repeat), Drain Life (no repeat)"
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/soul_nexus.webp",
         "beta_image_url": null
     },
@@ -9787,6 +10103,7 @@
             ],
             "description": "Starts: Hex \u2192 Soul Slash"
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/spectral_knight.webp",
         "beta_image_url": null
     },
@@ -9895,6 +10212,7 @@
             ],
             "description": "Protruding Spikes \u2192 Spike Explosion \u2192 Tongue Lash \u2192 repeat"
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/spiny_toad.webp",
         "beta_image_url": null
     },
@@ -9952,6 +10270,7 @@
             ],
             "description": "Always uses Stab"
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/stabbot.webp",
         "beta_image_url": null
     },
@@ -10089,6 +10408,7 @@
             ],
             "description": "Crash \u2192 Thrash \u2192 repeat"
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/terror_eel.webp",
         "beta_image_url": null
     },
@@ -10343,6 +10663,7 @@
             ],
             "description": "Starts: Bite \u2192 Skull Bash; then conditional: Multi-Claw (if respawns < 2) / Lacerate (if respawns >= 2)"
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/test_subject.webp",
         "beta_image_url": null
     },
@@ -10458,7 +10779,8 @@
             ],
             "description": "Smash \u2192 Beam \u2192 Barrage \u2192 repeat"
         },
-        "image_url": "/static/images/monsters/the_adversary_placeholder.webp",
+        "quotes": null,
+        "image_url": "/static/images/beta/v0.114.0/monsters/the_adversary_placeholder.webp",
         "beta_image_url": null
     },
     {
@@ -10573,7 +10895,8 @@
             ],
             "description": "Crash \u2192 Flame Beam \u2192 Barrage \u2192 repeat"
         },
-        "image_url": "/static/images/monsters/the_adversary_placeholder.webp",
+        "quotes": null,
+        "image_url": "/static/images/beta/v0.114.0/monsters/the_adversary_placeholder.webp",
         "beta_image_url": null
     },
     {
@@ -10688,7 +11011,8 @@
             ],
             "description": "Bash \u2192 Flame Beam \u2192 Barrage \u2192 repeat"
         },
-        "image_url": "/static/images/monsters/the_adversary_placeholder.webp",
+        "quotes": null,
+        "image_url": "/static/images/beta/v0.114.0/monsters/the_adversary_placeholder.webp",
         "beta_image_url": null
     },
     {
@@ -10766,6 +11090,7 @@
             ],
             "description": "Always uses Miasma"
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/the_forgotten.webp",
         "beta_image_url": null
     },
@@ -10802,7 +11127,7 @@
             },
             {
                 "id": "THRASH_MOVE_2",
-                "name": "Thrash Move 2",
+                "name": "Thrash",
                 "intent": "Attack",
                 "damage": {
                     "normal": 8,
@@ -10910,8 +11235,9 @@
                     "branches": null
                 }
             ],
-            "description": "Liquify Ground \u2192 Thrash \u2192 Lunging Bite \u2192 Salivate \u2192 Thrash Move 2 \u2192 repeat"
+            "description": "Liquify Ground \u2192 Thrash \u2192 Lunging Bite \u2192 Salivate \u2192 Thrash \u2192 repeat"
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/the_insatiable.webp",
         "beta_image_url": null
     },
@@ -11000,6 +11326,7 @@
             ],
             "description": "Always uses Debilitating Smog"
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/the_lost.webp",
         "beta_image_url": null
     },
@@ -11135,6 +11462,7 @@
             ],
             "description": "Starts with Illusion"
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/the_obscura.webp",
         "beta_image_url": null
     },
@@ -11292,6 +11620,7 @@
             ],
             "description": "Thievery \u2192 Flutter \u2192 Hat Trick \u2192 Nab \u2192 Escape \u2192 repeat"
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/thieving_hopper.webp",
         "beta_image_url": null
     },
@@ -11423,6 +11752,7 @@
             ],
             "description": "then conditional: Whirl (if not in front) / Spiken (if in front)"
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/toadpole.webp",
         "beta_image_url": null
     },
@@ -11436,12 +11766,12 @@
         "max_hp_ascension": null,
         "moves": [
             {
-                "id": "TACKLE",
-                "name": "Tackle",
+                "id": "STRONG_TACKLE",
+                "name": "Strong Tackle",
                 "intent": "Attack",
                 "damage": {
-                    "normal": 18,
-                    "ascension": 19,
+                    "normal": 26,
+                    "ascension": 32,
                     "hit_count": null
                 },
                 "block": null,
@@ -11453,8 +11783,8 @@
                 "name": "Tackle 2",
                 "intent": "Attack",
                 "damage": {
-                    "normal": 18,
-                    "ascension": 19,
+                    "normal": 26,
+                    "ascension": 32,
                     "hit_count": null
                 },
                 "block": null,
@@ -11480,7 +11810,7 @@
                 "intent": "Attack",
                 "damage": {
                     "normal": 14,
-                    "ascension": 15,
+                    "ascension": 16,
                     "hit_count": null
                 },
                 "block": null,
@@ -11493,7 +11823,7 @@
                 "intent": "Attack",
                 "damage": {
                     "normal": 14,
-                    "ascension": 15,
+                    "ascension": 16,
                     "hit_count": null
                 },
                 "block": null,
@@ -11502,14 +11832,19 @@
             }
         ],
         "damage_values": {
+            "StrongTackle": {
+                "normal": 26,
+                "ascension": 32,
+                "hit_count": null
+            },
             "Tackle": {
                 "normal": 18,
-                "ascension": 19,
+                "ascension": 22,
                 "hit_count": null
             },
             "WeakTackle": {
                 "normal": 14,
-                "ascension": 15,
+                "ascension": 16,
                 "hit_count": null
             },
             "SoulBeam": {
@@ -11537,12 +11872,12 @@
         ],
         "attack_pattern": {
             "type": "cycle",
-            "initial_move": "TACKLE",
+            "initial_move": "STRONG_TACKLE",
             "states": [
                 {
-                    "id": "TACKLE_MOVE",
+                    "id": "STRONG_TACKLE_MOVE",
                     "type": "move",
-                    "move_id": "TACKLE",
+                    "move_id": "STRONG_TACKLE",
                     "must_perform_once": null,
                     "next": "TACKLE_2_MOVE",
                     "branches": null
@@ -11580,8 +11915,9 @@
                     "branches": null
                 }
             ],
-            "description": "Tackle \u2192 Tackle 2 \u2192 Beam \u2192 Tackle 3 \u2192 Tackle 4 \u2192 repeat"
+            "description": "Strong Tackle \u2192 Tackle 2 \u2192 Beam \u2192 Tackle 3 \u2192 Tackle 4 \u2192 repeat"
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/amalgam.webp",
         "beta_image_url": null
     },
@@ -11658,6 +11994,7 @@
             ],
             "description": "Always uses Hatch"
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/tough_egg.webp",
         "beta_image_url": null
     },
@@ -11740,6 +12077,7 @@
             ],
             "description": "Always uses Track"
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/tracker_ruby_raider.webp",
         "beta_image_url": null
     },
@@ -11781,12 +12119,12 @@
                 ]
             },
             {
-                "id": "BELOW",
-                "name": "Attack from Below",
+                "id": "FROM_BELOW",
+                "name": "From Below",
                 "intent": "Attack",
                 "damage": {
-                    "normal": 23,
-                    "ascension": 26,
+                    "normal": 24,
+                    "ascension": 28,
                     "hit_count": null
                 },
                 "block": null,
@@ -11809,9 +12147,9 @@
                 "ascension": 15,
                 "hit_count": null
             },
-            "Below": {
-                "normal": 23,
-                "ascension": 26,
+            "FromBelow": {
+                "normal": 24,
+                "ascension": 28,
                 "hit_count": null
             }
         },
@@ -11850,15 +12188,15 @@
                     "type": "move",
                     "move_id": "BURROW",
                     "must_perform_once": null,
-                    "next": "BELOW_MOVE",
+                    "next": "FROM_BELOW_MOVE",
                     "branches": null
                 },
                 {
-                    "id": "BELOW_MOVE",
+                    "id": "FROM_BELOW_MOVE",
                     "type": "move",
-                    "move_id": "BELOW",
+                    "move_id": "FROM_BELOW",
                     "must_perform_once": null,
-                    "next": "BELOW_MOVE",
+                    "next": "FROM_BELOW_MOVE",
                     "branches": null
                 },
                 {
@@ -11870,8 +12208,9 @@
                     "branches": null
                 }
             ],
-            "description": "Bite \u2192 Burrow \u2192 Attack from Below \u2192 repeat"
+            "description": "Bite \u2192 Burrow \u2192 From Below \u2192 repeat"
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/tunneler.webp",
         "beta_image_url": null
     },
@@ -11899,7 +12238,7 @@
             },
             {
                 "id": "UNLOAD_MOVE_2",
-                "name": "Unload Move 2",
+                "name": "Unload!",
                 "intent": "Attack",
                 "damage": {
                     "normal": 3,
@@ -11973,8 +12312,9 @@
                     "branches": null
                 }
             ],
-            "description": "Unload! \u2192 Unload Move 2 \u2192 Reload \u2192 repeat"
+            "description": "Unload! \u2192 Unload! \u2192 Reload \u2192 repeat"
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/turret_operator.webp",
         "beta_image_url": null
     },
@@ -12088,6 +12428,7 @@
             ],
             "description": "Starts with Sticky Shot"
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/twig_slime_m.webp",
         "beta_image_url": null
     },
@@ -12161,6 +12502,7 @@
             ],
             "description": "Always uses Tackle"
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/twig_slime_s.webp",
         "beta_image_url": null
     },
@@ -12302,6 +12644,7 @@
             ],
             "description": ""
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/two_tailed_rat.webp",
         "beta_image_url": null
     },
@@ -12360,13 +12703,7 @@
                 "damage": null,
                 "block": null,
                 "heal": null,
-                "powers": [
-                    {
-                        "power_id": "STRENGTH",
-                        "target": "self",
-                        "amount": 2
-                    }
-                ]
+                "powers": null
             }
         ],
         "damage_values": {
@@ -12442,6 +12779,7 @@
             ],
             "description": "Ink Blot \u2192 Inky Lance \u2192 Dismember \u2192 Prepare \u2192 repeat"
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/vantom.webp",
         "beta_image_url": null
     },
@@ -12559,6 +12897,7 @@
             ],
             "description": "Swipe \u2192 Grasping Vines \u2192 Chomp \u2192 repeat"
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/vine_shambler.webp",
         "beta_image_url": null
     },
@@ -12602,11 +12941,6 @@
                         "power_id": "WEAK",
                         "target": "player",
                         "amount": 1
-                    },
-                    {
-                        "power_id": "STEAM_ERUPTION",
-                        "target": "self",
-                        "amount": 3
                     }
                 ]
             },
@@ -12621,13 +12955,7 @@
                 },
                 "block": null,
                 "heal": null,
-                "powers": [
-                    {
-                        "power_id": "STEAM_ERUPTION",
-                        "target": "self",
-                        "amount": 3
-                    }
-                ]
+                "powers": null
             },
             {
                 "id": "SIPHON",
@@ -12636,13 +12964,7 @@
                 "damage": null,
                 "block": null,
                 "heal": null,
-                "powers": [
-                    {
-                        "power_id": "STEAM_ERUPTION",
-                        "target": "self",
-                        "amount": 3
-                    }
-                ]
+                "powers": null
             },
             {
                 "id": "PRESSURE_GUN",
@@ -12651,13 +12973,7 @@
                 "damage": null,
                 "block": null,
                 "heal": null,
-                "powers": [
-                    {
-                        "power_id": "STEAM_ERUPTION",
-                        "target": "self",
-                        "amount": 3
-                    }
-                ]
+                "powers": null
             },
             {
                 "id": "PRESSURE_UP",
@@ -12670,13 +12986,7 @@
                 },
                 "block": null,
                 "heal": null,
-                "powers": [
-                    {
-                        "power_id": "STEAM_ERUPTION",
-                        "target": "self",
-                        "amount": 3
-                    }
-                ]
+                "powers": null
             },
             {
                 "id": "ABOUT_TO_BLOW",
@@ -12801,6 +13111,7 @@
             ],
             "description": "Pressurize \u2192 Stomp \u2192 Ram \u2192 Siphon \u2192 Pressure Gun \u2192 Pressure Up \u2192 repeat"
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/waterfall_giant.webp",
         "beta_image_url": null
     },
@@ -12944,7 +13255,50 @@
             ],
             "description": ""
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/wriggler.webp",
+        "beta_image_url": null
+    },
+    {
+        "id": "WUPPY",
+        "name": "Wuppy",
+        "type": "Normal",
+        "min_hp": 50,
+        "max_hp": 50,
+        "min_hp_ascension": null,
+        "max_hp_ascension": null,
+        "moves": [
+            {
+                "id": "NOTHING",
+                "name": "Nothing",
+                "intent": "Unknown",
+                "damage": null,
+                "block": null,
+                "heal": null,
+                "powers": null
+            }
+        ],
+        "damage_values": null,
+        "block_values": null,
+        "encounters": null,
+        "innate_powers": null,
+        "attack_pattern": {
+            "type": "cycle",
+            "initial_move": null,
+            "states": [
+                {
+                    "id": "NOTHING_MOVE",
+                    "type": "move",
+                    "move_id": "NOTHING",
+                    "must_perform_once": null,
+                    "next": "NOTHING_MOVE",
+                    "branches": null
+                }
+            ],
+            "description": ""
+        },
+        "quotes": null,
+        "image_url": "/static/images/beta/v0.114.0/monsters/wuppy.webp",
         "beta_image_url": null
     },
     {
@@ -13001,6 +13355,7 @@
             ],
             "description": "Always uses Zap"
         },
+        "quotes": null,
         "image_url": "/static/images/monsters/zapbot.webp",
         "beta_image_url": null
     },
@@ -13112,6 +13467,7 @@
         ],
         "innate_powers": null,
         "attack_pattern": null,
+        "quotes": null,
         "image_url": "/static/images/monsters/decimillipede_segment_back.png",
         "beta_image_url": null
     },
@@ -13223,6 +13579,7 @@
         ],
         "innate_powers": null,
         "attack_pattern": null,
+        "quotes": null,
         "image_url": "/static/images/monsters/decimillipede_segment_front.png",
         "beta_image_url": null
     },
@@ -13334,6 +13691,7 @@
         ],
         "innate_powers": null,
         "attack_pattern": null,
+        "quotes": null,
         "image_url": "/static/images/monsters/decimillipede_segment_middle.png",
         "beta_image_url": null
     },
@@ -13412,6 +13770,7 @@
         ],
         "innate_powers": null,
         "attack_pattern": null,
+        "quotes": null,
         "image_url": "/static/images/monsters/flail_knight.png",
         "beta_image_url": null
     }

@@ -18,6 +18,8 @@ _CLASS_MAP = {
     "WATCHER": "Watcher",
     "REGENT": "Regent",
     "NECROBINDER": "Necrobinder",
+    "FOOL": "Fool",
+    "THE_FOOL": "Fool",
 }
 
 def _clean_class(raw: str) -> str:

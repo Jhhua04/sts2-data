@@ -5,7 +5,7 @@ _relics_json = get_json.get_json("relics.json", "relics", ["id", "name", "descri
 
 _RELIC_BY_ID = {r["id"]: r for r in _relics_json}
 
-_SEAGLASS_IDS = {"RELIC.SILENT", "RELIC.NECROBINDER", "RELIC.IRONCLAD", "RELIC.REGENT", "RELIC.DEFECT"}
+_SEAGLASS_IDS = {"RELIC.SILENT", "RELIC.NECROBINDER", "RELIC.IRONCLAD", "RELIC.REGENT", "RELIC.DEFECT", "RELIC.FOOL"}
 
 relics = {}
 mp_relics = {}

@@ -160,7 +160,8 @@ def build_enemy_grid_html(rows, mode: str) -> str:
 
 _CHAR_COLORS = {
     "Ironclad": "#D62000", "Silent": "#5EBD00", "Defect": "#3EB3ED",
-    "Regent": "#E36600", "Necrobinder": "#CD4EED", "Colorless": "#A3A3A3",
+    "Regent": "#E36600", "Necrobinder": "#CD4EED", "Fool": "#F0C808",
+    "Colorless": "#A3A3A3",
 }
 _TYPE_COLORS = {
     "Attack": "#ff8172", "Skill": "#70fa70", "Power": "#798dff",

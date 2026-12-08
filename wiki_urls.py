@@ -36,6 +36,7 @@ odd_relic_names = {
     "Chosen Cheese" : "The Chosen Cheese",
     "Charons Ashes" : "Charon's Ashes",
     "Philosophers Stone" : "Philosopher's Stone",
+    "Conductors Baton": "Conductor's Baton",
 }
 gif_cards = ["Mad Science"]\
 
@@ -72,5 +73,7 @@ def wiki_relic_image_url(relic_name: str) -> str:
         relic_name
         )
     # print(relic_name)
-    image_url = _RELICS_BY_NAME.get(relic_name).get("image_url")
-    return f"https://spire-codex.com{image_url}"
+    relic_entry = _RELICS_BY_NAME.get(relic_name)
+    if not relic_entry or not relic_entry.get("image_url"):
+        return ""
+    return f"https://spire-codex.com{relic_entry['image_url']}"

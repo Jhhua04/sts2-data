@@ -13,27 +13,27 @@
             "min": 191,
             "max": 259
         },
-        "image_url": "/static/images/relics/akabeko.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/akabeko.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 40
+        "compendium_order": 43
     },
     {
         "id": "ALCHEMICAL_COFFER",
         "name": "Alchemical Coffer",
-        "description": "Upon pickup, gain [blue]4[/blue] potion slots filled with random potions.",
-        "description_raw": "Upon pickup, gain [blue]{PotionSlots}[/blue] potion slots filled with random potions.",
+        "description": "Upon pickup, gain [blue]4[/blue] potion slots filled with random [gold]Potions[/gold].",
+        "description_raw": "Upon pickup, gain [blue]{PotionSlots}[/blue] potion slots filled with random [gold]Potions[/gold].",
         "flavor": "[red]Details for this relic will be revealed in the future...[/red]",
         "rarity": "Ancient Relic",
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/alchemical_coffer.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/alchemical_coffer.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 160
+        "compendium_order": 169
     },
     {
         "id": "AMETHYST_AUBERGINE",
@@ -45,11 +45,11 @@
         "rarity_key": "Common",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/amethyst_aubergine.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/amethyst_aubergine.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 10
+        "compendium_order": 12
     },
     {
         "id": "ANCHOR",
@@ -65,11 +65,11 @@
             "min": 149,
             "max": 201
         },
-        "image_url": "/static/images/relics/anchor.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/anchor.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 11
+        "compendium_order": 13
     },
     {
         "id": "FAKE_ANCHOR",
@@ -85,11 +85,11 @@
             "min": 42,
             "max": 57
         },
-        "image_url": "/static/images/relics/fake_anchor.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/fake_anchor.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 260
+        "compendium_order": 271
     },
     {
         "id": "ARCANE_SCROLL",
@@ -101,11 +101,11 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/arcane_scroll.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/arcane_scroll.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 161
+        "compendium_order": 170
     },
     {
         "id": "ARCHAIC_TOOTH",
@@ -117,11 +117,11 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/archaic_tooth.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/archaic_tooth.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 162
+        "compendium_order": 171
     },
     {
         "id": "ART_OF_WAR",
@@ -137,11 +137,11 @@
             "min": 234,
             "max": 316
         },
-        "image_url": "/static/images/relics/art_of_war.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/art_of_war.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 80
+        "compendium_order": 85
     },
     {
         "id": "ASTROLABE",
@@ -153,11 +153,11 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/astrolabe.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/astrolabe.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 163
+        "compendium_order": 172
     },
     {
         "id": "BAG_OF_MARBLES",
@@ -173,11 +173,11 @@
             "min": 149,
             "max": 201
         },
-        "image_url": "/static/images/relics/bag_of_marbles.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/bag_of_marbles.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 12
+        "compendium_order": 14
     },
     {
         "id": "BAG_OF_PREPARATION",
@@ -193,11 +193,43 @@
             "min": 149,
             "max": 201
         },
-        "image_url": "/static/images/relics/bag_of_preparation.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/bag_of_preparation.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 13
+        "compendium_order": 15
+    },
+    {
+        "id": "BATH_ROBES",
+        "name": "Bath Robes",
+        "description": "At the start of the next [gold]Boss[/gold] combat, heal all of your HP.",
+        "description_raw": "At the start of the next [gold]Boss[/gold] combat, heal all of your HP.",
+        "flavor": "[red]Details for this relic will be revealed in the future...[/red]",
+        "rarity": "Event Relic",
+        "rarity_key": "Event",
+        "pool": "shared",
+        "merchant_price": null,
+        "image_url": "/static/images/beta/v0.114.0/relics/bath_robes.webp",
+        "image_variants": null,
+        "name_variants": null,
+        "notes": null,
+        "compendium_order": 272
+    },
+    {
+        "id": "BATH_TOWEL",
+        "name": "Bath Towel",
+        "description": "At the start of each combat, heal [green]8[/green] HP.",
+        "description_raw": "At the start of each combat, heal [green]{Heal}[/green] HP.",
+        "flavor": "[red]Details for this relic will be revealed in the future...[/red]",
+        "rarity": "Event Relic",
+        "rarity_key": "Event",
+        "pool": "shared",
+        "merchant_price": null,
+        "image_url": "/static/images/beta/v0.114.0/relics/bath_towel.webp",
+        "image_variants": null,
+        "name_variants": null,
+        "notes": null,
+        "compendium_order": 273
     },
     {
         "id": "BEATING_REMNANT",
@@ -213,27 +245,27 @@
             "min": 234,
             "max": 316
         },
-        "image_url": "/static/images/relics/beating_remnant.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/beating_remnant.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 81
+        "compendium_order": 86
     },
     {
         "id": "BEAUTIFUL_BRACELET",
         "name": "Beautiful Bracelet",
-        "description": "Upon pickup, choose [blue]3[/blue] cards in your [gold]Deck[/gold]. [gold]Enchant[/gold] them with [purple]Swift[/purple] [blue]3[/blue].",
-        "description_raw": "Upon pickup, choose [blue]{Cards}[/blue] {Cards:plural:card|cards} in your [gold]Deck[/gold]. [gold]Enchant[/gold] them with [purple]Swift[/purple] [blue]3[/blue].",
+        "description": "Upon pickup, [gold]Enchant[/gold] [blue]4[/blue] random cards in your [gold]Deck[/gold] with [purple]Swift[/purple] [blue]2[/blue].",
+        "description_raw": "Upon pickup, [gold]Enchant[/gold] [blue]{Cards}[/blue] random {Cards:plural:card|cards} in your [gold]Deck[/gold] with [purple]Swift[/purple] [blue]2[/blue].",
         "flavor": "[red]Details for this relic will be revealed in the future...[/red]",
         "rarity": "Ancient Relic",
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/beautiful_bracelet.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/beautiful_bracelet.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 164
+        "compendium_order": 173
     },
     {
         "id": "BELLOWS",
@@ -249,17 +281,17 @@
             "min": 234,
             "max": 316
         },
-        "image_url": "/static/images/relics/bellows.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/bellows.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 82
+        "compendium_order": 87
     },
     {
         "id": "BELT_BUCKLE",
         "name": "Belt Buckle",
-        "description": "While you have no potions, you have [blue]2[/blue] additional [gold]Dexterity[/gold].",
-        "description_raw": "While you have no potions, you have [blue]{DexterityPower}[/blue] additional [gold]Dexterity[/gold].",
+        "description": "While you have no [gold]Potions[/gold], you have [blue]2[/blue] additional [gold]Dexterity[/gold].",
+        "description_raw": "While you have no [gold]Potions[/gold], you have [blue]{DexterityPower}[/blue] additional [gold]Dexterity[/gold].",
         "flavor": "[red]Details for this relic will be revealed in the future...[/red]",
         "rarity": "Shop Relic",
         "rarity_key": "Shop",
@@ -269,11 +301,11 @@
             "min": 170,
             "max": 230
         },
-        "image_url": "/static/images/relics/belt_buckle.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/belt_buckle.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 130
+        "compendium_order": 138
     },
     {
         "id": "BIG_HAT",
@@ -289,11 +321,11 @@
             "min": 234,
             "max": 316
         },
-        "image_url": "/static/images/relics/big_hat.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/big_hat.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 83
+        "compendium_order": 88
     },
     {
         "id": "BIG_MUSHROOM",
@@ -305,11 +337,11 @@
         "rarity_key": "Event",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/big_mushroom.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/big_mushroom.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 261
+        "compendium_order": 274
     },
     {
         "id": "BIIIG_HUG",
@@ -321,11 +353,11 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/biiig_hug.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/biiig_hug.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 165
+        "compendium_order": 174
     },
     {
         "id": "BING_BONG",
@@ -337,11 +369,31 @@
         "rarity_key": "Event",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/bing_bong.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/bing_bong.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 262
+        "compendium_order": 275
+    },
+    {
+        "id": "BIZARRE_LAMP",
+        "name": "Bizarre Lamp",
+        "description": "At the start of each combat, add a [gold]Joy[/gold] and a [gold]Sadness[/gold] into your [gold]Hand[/gold].",
+        "description_raw": "At the start of each combat, add a [gold]Joy[/gold] and a [gold]Sadness[/gold] into your [gold]Hand[/gold].",
+        "flavor": "PLACEHOLDER",
+        "rarity": "Shop Relic",
+        "rarity_key": "Shop",
+        "pool": "fool",
+        "merchant_price": {
+            "base": 200,
+            "min": 170,
+            "max": 230
+        },
+        "image_url": "/static/images/beta/v0.114.0/relics/bizarre_lamp.webp",
+        "image_variants": null,
+        "name_variants": null,
+        "notes": null,
+        "compendium_order": 139
     },
     {
         "id": "BLACK_BLOOD",
@@ -353,7 +405,7 @@
         "rarity_key": "Starter",
         "pool": "ironclad",
         "merchant_price": null,
-        "image_url": "/static/images/relics/black_blood.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/black_blood.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
@@ -369,11 +421,11 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/black_star.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/black_star.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 166
+        "compendium_order": 175
     },
     {
         "id": "BLESSED_ANTLER",
@@ -385,11 +437,11 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/blessed_antler.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/blessed_antler.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 167
+        "compendium_order": 176
     },
     {
         "id": "BLOOD_VIAL",
@@ -405,11 +457,11 @@
             "min": 149,
             "max": 201
         },
-        "image_url": "/static/images/relics/blood_vial.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/blood_vial.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 14
+        "compendium_order": 16
     },
     {
         "id": "FAKE_BLOOD_VIAL",
@@ -425,11 +477,11 @@
             "min": 42,
             "max": 57
         },
-        "image_url": "/static/images/relics/fake_blood_vial.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/fake_blood_vial.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 263
+        "compendium_order": 276
     },
     {
         "id": "BLOOD_SOAKED_ROSE",
@@ -441,11 +493,11 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/blood_soaked_rose.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/blood_soaked_rose.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 168
+        "compendium_order": 177
     },
     {
         "id": "BONE_FLUTE",
@@ -461,11 +513,11 @@
             "min": 149,
             "max": 201
         },
-        "image_url": "/static/images/relics/bone_flute.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/bone_flute.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 15
+        "compendium_order": 17
     },
     {
         "id": "BONE_TEA",
@@ -477,11 +529,11 @@
         "rarity_key": "Event",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/bone_tea.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/bone_tea.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 264
+        "compendium_order": 277
     },
     {
         "id": "BOOK_REPAIR_KNIFE",
@@ -497,11 +549,11 @@
             "min": 191,
             "max": 259
         },
-        "image_url": "/static/images/relics/book_repair_knife.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/book_repair_knife.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 41
+        "compendium_order": 44
     },
     {
         "id": "BOOK_OF_FIVE_RINGS",
@@ -517,11 +569,11 @@
             "min": 149,
             "max": 201
         },
-        "image_url": "/static/images/relics/book_of_five_rings.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/book_of_five_rings.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 16
+        "compendium_order": 18
     },
     {
         "id": "BOOKMARK",
@@ -537,11 +589,11 @@
             "min": 234,
             "max": 316
         },
-        "image_url": "/static/images/relics/bookmark.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/bookmark.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 84
+        "compendium_order": 89
     },
     {
         "id": "BOOMING_CONCH",
@@ -553,11 +605,11 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/booming_conch.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/booming_conch.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 169
+        "compendium_order": 178
     },
     {
         "id": "BOUND_PHYLACTERY",
@@ -569,7 +621,7 @@
         "rarity_key": "Starter",
         "pool": "necrobinder",
         "merchant_price": null,
-        "image_url": "/static/images/relics/bound_phylactery.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/bound_phylactery.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
@@ -585,11 +637,11 @@
         "rarity_key": "Uncommon",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/bowler_hat.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/bowler_hat.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 42
+        "compendium_order": 45
     },
     {
         "id": "BREAD",
@@ -605,27 +657,27 @@
             "min": 170,
             "max": 230
         },
-        "image_url": "/static/images/relics/bread.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/bread.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 131
+        "compendium_order": 140
     },
     {
         "id": "BRILLIANT_SCARF",
         "name": "Brilliant Scarf",
-        "description": "The [blue]5th[/blue] card you play from your hand each turn is free.",
-        "description_raw": "The [blue]5th[/blue] card you play from your hand each turn is free.",
+        "description": "The [blue]6th[/blue] card you play from your hand each turn is free.",
+        "description_raw": "The [blue]6th[/blue] card you play from your hand each turn is free.",
         "flavor": "[red]Details for this relic will be revealed in the future...[/red]",
         "rarity": "Ancient Relic",
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/brilliant_scarf.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/brilliant_scarf.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 170
+        "compendium_order": 179
     },
     {
         "id": "BRIMSTONE",
@@ -641,11 +693,11 @@
             "min": 170,
             "max": 230
         },
-        "image_url": "/static/images/relics/brimstone.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/brimstone.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 132
+        "compendium_order": 141
     },
     {
         "id": "BRONZE_SCALES",
@@ -661,11 +713,11 @@
             "min": 149,
             "max": 201
         },
-        "image_url": "/static/images/relics/bronze_scales.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/bronze_scales.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 17
+        "compendium_order": 19
     },
     {
         "id": "BURNING_BLOOD",
@@ -677,7 +729,7 @@
         "rarity_key": "Starter",
         "pool": "ironclad",
         "merchant_price": null,
-        "image_url": "/static/images/relics/burning_blood.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/burning_blood.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
@@ -697,27 +749,43 @@
             "min": 170,
             "max": 230
         },
-        "image_url": "/static/images/relics/burning_sticks.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/burning_sticks.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 133
+        "compendium_order": 142
     },
     {
-        "id": "BYRDPIP",
-        "name": "Byrdpip",
-        "description": "Upon pickup, gain the card [gold]Byrd Swoop[/gold]. A [gold]Byrdpip[/gold] will accompany you in battles.",
-        "description_raw": "Upon pickup, gain the card [gold]Byrd Swoop[/gold]. A [gold]Byrdpip[/gold] will accompany you in battles.",
+        "id": "BYRDINE",
+        "name": "Byrdine",
+        "description": "Upon pickup, [gold]Transform[/gold] [gold]Byrd Swoop[/gold] into [gold]God Byrd[/gold]. A [gold]Byrdine[/gold] will accompany you in battles.",
+        "description_raw": "Upon pickup, [gold]Transform[/gold] [gold]Byrd Swoop[/gold] into [gold]God Byrd[/gold]. A [gold]Byrdine[/gold] will accompany you in battles.",
         "flavor": "[red]Details for this relic will be revealed in the future...[/red]",
         "rarity": "Event Relic",
         "rarity_key": "Event",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/byrdpip.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/byrdine.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 265
+        "compendium_order": 278
+    },
+    {
+        "id": "BYRDPIP",
+        "name": "Byrdpip",
+        "description": "Upon pickup, gain the card [gold]Byrd Swoop[/gold]. A [gold]Byrdpip[/gold] will accompany you in battles. Once you play [gold]Byrd Swoop[/gold] [blue]6[/blue] times, you can evolve [gold]Byrdpip[/gold] at a [gold]Rest Site[/gold].",
+        "description_raw": "Upon pickup, gain the card [gold]Byrd Swoop[/gold]. A [gold]Byrdpip[/gold] will accompany you in battles. Once you play [gold]Byrd Swoop[/gold] [blue]{Repeat}[/blue] {Repeat:plural:time|times}, you can evolve [gold]Byrdpip[/gold] at a [gold]Rest Site[/gold].",
+        "flavor": "[red]Details for this relic will be revealed in the future...[/red]",
+        "rarity": "Event Relic",
+        "rarity_key": "Event",
+        "pool": "shared",
+        "merchant_price": null,
+        "image_url": "/static/images/beta/v0.114.0/relics/byrdpip.webp",
+        "image_variants": null,
+        "name_variants": null,
+        "notes": null,
+        "compendium_order": 279
     },
     {
         "id": "CALLING_BELL",
@@ -729,11 +797,11 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/calling_bell.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/calling_bell.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 171
+        "compendium_order": 180
     },
     {
         "id": "CANDELABRA",
@@ -749,11 +817,11 @@
             "min": 191,
             "max": 259
         },
-        "image_url": "/static/images/relics/candelabra.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/candelabra.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 43
+        "compendium_order": 46
     },
     {
         "id": "CAPTAINS_WHEEL",
@@ -769,17 +837,17 @@
             "min": 234,
             "max": 316
         },
-        "image_url": "/static/images/relics/captains_wheel.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/captains_wheel.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 85
+        "compendium_order": 90
     },
     {
         "id": "CAULDRON",
         "name": "Cauldron",
-        "description": "Upon pickup, brews [blue]5[/blue] random potions.",
-        "description_raw": "Upon pickup, brews [blue]{Potions}[/blue] random {Potions:plural:potion|potions}.",
+        "description": "Upon pickup, brews [blue]5[/blue] random [gold]Potions[/gold].",
+        "description_raw": "Upon pickup, brews [blue]{Potions}[/blue] random [gold]{Potions:plural:Potion|Potions}[/gold].",
         "flavor": "[red]Details for this relic will be revealed in the future...[/red]",
         "rarity": "Shop Relic",
         "rarity_key": "Shop",
@@ -789,11 +857,11 @@
             "min": 170,
             "max": 230
         },
-        "image_url": "/static/images/relics/cauldron.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/cauldron.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 134
+        "compendium_order": 143
     },
     {
         "id": "CENTENNIAL_PUZZLE",
@@ -809,11 +877,11 @@
             "min": 149,
             "max": 201
         },
-        "image_url": "/static/images/relics/centennial_puzzle.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/centennial_puzzle.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 18
+        "compendium_order": 20
     },
     {
         "id": "CHANDELIER",
@@ -829,11 +897,11 @@
             "min": 234,
             "max": 316
         },
-        "image_url": "/static/images/relics/chandelier.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/chandelier.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 86
+        "compendium_order": 91
     },
     {
         "id": "CHARONS_ASHES",
@@ -849,11 +917,11 @@
             "min": 234,
             "max": 316
         },
-        "image_url": "/static/images/relics/charons_ashes.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/charons_ashes.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 87
+        "compendium_order": 92
     },
     {
         "id": "CHEMICAL_X",
@@ -869,11 +937,11 @@
             "min": 170,
             "max": 230
         },
-        "image_url": "/static/images/relics/chemical_x.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/chemical_x.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 135
+        "compendium_order": 144
     },
     {
         "id": "CHOICES_PARADOX",
@@ -885,11 +953,11 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/choices_paradox.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/choices_paradox.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 172
+        "compendium_order": 181
     },
     {
         "id": "CIRCLET",
@@ -901,11 +969,11 @@
         "rarity_key": "None",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/circlet.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/circlet.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 295
+        "compendium_order": 314
     },
     {
         "id": "CLAWS",
@@ -917,11 +985,11 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/claws.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/claws.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 173
+        "compendium_order": 182
     },
     {
         "id": "CLOAK_CLASP",
@@ -937,11 +1005,31 @@
             "min": 234,
             "max": 316
         },
-        "image_url": "/static/images/relics/cloak_clasp.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/cloak_clasp.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 88
+        "compendium_order": 93
+    },
+    {
+        "id": "CONDUCTORS_BATON",
+        "name": "Conductor's Baton",
+        "description": "When you gain every [gold]Melody[/gold], receive [blue]25%[/blue] less attack damage until your next turn.",
+        "description_raw": "When you gain every [gold]Melody[/gold], receive [blue]25%[/blue] less attack damage until your next turn.",
+        "flavor": "PLACEHOLDER",
+        "rarity": "Rare Relic",
+        "rarity_key": "Rare",
+        "pool": "fool",
+        "merchant_price": {
+            "base": 275,
+            "min": 234,
+            "max": 316
+        },
+        "image_url": "/static/images/beta/v0.114.0/relics/conductors_baton.webp",
+        "image_variants": null,
+        "name_variants": null,
+        "notes": null,
+        "compendium_order": 94
     },
     {
         "id": "CRACKED_CORE",
@@ -953,7 +1041,7 @@
         "rarity_key": "Starter",
         "pool": "defect",
         "merchant_price": null,
-        "image_url": "/static/images/relics/cracked_core.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/cracked_core.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
@@ -969,11 +1057,11 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/crossbow.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/crossbow.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 174
+        "compendium_order": 183
     },
     {
         "id": "CURSED_PEARL",
@@ -985,11 +1073,11 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/cursed_pearl.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/cursed_pearl.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 175
+        "compendium_order": 184
     },
     {
         "id": "DARKSTONE_PERIAPT",
@@ -1001,11 +1089,11 @@
         "rarity_key": "Event",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/darkstone_periapt.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/darkstone_periapt.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 266
+        "compendium_order": 280
     },
     {
         "id": "DATA_DISK",
@@ -1021,11 +1109,11 @@
             "min": 149,
             "max": 201
         },
-        "image_url": "/static/images/relics/data_disk.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/data_disk.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 19
+        "compendium_order": 21
     },
     {
         "id": "DAUGHTER_OF_THE_WIND",
@@ -1037,27 +1125,27 @@
         "rarity_key": "Event",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/daughter_of_the_wind.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/daughter_of_the_wind.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 267
+        "compendium_order": 281
     },
     {
         "id": "DELICATE_FROND",
         "name": "Delicate Frond",
-        "description": "At the start of each combat, fill all empty potion slots with random potions.",
-        "description_raw": "At the start of each combat, fill all empty potion slots with random potions.",
+        "description": "At the start of each combat, fill all empty potion slots with random [gold]Potions[/gold].",
+        "description_raw": "At the start of each combat, fill all empty potion slots with random [gold]Potions[/gold].",
         "flavor": "[red]Details for this relic will be revealed in the future...[/red]",
         "rarity": "Ancient Relic",
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/delicate_frond.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/delicate_frond.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 176
+        "compendium_order": 185
     },
     {
         "id": "DEMON_TONGUE",
@@ -1073,27 +1161,27 @@
             "min": 234,
             "max": 316
         },
-        "image_url": "/static/images/relics/demon_tongue.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/demon_tongue.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 89
+        "compendium_order": 95
     },
     {
         "id": "DIAMOND_DIADEM",
         "name": "Diamond Diadem",
-        "description": "Whenever you play [blue]2[/blue] or fewer cards in a turn, take half damage from enemies.",
-        "description_raw": "Whenever you play [blue]{CardThreshold}[/blue] or fewer cards in a turn, take half damage from enemies.",
+        "description": "Start combat with [blue]20[/blue] [gold]Block[/gold]. Your [gold]Block[/gold] is not removed at the start of your [blue]2nd[/blue] turn.",
+        "description_raw": "Start combat with [blue]{Block}[/blue] [gold]Block[/gold]. Your [gold]Block[/gold] is not removed at the start of your [blue]2nd[/blue] turn.",
         "flavor": "[red]Details for this relic will be revealed in the future...[/red]",
         "rarity": "Ancient Relic",
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/diamond_diadem.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/diamond_diadem.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 177
+        "compendium_order": 186
     },
     {
         "id": "DINGY_RUG",
@@ -1109,39 +1197,39 @@
             "min": 170,
             "max": 230
         },
-        "image_url": "/static/images/relics/dingy_rug.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/dingy_rug.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 136
+        "compendium_order": 145
     },
     {
         "id": "DISTINGUISHED_CAPE",
         "name": "Distinguished Cape",
-        "description": "Upon pickup, lose [blue]9[/blue] Max HP. Add [blue]3[/blue] [gold]Apparitions[/gold] to your [gold]Deck[/gold].",
-        "description_raw": "Upon pickup, lose [blue]9[/blue] Max HP. Add [blue]{Cards}[/blue] [gold]{Cards:plural:Apparition|Apparitions}[/gold] to your [gold]Deck[/gold].",
+        "description": "Upon pickup, add [blue]2[/blue] random [red]Curses[/red] and [blue]3[/blue] [gold]Apparitions[/gold] to your [gold]Deck[/gold].",
+        "description_raw": "Upon pickup, add [blue]{Curses}[/blue] random [red]Curses[/red] and [blue]{Cards}[/blue] [gold]{Cards:plural:Apparition|Apparitions}[/gold] to your [gold]Deck[/gold].",
         "flavor": "[red]Details for this relic will be revealed in the future...[/red]",
         "rarity": "Ancient Relic",
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/distinguished_cape.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/distinguished_cape.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 178
+        "compendium_order": 187
     },
     {
         "id": "DIVINE_DESTINY",
         "name": "Divine Destiny",
-        "description": "At the start of each combat, gain [star:6].",
+        "description": "At the start of each combat, gain [star:7].",
         "description_raw": "At the start of each combat, gain {Stars:starIcons()}.",
         "flavor": "[red]Details for this relic will be revealed in the future...[/red]",
         "rarity": "Starter Relic",
         "rarity_key": "Starter",
         "pool": "regent",
         "merchant_price": null,
-        "image_url": "/static/images/relics/divine_destiny.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/divine_destiny.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
@@ -1157,7 +1245,7 @@
         "rarity_key": "Starter",
         "pool": "regent",
         "merchant_price": null,
-        "image_url": "/static/images/relics/divine_right.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/divine_right.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
@@ -1177,11 +1265,27 @@
             "min": 170,
             "max": 230
         },
-        "image_url": "/static/images/relics/dollys_mirror.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/dollys_mirror.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 137
+        "compendium_order": 146
+    },
+    {
+        "id": "DOWSING_ROD",
+        "name": "Dowsing Rod",
+        "description": "Upon pickup, add [blue]1[/blue] [gold]Dowsing[/gold] to your [gold]Deck[/gold].",
+        "description_raw": "Upon pickup, add [blue]1[/blue] [gold]Dowsing[/gold] to your [gold]Deck[/gold].",
+        "flavor": "[red]Details for this relic will be revealed in the future...[/red]",
+        "rarity": "Ancient Relic",
+        "rarity_key": "Ancient",
+        "pool": "shared",
+        "merchant_price": null,
+        "image_url": "/static/images/beta/v0.114.0/relics/dowsing_rod.webp",
+        "image_variants": null,
+        "name_variants": null,
+        "notes": null,
+        "compendium_order": 188
     },
     {
         "id": "DRAGON_FRUIT",
@@ -1197,11 +1301,11 @@
             "min": 170,
             "max": 230
         },
-        "image_url": "/static/images/relics/dragon_fruit.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/dragon_fruit.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 138
+        "compendium_order": 147
     },
     {
         "id": "DREAM_CATCHER",
@@ -1213,11 +1317,11 @@
         "rarity_key": "Event",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/dream_catcher.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/dream_catcher.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 268
+        "compendium_order": 282
     },
     {
         "id": "DRIFTWOOD",
@@ -1229,11 +1333,11 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/driftwood.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/driftwood.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 179
+        "compendium_order": 189
     },
     {
         "id": "DUSTY_TOME",
@@ -1245,11 +1349,11 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/dusty_tome.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/dusty_tome.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 180
+        "compendium_order": 190
     },
     {
         "id": "ECTOPLASM",
@@ -1261,11 +1365,11 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/ectoplasm.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/ectoplasm.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 181
+        "compendium_order": 191
     },
     {
         "id": "ELECTRIC_SHRYMP",
@@ -1277,11 +1381,11 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/electric_shrymp.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/electric_shrymp.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 182
+        "compendium_order": 192
     },
     {
         "id": "EMBER_TEA",
@@ -1293,11 +1397,11 @@
         "rarity_key": "Event",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/ember_tea.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/ember_tea.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 269
+        "compendium_order": 283
     },
     {
         "id": "EMOTION_CHIP",
@@ -1313,11 +1417,11 @@
             "min": 234,
             "max": 316
         },
-        "image_url": "/static/images/relics/emotion_chip.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/emotion_chip.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 90
+        "compendium_order": 96
     },
     {
         "id": "EMPTY_CAGE",
@@ -1329,11 +1433,11 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/empty_cage.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/empty_cage.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 183
+        "compendium_order": 193
     },
     {
         "id": "ETERNAL_FEATHER",
@@ -1349,11 +1453,31 @@
             "min": 191,
             "max": 259
         },
-        "image_url": "/static/images/relics/eternal_feather.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/eternal_feather.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 44
+        "compendium_order": 47
+    },
+    {
+        "id": "EXERCISE_MAT",
+        "name": "Exercise Mat",
+        "description": "Start each combat with [blue]6[/blue] [gold]Stretch[/gold].",
+        "description_raw": "Start each combat with [blue]{StretchPower}[/blue] [gold]Stretch[/gold].",
+        "flavor": "PLACEHOLDER",
+        "rarity": "Common Relic",
+        "rarity_key": "Common",
+        "pool": "fool",
+        "merchant_price": {
+            "base": 175,
+            "min": 149,
+            "max": 201
+        },
+        "image_url": "/static/images/beta/v0.114.0/relics/exercise_mat.webp",
+        "image_variants": null,
+        "name_variants": null,
+        "notes": null,
+        "compendium_order": 22
     },
     {
         "id": "FENCING_MANUAL",
@@ -1369,11 +1493,31 @@
             "min": 149,
             "max": 201
         },
-        "image_url": "/static/images/relics/fencing_manual.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/fencing_manual.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 20
+        "compendium_order": 23
+    },
+    {
+        "id": "FERTILIZER",
+        "name": "Fertilizer",
+        "description": "Whenever you create a [gold]Sadness[/gold], gain [blue]1[/blue] [gold]Strength[/gold].",
+        "description_raw": "Whenever you create a [gold]Sadness[/gold], gain [blue]{StrengthPower}[/blue] [gold]Strength[/gold].",
+        "flavor": "PLACEHOLDER",
+        "rarity": "Rare Relic",
+        "rarity_key": "Rare",
+        "pool": "fool",
+        "merchant_price": {
+            "base": 275,
+            "min": 234,
+            "max": 316
+        },
+        "image_url": "/static/images/beta/v0.114.0/relics/fertilizer.webp",
+        "image_variants": null,
+        "name_variants": null,
+        "notes": null,
+        "compendium_order": 97
     },
     {
         "id": "FESTIVE_POPPER",
@@ -1389,11 +1533,11 @@
             "min": 149,
             "max": 201
         },
-        "image_url": "/static/images/relics/festive_popper.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/festive_popper.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 21
+        "compendium_order": 24
     },
     {
         "id": "FIDDLE",
@@ -1405,11 +1549,11 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/fiddle.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/fiddle.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 184
+        "compendium_order": 194
     },
     {
         "id": "FISHING_ROD",
@@ -1421,11 +1565,11 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/fishing_rod.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/fishing_rod.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 185
+        "compendium_order": 195
     },
     {
         "id": "FORGOTTEN_SOUL",
@@ -1437,11 +1581,11 @@
         "rarity_key": "Event",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/forgotten_soul.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/forgotten_soul.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 270
+        "compendium_order": 284
     },
     {
         "id": "FRAGRANT_MUSHROOM",
@@ -1453,11 +1597,11 @@
         "rarity_key": "Event",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/fragrant_mushroom.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/fragrant_mushroom.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 271
+        "compendium_order": 285
     },
     {
         "id": "FRESNEL_LENS",
@@ -1469,11 +1613,11 @@
         "rarity_key": "Event",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/fresnel_lens.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/fresnel_lens.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 272
+        "compendium_order": 286
     },
     {
         "id": "FROZEN_EGG",
@@ -1489,11 +1633,11 @@
             "min": 234,
             "max": 316
         },
-        "image_url": "/static/images/relics/frozen_egg.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/frozen_egg.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 91
+        "compendium_order": 98
     },
     {
         "id": "FUNERARY_MASK",
@@ -1509,27 +1653,27 @@
             "min": 191,
             "max": 259
         },
-        "image_url": "/static/images/relics/funerary_mask.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/funerary_mask.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 45
+        "compendium_order": 48
     },
     {
         "id": "FUR_COAT",
         "name": "Fur Coat",
-        "description": "Upon pickup, mark [blue]7[/blue] random combats. Enemies in those rooms have [blue]1[/blue] HP.",
+        "description": "Upon pickup, mark [blue]8[/blue] random combats. Enemies in those rooms have [blue]1[/blue] HP.",
         "description_raw": "Upon pickup, mark [blue]{Combats}[/blue] random combats. Enemies in those rooms have [blue]1[/blue] HP.",
         "flavor": "[red]Details for this relic will be revealed in the future...[/red]",
         "rarity": "Ancient Relic",
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/fur_coat.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/fur_coat.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 186
+        "compendium_order": 196
     },
     {
         "id": "GALACTIC_DUST",
@@ -1545,11 +1689,11 @@
             "min": 191,
             "max": 259
         },
-        "image_url": "/static/images/relics/galactic_dust.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/galactic_dust.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 46
+        "compendium_order": 49
     },
     {
         "id": "GAMBLING_CHIP",
@@ -1565,11 +1709,11 @@
             "min": 234,
             "max": 316
         },
-        "image_url": "/static/images/relics/gambling_chip.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/gambling_chip.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 92
+        "compendium_order": 99
     },
     {
         "id": "GAME_PIECE",
@@ -1585,11 +1729,11 @@
             "min": 234,
             "max": 316
         },
-        "image_url": "/static/images/relics/game_piece.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/game_piece.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 93
+        "compendium_order": 100
     },
     {
         "id": "GHOST_SEED",
@@ -1605,11 +1749,11 @@
             "min": 170,
             "max": 230
         },
-        "image_url": "/static/images/relics/ghost_seed.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/ghost_seed.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 139
+        "compendium_order": 148
     },
     {
         "id": "GIRYA",
@@ -1625,11 +1769,11 @@
             "min": 234,
             "max": 316
         },
-        "image_url": "/static/images/relics/girya.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/girya.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 94
+        "compendium_order": 101
     },
     {
         "id": "GLASS_EYE",
@@ -1641,11 +1785,11 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/glass_eye.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/glass_eye.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 187
+        "compendium_order": 197
     },
     {
         "id": "GLITTER",
@@ -1657,11 +1801,11 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/glitter.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/glitter.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 188
+        "compendium_order": 198
     },
     {
         "id": "GNARLED_HAMMER",
@@ -1677,11 +1821,11 @@
             "min": 170,
             "max": 230
         },
-        "image_url": "/static/images/relics/gnarled_hammer.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/gnarled_hammer.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 140
+        "compendium_order": 149
     },
     {
         "id": "GOLD_PLATED_CABLES",
@@ -1697,11 +1841,11 @@
             "min": 191,
             "max": 259
         },
-        "image_url": "/static/images/relics/gold_plated_cables.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/gold_plated_cables.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 47
+        "compendium_order": 50
     },
     {
         "id": "GOLDEN_COMPASS",
@@ -1713,11 +1857,11 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/golden_compass.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/golden_compass.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 189
+        "compendium_order": 199
     },
     {
         "id": "GOLDEN_PEARL",
@@ -1729,11 +1873,11 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/golden_pearl.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/golden_pearl.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 190
+        "compendium_order": 200
     },
     {
         "id": "GORGET",
@@ -1749,11 +1893,11 @@
             "min": 149,
             "max": 201
         },
-        "image_url": "/static/images/relics/gorget.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/gorget.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 22
+        "compendium_order": 25
     },
     {
         "id": "GREMLIN_HORN",
@@ -1769,11 +1913,11 @@
             "min": 191,
             "max": 259
         },
-        "image_url": "/static/images/relics/gremlin_horn.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/gremlin_horn.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 48
+        "compendium_order": 51
     },
     {
         "id": "HAND_DRILL",
@@ -1785,11 +1929,11 @@
         "rarity_key": "Event",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/hand_drill.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/hand_drill.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 273
+        "compendium_order": 287
     },
     {
         "id": "HAPPY_FLOWER",
@@ -1805,11 +1949,11 @@
             "min": 149,
             "max": 201
         },
-        "image_url": "/static/images/relics/happy_flower.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/happy_flower.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 23
+        "compendium_order": 26
     },
     {
         "id": "FAKE_HAPPY_FLOWER",
@@ -1825,11 +1969,11 @@
             "min": 42,
             "max": 57
         },
-        "image_url": "/static/images/relics/fake_happy_flower.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/fake_happy_flower.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 274
+        "compendium_order": 288
     },
     {
         "id": "HEFTY_TABLET",
@@ -1841,11 +1985,11 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/hefty_tablet.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/hefty_tablet.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 191
+        "compendium_order": 201
     },
     {
         "id": "HELICAL_DART",
@@ -1861,27 +2005,27 @@
             "min": 234,
             "max": 316
         },
-        "image_url": "/static/images/relics/helical_dart.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/helical_dart.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 95
+        "compendium_order": 102
     },
     {
         "id": "HISTORY_COURSE",
         "name": "History Course",
-        "description": "At the start of your turn, play a copy of your last played Attack or Skill.",
-        "description_raw": "At the start of your turn, play a copy of your last played Attack or Skill.",
+        "description": "At the start of your turn, play a copy of your last played Attack.",
+        "description_raw": "At the start of your turn, play a copy of your last played Attack.",
         "flavor": "[red]Details for this relic will be revealed in the future...[/red]",
         "rarity": "Event Relic",
         "rarity_key": "Event",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/history_course.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/history_course.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 275
+        "compendium_order": 289
     },
     {
         "id": "HORN_CLEAT",
@@ -1897,11 +2041,11 @@
             "min": 191,
             "max": 259
         },
-        "image_url": "/static/images/relics/horn_cleat.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/horn_cleat.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 49
+        "compendium_order": 52
     },
     {
         "id": "ICE_CREAM",
@@ -1917,11 +2061,11 @@
             "min": 234,
             "max": 316
         },
-        "image_url": "/static/images/relics/ice_cream.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/ice_cream.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 96
+        "compendium_order": 103
     },
     {
         "id": "INFUSED_CORE",
@@ -1933,7 +2077,7 @@
         "rarity_key": "Starter",
         "pool": "defect",
         "merchant_price": null,
-        "image_url": "/static/images/relics/infused_core.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/infused_core.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
@@ -1953,11 +2097,11 @@
             "min": 234,
             "max": 316
         },
-        "image_url": "/static/images/relics/intimidating_helmet.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/intimidating_helmet.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 97
+        "compendium_order": 104
     },
     {
         "id": "IRON_CLUB",
@@ -1969,11 +2113,11 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/iron_club.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/iron_club.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 192
+        "compendium_order": 202
     },
     {
         "id": "IVORY_TILE",
@@ -1989,11 +2133,11 @@
             "min": 234,
             "max": 316
         },
-        "image_url": "/static/images/relics/ivory_tile.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/ivory_tile.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 98
+        "compendium_order": 105
     },
     {
         "id": "JEWELED_MASK",
@@ -2005,11 +2149,11 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/jeweled_mask.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/jeweled_mask.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 193
+        "compendium_order": 203
     },
     {
         "id": "JEWELRY_BOX",
@@ -2021,11 +2165,11 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/jewelry_box.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/jewelry_box.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 194
+        "compendium_order": 204
     },
     {
         "id": "JOSS_PAPER",
@@ -2041,11 +2185,11 @@
             "min": 191,
             "max": 259
         },
-        "image_url": "/static/images/relics/joss_paper.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/joss_paper.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 50
+        "compendium_order": 53
     },
     {
         "id": "JUZU_BRACELET",
@@ -2061,11 +2205,11 @@
             "min": 149,
             "max": 201
         },
-        "image_url": "/static/images/relics/juzu_bracelet.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/juzu_bracelet.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 24
+        "compendium_order": 27
     },
     {
         "id": "KALEIDOSCOPE",
@@ -2077,11 +2221,11 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/kaleidoscope.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/kaleidoscope.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 195
+        "compendium_order": 205
     },
     {
         "id": "KIFUDA",
@@ -2097,11 +2241,11 @@
             "min": 170,
             "max": 230
         },
-        "image_url": "/static/images/relics/kifuda.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/kifuda.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 141
+        "compendium_order": 150
     },
     {
         "id": "KUNAI",
@@ -2117,11 +2261,11 @@
             "min": 234,
             "max": 316
         },
-        "image_url": "/static/images/relics/kunai.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/kunai.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 99
+        "compendium_order": 106
     },
     {
         "id": "KUSARIGAMA",
@@ -2137,11 +2281,11 @@
             "min": 191,
             "max": 259
         },
-        "image_url": "/static/images/relics/kusarigama.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/kusarigama.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 51
+        "compendium_order": 54
     },
     {
         "id": "LANTERN",
@@ -2157,11 +2301,11 @@
             "min": 149,
             "max": 201
         },
-        "image_url": "/static/images/relics/lantern.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/lantern.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 25
+        "compendium_order": 28
     },
     {
         "id": "LARGE_CAPSULE",
@@ -2173,11 +2317,11 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/large_capsule.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/large_capsule.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 196
+        "compendium_order": 206
     },
     {
         "id": "LASTING_CANDY",
@@ -2193,11 +2337,11 @@
             "min": 191,
             "max": 259
         },
-        "image_url": "/static/images/relics/lasting_candy.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/lasting_candy.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 52
+        "compendium_order": 55
     },
     {
         "id": "LAVA_LAMP",
@@ -2213,27 +2357,27 @@
             "min": 170,
             "max": 230
         },
-        "image_url": "/static/images/relics/lava_lamp.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/lava_lamp.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 142
+        "compendium_order": 151
     },
     {
         "id": "LAVA_ROCK",
         "name": "Lava Rock",
-        "description": "The Act 1 Boss drops [blue]2[/blue] [gold]Relics[/gold].",
-        "description_raw": "The Act 1 Boss drops [blue]{Relics}[/blue] [gold]Relics[/gold].",
+        "description": "The [gold]Act[/gold] [blue]1[/blue] Boss drops [blue]2[/blue] [gold]Relics[/gold].",
+        "description_raw": "The [gold]Act[/gold] [blue]1[/blue] Boss drops [blue]{Relics}[/blue] [gold]Relics[/gold].",
         "flavor": "[red]Details for this relic will be revealed in the future...[/red]",
         "rarity": "Ancient Relic",
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/lava_rock.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/lava_rock.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 197
+        "compendium_order": 207
     },
     {
         "id": "LEAD_PAPERWEIGHT",
@@ -2245,11 +2389,11 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/lead_paperweight.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/lead_paperweight.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 198
+        "compendium_order": 208
     },
     {
         "id": "LEAFY_POULTICE",
@@ -2261,11 +2405,11 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/leafy_poultice.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/leafy_poultice.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 199
+        "compendium_order": 209
     },
     {
         "id": "LEES_WAFFLE",
@@ -2281,11 +2425,11 @@
             "min": 170,
             "max": 230
         },
-        "image_url": "/static/images/relics/lees_waffle.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/lees_waffle.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 143
+        "compendium_order": 152
     },
     {
         "id": "FAKE_LEES_WAFFLE",
@@ -2301,11 +2445,11 @@
             "min": 42,
             "max": 57
         },
-        "image_url": "/static/images/relics/fake_lees_waffle.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/fake_lees_waffle.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 276
+        "compendium_order": 290
     },
     {
         "id": "LETTER_OPENER",
@@ -2321,11 +2465,11 @@
             "min": 191,
             "max": 259
         },
-        "image_url": "/static/images/relics/letter_opener.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/letter_opener.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 53
+        "compendium_order": 56
     },
     {
         "id": "LIZARD_TAIL",
@@ -2341,11 +2485,11 @@
             "min": 234,
             "max": 316
         },
-        "image_url": "/static/images/relics/lizard_tail.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/lizard_tail.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 100
+        "compendium_order": 107
     },
     {
         "id": "LOOMING_FRUIT",
@@ -2357,17 +2501,17 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/looming_fruit.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/looming_fruit.webp",
         "image_variants": {
-            "Cornucopia": "/static/images/relics/looming_fruit.webp",
-            "Fruit": "/static/images/relics/looming_fruit_2.webp"
+            "Cornucopia": "/static/images/beta/v0.114.0/relics/looming_fruit.webp",
+            "Fruit": "/static/images/beta/v0.114.0/relics/looming_fruit_2.webp"
         },
         "name_variants": null,
         "notes": [
             "Looming Fruit ships two icons (Cornucopia and Fruit). The game picks one per save based on whether your save's UniqueId ends in an even or odd digit, so half the playerbase sees each variant.",
             "Both variants are functionally identical \u2014 same +31 Max HP effect \u2014 and the choice is permanent for a given save file. Use the toggle above to preview the one your save shows."
         ],
-        "compendium_order": 200
+        "compendium_order": 210
     },
     {
         "id": "LORDS_PARASOL",
@@ -2379,11 +2523,11 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/lords_parasol.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/lords_parasol.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 201
+        "compendium_order": 211
     },
     {
         "id": "LOST_COFFER",
@@ -2395,11 +2539,11 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/lost_coffer.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/lost_coffer.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 202
+        "compendium_order": 212
     },
     {
         "id": "LOST_WISP",
@@ -2411,11 +2555,11 @@
         "rarity_key": "Event",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/lost_wisp.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/lost_wisp.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 277
+        "compendium_order": 291
     },
     {
         "id": "LUCKY_FYSH",
@@ -2427,11 +2571,11 @@
         "rarity_key": "Uncommon",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/lucky_fysh.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/lucky_fysh.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 54
+        "compendium_order": 57
     },
     {
         "id": "LUNAR_PASTRY",
@@ -2447,11 +2591,11 @@
             "min": 234,
             "max": 316
         },
-        "image_url": "/static/images/relics/lunar_pastry.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/lunar_pastry.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 101
+        "compendium_order": 108
     },
     {
         "id": "MANGO",
@@ -2467,11 +2611,11 @@
             "min": 234,
             "max": 316
         },
-        "image_url": "/static/images/relics/mango.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/mango.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 102
+        "compendium_order": 109
     },
     {
         "id": "FAKE_MANGO",
@@ -2487,11 +2631,11 @@
             "min": 42,
             "max": 57
         },
-        "image_url": "/static/images/relics/fake_mango.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/fake_mango.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 278
+        "compendium_order": 292
     },
     {
         "id": "MASSIVE_SCROLL",
@@ -2503,11 +2647,11 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/massive_scroll.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/massive_scroll.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 203
+        "compendium_order": 213
     },
     {
         "id": "MAW_BANK",
@@ -2519,11 +2663,11 @@
         "rarity_key": "Event",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/maw_bank.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/maw_bank.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 279
+        "compendium_order": 293
     },
     {
         "id": "MEAL_TICKET",
@@ -2539,11 +2683,11 @@
             "min": 149,
             "max": 201
         },
-        "image_url": "/static/images/relics/meal_ticket.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/meal_ticket.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 26
+        "compendium_order": 29
     },
     {
         "id": "MEAT_CLEAVER",
@@ -2555,11 +2699,11 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/meat_cleaver.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/meat_cleaver.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 204
+        "compendium_order": 214
     },
     {
         "id": "MEAT_ON_THE_BONE",
@@ -2575,11 +2719,11 @@
             "min": 234,
             "max": 316
         },
-        "image_url": "/static/images/relics/meat_on_the_bone.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/meat_on_the_bone.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 103
+        "compendium_order": 110
     },
     {
         "id": "MEMBERSHIP_CARD",
@@ -2595,11 +2739,11 @@
             "min": 170,
             "max": 230
         },
-        "image_url": "/static/images/relics/membership_card.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/membership_card.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 144
+        "compendium_order": 153
     },
     {
         "id": "MERCURY_HOURGLASS",
@@ -2615,11 +2759,11 @@
             "min": 191,
             "max": 259
         },
-        "image_url": "/static/images/relics/mercury_hourglass.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/mercury_hourglass.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 55
+        "compendium_order": 58
     },
     {
         "id": "METRONOME",
@@ -2635,11 +2779,27 @@
             "min": 234,
             "max": 316
         },
-        "image_url": "/static/images/relics/metronome.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/metronome.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 104
+        "compendium_order": 111
+    },
+    {
+        "id": "MIGHTY_WINGS",
+        "name": "Mighty Wings",
+        "description": "Whenever you deal [blue]30[/blue] or more attack damage in a single hit, gain [blue]2[/blue] [gold]Strength[/gold].",
+        "description_raw": "Whenever you deal [blue]{DamageThreshold}[/blue] or more attack damage in a single hit, gain [blue]{StrengthPower}[/blue] [gold]Strength[/gold].",
+        "flavor": "[red]Details for this relic will be revealed in the future...[/red]",
+        "rarity": "Event Relic",
+        "rarity_key": "Event",
+        "pool": "shared",
+        "merchant_price": null,
+        "image_url": "/static/images/beta/v0.114.0/relics/mighty_wings.webp",
+        "image_variants": null,
+        "name_variants": null,
+        "notes": null,
+        "compendium_order": 294
     },
     {
         "id": "MINI_REGENT",
@@ -2655,11 +2815,11 @@
             "min": 234,
             "max": 316
         },
-        "image_url": "/static/images/relics/mini_regent.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/mini_regent.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 105
+        "compendium_order": 112
     },
     {
         "id": "MINIATURE_CANNON",
@@ -2675,11 +2835,11 @@
             "min": 191,
             "max": 259
         },
-        "image_url": "/static/images/relics/miniature_cannon.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/miniature_cannon.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 56
+        "compendium_order": 59
     },
     {
         "id": "MINIATURE_TENT",
@@ -2695,11 +2855,11 @@
             "min": 170,
             "max": 230
         },
-        "image_url": "/static/images/relics/miniature_tent.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/miniature_tent.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 145
+        "compendium_order": 154
     },
     {
         "id": "MOLTEN_EGG",
@@ -2715,11 +2875,11 @@
             "min": 234,
             "max": 316
         },
-        "image_url": "/static/images/relics/molten_egg.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/molten_egg.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 106
+        "compendium_order": 113
     },
     {
         "id": "MR_STRUGGLES",
@@ -2731,11 +2891,11 @@
         "rarity_key": "Event",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/mr_struggles.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/mr_struggles.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 280
+        "compendium_order": 295
     },
     {
         "id": "MUMMIFIED_HAND",
@@ -2751,11 +2911,11 @@
             "min": 234,
             "max": 316
         },
-        "image_url": "/static/images/relics/mummified_hand.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/mummified_hand.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 107
+        "compendium_order": 114
     },
     {
         "id": "MUSIC_BOX",
@@ -2767,11 +2927,11 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/music_box.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/music_box.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 205
+        "compendium_order": 215
     },
     {
         "id": "MYSTIC_LIGHTER",
@@ -2787,11 +2947,11 @@
             "min": 170,
             "max": 230
         },
-        "image_url": "/static/images/relics/mystic_lighter.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/mystic_lighter.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 146
+        "compendium_order": 155
     },
     {
         "id": "NEOWS_BONES",
@@ -2803,11 +2963,27 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/neows_bones.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/neows_bones.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 206
+        "compendium_order": 216
+    },
+    {
+        "id": "NEOWS_SACRIFICE",
+        "name": "Neow's Sacrifice",
+        "description": "Upon pickup, procure [blue]1[/blue] [gold]Ambergris[/gold] and add [blue]1[/blue] [red]Guilty[/red] to your [gold]Deck[/gold].",
+        "description_raw": "Upon pickup, procure [blue]1[/blue] [gold]Ambergris[/gold] and add [blue]1[/blue] [red]Guilty[/red] to your [gold]Deck[/gold].",
+        "flavor": "[red]Details for this relic will be revealed in the future...[/red]",
+        "rarity": "Ancient Relic",
+        "rarity_key": "Ancient",
+        "pool": "shared",
+        "merchant_price": null,
+        "image_url": "/static/images/beta/v0.114.0/relics/neows_sacrifice.webp",
+        "image_variants": null,
+        "name_variants": null,
+        "notes": null,
+        "compendium_order": 217
     },
     {
         "id": "NEOWS_TALISMAN",
@@ -2819,11 +2995,11 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/neows_talisman.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/neows_talisman.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 207
+        "compendium_order": 218
     },
     {
         "id": "NEOWS_TORMENT",
@@ -2835,11 +3011,11 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/neows_torment.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/neows_torment.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 208
+        "compendium_order": 219
     },
     {
         "id": "NEW_LEAF",
@@ -2851,11 +3027,11 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/new_leaf.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/new_leaf.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 209
+        "compendium_order": 220
     },
     {
         "id": "NINJA_SCROLL",
@@ -2871,11 +3047,11 @@
             "min": 170,
             "max": 230
         },
-        "image_url": "/static/images/relics/ninja_scroll.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/ninja_scroll.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 147
+        "compendium_order": 156
     },
     {
         "id": "NUNCHAKU",
@@ -2891,11 +3067,11 @@
             "min": 191,
             "max": 259
         },
-        "image_url": "/static/images/relics/nunchaku.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/nunchaku.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 57
+        "compendium_order": 60
     },
     {
         "id": "NUTRITIOUS_OYSTER",
@@ -2907,11 +3083,11 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/nutritious_oyster.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/nutritious_oyster.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 210
+        "compendium_order": 221
     },
     {
         "id": "NUTRITIOUS_SOUP",
@@ -2923,11 +3099,47 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/nutritious_soup.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/nutritious_soup.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 211
+        "compendium_order": 222
+    },
+    {
+        "id": "OBSIDIAN_VICE",
+        "name": "Obsidian Vice",
+        "description": "At the end of your turn, deal [blue]1[/blue] damage to a random enemy for each card in your [gold]Hand[/gold].",
+        "description_raw": "At the end of your turn, deal [blue]{Damage}[/blue] damage to a random enemy for each card in your [gold]Hand[/gold].",
+        "flavor": "[red]Details for this relic will be revealed in the future...[/red]",
+        "rarity": "Event Relic",
+        "rarity_key": "Event",
+        "pool": "shared",
+        "merchant_price": null,
+        "image_url": "/static/images/beta/v0.114.0/relics/obsidian_vice.webp",
+        "image_variants": null,
+        "name_variants": null,
+        "notes": null,
+        "compendium_order": 296
+    },
+    {
+        "id": "OCARINA",
+        "name": "Ocarina",
+        "description": "At the start of each combat, add a random \u201cWah\u201d, \u201cCho\u201d, or \u201cKi\u201d card into your [gold]Hand[/gold].",
+        "description_raw": "At the start of each combat, add a random \u201cWah\u201d, \u201cCho\u201d, or \u201cKi\u201d card into your [gold]Hand[/gold].",
+        "flavor": "PLACEHOLDER",
+        "rarity": "Uncommon Relic",
+        "rarity_key": "Uncommon",
+        "pool": "fool",
+        "merchant_price": {
+            "base": 225,
+            "min": 191,
+            "max": 259
+        },
+        "image_url": "/static/images/beta/v0.114.0/relics/ocarina.webp",
+        "image_variants": null,
+        "name_variants": null,
+        "notes": null,
+        "compendium_order": 61
     },
     {
         "id": "ODDLY_SMOOTH_STONE",
@@ -2943,11 +3155,11 @@
             "min": 149,
             "max": 201
         },
-        "image_url": "/static/images/relics/oddly_smooth_stone.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/oddly_smooth_stone.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 27
+        "compendium_order": 30
     },
     {
         "id": "OLD_COIN",
@@ -2959,11 +3171,11 @@
         "rarity_key": "Rare",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/old_coin.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/old_coin.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 108
+        "compendium_order": 115
     },
     {
         "id": "ORANGE_DOUGH",
@@ -2979,11 +3191,11 @@
             "min": 234,
             "max": 316
         },
-        "image_url": "/static/images/relics/orange_dough.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/orange_dough.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 109
+        "compendium_order": 116
     },
     {
         "id": "ORICHALCUM",
@@ -2999,11 +3211,11 @@
             "min": 191,
             "max": 259
         },
-        "image_url": "/static/images/relics/orichalcum.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/orichalcum.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 58
+        "compendium_order": 62
     },
     {
         "id": "FAKE_ORICHALCUM",
@@ -3019,11 +3231,11 @@
             "min": 42,
             "max": 57
         },
-        "image_url": "/static/images/relics/fake_orichalcum.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/fake_orichalcum.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 281
+        "compendium_order": 297
     },
     {
         "id": "ORNAMENTAL_FAN",
@@ -3039,11 +3251,11 @@
             "min": 191,
             "max": 259
         },
-        "image_url": "/static/images/relics/ornamental_fan.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/ornamental_fan.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 59
+        "compendium_order": 63
     },
     {
         "id": "ORRERY",
@@ -3059,11 +3271,11 @@
             "min": 170,
             "max": 230
         },
-        "image_url": "/static/images/relics/orrery.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/orrery.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 148
+        "compendium_order": 157
     },
     {
         "id": "PAELS_BLOOD",
@@ -3075,11 +3287,11 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/paels_blood.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/paels_blood.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 212
+        "compendium_order": 223
     },
     {
         "id": "PAELS_CLAW",
@@ -3091,11 +3303,11 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/paels_claw.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/paels_claw.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 213
+        "compendium_order": 224
     },
     {
         "id": "PAELS_EYE",
@@ -3107,11 +3319,11 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/paels_eye.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/paels_eye.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 214
+        "compendium_order": 225
     },
     {
         "id": "PAELS_FLESH",
@@ -3123,11 +3335,11 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/paels_flesh.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/paels_flesh.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 215
+        "compendium_order": 226
     },
     {
         "id": "PAELS_GROWTH",
@@ -3139,11 +3351,11 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/paels_growth.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/paels_growth.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 216
+        "compendium_order": 227
     },
     {
         "id": "PAELS_HORN",
@@ -3155,11 +3367,11 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/paels_horn.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/paels_horn.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 217
+        "compendium_order": 228
     },
     {
         "id": "PAELS_LEGION",
@@ -3171,11 +3383,11 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/paels_legion.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/paels_legion.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 218
+        "compendium_order": 229
     },
     {
         "id": "PAELS_TEARS",
@@ -3187,11 +3399,11 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/paels_tears.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/paels_tears.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 219
+        "compendium_order": 230
     },
     {
         "id": "PAELS_TOOTH",
@@ -3203,11 +3415,11 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/paels_tooth.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/paels_tooth.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 220
+        "compendium_order": 231
     },
     {
         "id": "PAELS_WING",
@@ -3219,11 +3431,11 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/paels_wing.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/paels_wing.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 221
+        "compendium_order": 232
     },
     {
         "id": "PANDORAS_BOX",
@@ -3235,11 +3447,11 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/pandoras_box.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/pandoras_box.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 222
+        "compendium_order": 233
     },
     {
         "id": "PANTOGRAPH",
@@ -3255,11 +3467,11 @@
             "min": 191,
             "max": 259
         },
-        "image_url": "/static/images/relics/pantograph.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/pantograph.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 60
+        "compendium_order": 64
     },
     {
         "id": "PAPER_KRANE",
@@ -3275,11 +3487,11 @@
             "min": 234,
             "max": 316
         },
-        "image_url": "/static/images/relics/paper_krane.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/paper_krane.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 110
+        "compendium_order": 117
     },
     {
         "id": "PAPER_PHROG",
@@ -3295,11 +3507,11 @@
             "min": 191,
             "max": 259
         },
-        "image_url": "/static/images/relics/paper_phrog.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/paper_phrog.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 61
+        "compendium_order": 65
     },
     {
         "id": "PARRYING_SHIELD",
@@ -3315,11 +3527,11 @@
             "min": 191,
             "max": 259
         },
-        "image_url": "/static/images/relics/parrying_shield.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/parrying_shield.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 62
+        "compendium_order": 66
     },
     {
         "id": "PEAR",
@@ -3335,11 +3547,11 @@
             "min": 191,
             "max": 259
         },
-        "image_url": "/static/images/relics/pear.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/pear.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 63
+        "compendium_order": 67
     },
     {
         "id": "PEN_NIB",
@@ -3355,11 +3567,11 @@
             "min": 191,
             "max": 259
         },
-        "image_url": "/static/images/relics/pen_nib.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/pen_nib.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 64
+        "compendium_order": 68
     },
     {
         "id": "PENDULUM",
@@ -3375,11 +3587,11 @@
             "min": 149,
             "max": 201
         },
-        "image_url": "/static/images/relics/pendulum.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/pendulum.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 28
+        "compendium_order": 31
     },
     {
         "id": "PERMAFROST",
@@ -3395,11 +3607,11 @@
             "min": 191,
             "max": 259
         },
-        "image_url": "/static/images/relics/permafrost.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/permafrost.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 65
+        "compendium_order": 69
     },
     {
         "id": "PETRIFIED_TOAD",
@@ -3415,27 +3627,27 @@
             "min": 191,
             "max": 259
         },
-        "image_url": "/static/images/relics/petrified_toad.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/petrified_toad.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 66
+        "compendium_order": 70
     },
     {
         "id": "PHIAL_HOLSTER",
         "name": "Phial Holster",
-        "description": "Upon pickup, gain [blue]1[/blue] potion slot and procure [blue]2[/blue] random potions.",
-        "description_raw": "Upon pickup, gain [blue]{PotionSlots}[/blue] potion {PotionSlots:plural:slot|slots} and procure [blue]{Potions}[/blue] random {Potions:plural:potion|potions}.",
+        "description": "Upon pickup, gain [blue]1[/blue] potion slot and procure [blue]2[/blue] random [gold]Potions[/gold].",
+        "description_raw": "Upon pickup, gain [blue]{PotionSlots}[/blue] potion {PotionSlots:plural:slot|slots} and procure [blue]{Potions}[/blue] random [gold]{Potions:plural:Potion|Potions}[/gold].",
         "flavor": "[red]Details for this relic will be revealed in the future...[/red]",
         "rarity": "Ancient Relic",
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/phial_holster.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/phial_holster.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 223
+        "compendium_order": 234
     },
     {
         "id": "PHILOSOPHERS_STONE",
@@ -3447,11 +3659,11 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/philosophers_stone.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/philosophers_stone.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 224
+        "compendium_order": 235
     },
     {
         "id": "PHYLACTERY_UNBOUND",
@@ -3463,7 +3675,7 @@
         "rarity_key": "Starter",
         "pool": "necrobinder",
         "merchant_price": null,
-        "image_url": "/static/images/relics/phylactery_unbound.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/phylactery_unbound.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
@@ -3483,11 +3695,11 @@
             "min": 191,
             "max": 259
         },
-        "image_url": "/static/images/relics/planisphere.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/planisphere.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 67
+        "compendium_order": 71
     },
     {
         "id": "POCKETWATCH",
@@ -3503,11 +3715,11 @@
             "min": 234,
             "max": 316
         },
-        "image_url": "/static/images/relics/pocketwatch.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/pocketwatch.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 111
+        "compendium_order": 118
     },
     {
         "id": "POLLINOUS_CORE",
@@ -3519,11 +3731,11 @@
         "rarity_key": "Event",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/pollinous_core.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/pollinous_core.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 282
+        "compendium_order": 298
     },
     {
         "id": "POMANDER",
@@ -3535,11 +3747,11 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/pomander.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/pomander.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 225
+        "compendium_order": 236
     },
     {
         "id": "POTION_BELT",
@@ -3555,11 +3767,11 @@
             "min": 149,
             "max": 201
         },
-        "image_url": "/static/images/relics/potion_belt.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/potion_belt.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 29
+        "compendium_order": 32
     },
     {
         "id": "POWER_CELL",
@@ -3575,11 +3787,11 @@
             "min": 234,
             "max": 316
         },
-        "image_url": "/static/images/relics/power_cell.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/power_cell.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 112
+        "compendium_order": 119
     },
     {
         "id": "PRAYER_WHEEL",
@@ -3595,11 +3807,11 @@
             "min": 234,
             "max": 316
         },
-        "image_url": "/static/images/relics/prayer_wheel.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/prayer_wheel.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 113
+        "compendium_order": 120
     },
     {
         "id": "PRECARIOUS_SHEARS",
@@ -3611,11 +3823,11 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/precarious_shears.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/precarious_shears.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 226
+        "compendium_order": 237
     },
     {
         "id": "PRECISE_SCISSORS",
@@ -3627,11 +3839,11 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/precise_scissors.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/precise_scissors.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 227
+        "compendium_order": 238
     },
     {
         "id": "PRESERVED_FOG",
@@ -3643,11 +3855,11 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/preserved_fog.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/preserved_fog.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 228
+        "compendium_order": 239
     },
     {
         "id": "PRISMATIC_GEM",
@@ -3659,11 +3871,11 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/prismatic_gem.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/prismatic_gem.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 229
+        "compendium_order": 240
     },
     {
         "id": "PUMPKIN_CANDLE",
@@ -3675,11 +3887,11 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/pumpkin_candle.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/pumpkin_candle.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 230
+        "compendium_order": 241
     },
     {
         "id": "PUNCH_DAGGER",
@@ -3695,11 +3907,11 @@
             "min": 170,
             "max": 230
         },
-        "image_url": "/static/images/relics/punch_dagger.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/punch_dagger.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 149
+        "compendium_order": 158
     },
     {
         "id": "RADIANT_PEARL",
@@ -3711,11 +3923,11 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/radiant_pearl.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/radiant_pearl.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 231
+        "compendium_order": 242
     },
     {
         "id": "RAINBOW_RING",
@@ -3731,11 +3943,11 @@
             "min": 234,
             "max": 316
         },
-        "image_url": "/static/images/relics/rainbow_ring.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/rainbow_ring.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 114
+        "compendium_order": 121
     },
     {
         "id": "RAZOR_TOOTH",
@@ -3751,11 +3963,11 @@
             "min": 234,
             "max": 316
         },
-        "image_url": "/static/images/relics/razor_tooth.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/razor_tooth.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 115
+        "compendium_order": 122
     },
     {
         "id": "RED_MASK",
@@ -3771,11 +3983,11 @@
             "min": 149,
             "max": 201
         },
-        "image_url": "/static/images/relics/red_mask.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/red_mask.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 30
+        "compendium_order": 33
     },
     {
         "id": "RED_SKULL",
@@ -3791,17 +4003,17 @@
             "min": 149,
             "max": 201
         },
-        "image_url": "/static/images/relics/red_skull.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/red_skull.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 31
+        "compendium_order": 34
     },
     {
         "id": "REGAL_PILLOW",
         "name": "Regal Pillow",
-        "description": "Whenever you [gold]Rest[/gold], heal an additional [blue]15[/blue] HP.",
-        "description_raw": "Whenever you [gold]Rest[/gold], heal an additional [blue]{Heal}[/blue] HP.",
+        "description": "Whenever you [gold]Rest[/gold], heal an additional [green]15[/green] HP.",
+        "description_raw": "Whenever you [gold]Rest[/gold], heal an additional [green]{Heal}[/green] HP.",
         "flavor": "[red]Details for this relic will be revealed in the future...[/red]",
         "rarity": "Common Relic",
         "rarity_key": "Common",
@@ -3811,17 +4023,17 @@
             "min": 149,
             "max": 201
         },
-        "image_url": "/static/images/relics/regal_pillow.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/regal_pillow.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 32
+        "compendium_order": 35
     },
     {
         "id": "REGALITE",
         "name": "Regalite",
-        "description": "Whenever you create a card, gain [blue]2[/blue] [gold]Block[/gold].",
-        "description_raw": "Whenever you create a card, gain [blue]{Block}[/blue] [gold]Block[/gold].",
+        "description": "The first time you create a card each turn, gain [blue]4[/blue] [gold]Block[/gold].",
+        "description_raw": "The first time you create a card each turn, gain [blue]{Block}[/blue] [gold]Block[/gold].",
         "flavor": "[red]Details for this relic will be revealed in the future...[/red]",
         "rarity": "Uncommon Relic",
         "rarity_key": "Uncommon",
@@ -3831,11 +4043,11 @@
             "min": 191,
             "max": 259
         },
-        "image_url": "/static/images/relics/regalite.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/regalite.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 68
+        "compendium_order": 72
     },
     {
         "id": "REPTILE_TRINKET",
@@ -3851,11 +4063,11 @@
             "min": 191,
             "max": 259
         },
-        "image_url": "/static/images/relics/reptile_trinket.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/reptile_trinket.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 69
+        "compendium_order": 73
     },
     {
         "id": "RING_OF_THE_DRAKE",
@@ -3867,7 +4079,7 @@
         "rarity_key": "Starter",
         "pool": "silent",
         "merchant_price": null,
-        "image_url": "/static/images/relics/ring_of_the_drake.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/ring_of_the_drake.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
@@ -3883,7 +4095,7 @@
         "rarity_key": "Starter",
         "pool": "silent",
         "merchant_price": null,
-        "image_url": "/static/images/relics/ring_of_the_snake.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/ring_of_the_snake.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
@@ -3903,11 +4115,11 @@
             "min": 170,
             "max": 230
         },
-        "image_url": "/static/images/relics/ringing_triangle.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/ringing_triangle.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 150
+        "compendium_order": 159
     },
     {
         "id": "RIPPLE_BASIN",
@@ -3923,11 +4135,11 @@
             "min": 191,
             "max": 259
         },
-        "image_url": "/static/images/relics/ripple_basin.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/ripple_basin.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 70
+        "compendium_order": 74
     },
     {
         "id": "ROYAL_POISON",
@@ -3939,11 +4151,11 @@
         "rarity_key": "Event",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/royal_poison.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/royal_poison.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 283
+        "compendium_order": 299
     },
     {
         "id": "ROYAL_STAMP",
@@ -3959,11 +4171,11 @@
             "min": 170,
             "max": 230
         },
-        "image_url": "/static/images/relics/royal_stamp.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/royal_stamp.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 151
+        "compendium_order": 160
     },
     {
         "id": "RUINED_HELMET",
@@ -3979,11 +4191,11 @@
             "min": 234,
             "max": 316
         },
-        "image_url": "/static/images/relics/ruined_helmet.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/ruined_helmet.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 116
+        "compendium_order": 123
     },
     {
         "id": "RUNIC_CAPACITOR",
@@ -3999,11 +4211,11 @@
             "min": 170,
             "max": 230
         },
-        "image_url": "/static/images/relics/runic_capacitor.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/runic_capacitor.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 152
+        "compendium_order": 161
     },
     {
         "id": "RUNIC_PYRAMID",
@@ -4015,11 +4227,11 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/runic_pyramid.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/runic_pyramid.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 232
+        "compendium_order": 243
     },
     {
         "id": "SAI",
@@ -4031,11 +4243,11 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/sai.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/sai.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 233
+        "compendium_order": 244
     },
     {
         "id": "SAND_CASTLE",
@@ -4047,11 +4259,11 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/sand_castle.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/sand_castle.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 234
+        "compendium_order": 245
     },
     {
         "id": "SCREAMING_FLAGON",
@@ -4067,11 +4279,11 @@
             "min": 170,
             "max": 230
         },
-        "image_url": "/static/images/relics/screaming_flagon.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/screaming_flagon.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 153
+        "compendium_order": 162
     },
     {
         "id": "SCROLL_BOXES",
@@ -4083,11 +4295,11 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/scroll_boxes.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/scroll_boxes.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 235
+        "compendium_order": 246
     },
     {
         "id": "SEA_GLASS",
@@ -4099,33 +4311,34 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/sea_glass.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/sea_glass.webp",
         "image_variants": null,
         "name_variants": {
             "Ironclad": "Demon Glass",
             "Silent": "Venom Glass",
             "Defect": "Gear Glass",
             "Necrobinder": "Lich Glass",
-            "Regent": "Noble Glass"
+            "Regent": "Noble Glass",
+            "Fool": "Tangled Glass"
         },
         "notes": null,
-        "compendium_order": 236
+        "compendium_order": 247
     },
     {
         "id": "SEAL_OF_GOLD",
         "name": "Seal of Gold",
-        "description": "At the start of your turn, spend [blue]5[/blue] [gold]Gold[/gold] to gain [energy:1].",
+        "description": "At the start of your turn, spend [blue]3[/blue] [gold]Gold[/gold] to gain [energy:1].",
         "description_raw": "At the start of your turn, spend [blue]{Gold}[/blue] [gold]Gold[/gold] to gain {Energy:energyIcons()}.",
         "flavor": "[red]Details for this relic will be revealed in the future...[/red]",
         "rarity": "Ancient Relic",
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/seal_of_gold.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/seal_of_gold.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 237
+        "compendium_order": 248
     },
     {
         "id": "SELF_FORMING_CLAY",
@@ -4141,27 +4354,27 @@
             "min": 191,
             "max": 259
         },
-        "image_url": "/static/images/relics/self_forming_clay.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/self_forming_clay.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 71
+        "compendium_order": 75
     },
     {
         "id": "SERE_TALON",
         "name": "Sere Talon",
-        "description": "Upon pickup, add [blue]2[/blue] random [red]Curses[/red] and [blue]3[/blue] [purple]Wishes[/purple] to your [gold]Deck[/gold].",
-        "description_raw": "Upon pickup, add [blue]{Curses}[/blue] random [red]Curses[/red] and [blue]{Wishes}[/blue] [purple]Wishes[/purple] to your [gold]Deck[/gold].",
+        "description": "Upon pickup, lose [blue]9[/blue] Max HP. Add [blue]3[/blue] [purple]Wishes[/purple] to your [gold]Deck[/gold].",
+        "description_raw": "Upon pickup, lose [blue]9[/blue] Max HP. Add [blue]{Wishes}[/blue] [purple]Wishes[/purple] to your [gold]Deck[/gold].",
         "flavor": "[red]Details for this relic will be revealed in the future...[/red]",
         "rarity": "Ancient Relic",
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/sere_talon.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/sere_talon.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 238
+        "compendium_order": 249
     },
     {
         "id": "SHOVEL",
@@ -4177,11 +4390,11 @@
             "min": 234,
             "max": 316
         },
-        "image_url": "/static/images/relics/shovel.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/shovel.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 117
+        "compendium_order": 124
     },
     {
         "id": "SHURIKEN",
@@ -4197,43 +4410,43 @@
             "min": 234,
             "max": 316
         },
-        "image_url": "/static/images/relics/shuriken.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/shuriken.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 118
+        "compendium_order": 125
     },
     {
         "id": "SIGNET_RING",
         "name": "Signet Ring",
-        "description": "Upon pickup, gain [blue]999[/blue] [gold]Gold[/gold].",
+        "description": "Upon pickup, gain [blue]888[/blue] [gold]Gold[/gold].",
         "description_raw": "Upon pickup, gain [blue]{Gold}[/blue] [gold]Gold[/gold].",
         "flavor": "[red]Details for this relic will be revealed in the future...[/red]",
         "rarity": "Ancient Relic",
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/signet_ring.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/signet_ring.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 239
+        "compendium_order": 250
     },
     {
         "id": "SILKEN_TRESS",
         "name": "Silken Tress",
-        "description": "Upon pickup, lose all [gold]Gold[/gold]. [gold]Enchant[/gold] all cards in the first card reward with [purple]Glam[/purple].",
-        "description_raw": "Upon pickup, lose all [gold]Gold[/gold]. [gold]Enchant[/gold] all cards in the first card reward with [purple]Glam[/purple].",
+        "description": "Upon pickup, lose all [gold]Gold[/gold]. [gold]Enchant[/gold] all cards in your first card reward with [purple]Glam[/purple].",
+        "description_raw": "Upon pickup, lose all [gold]Gold[/gold]. [gold]Enchant[/gold] all cards in your first card reward with [purple]Glam[/purple].",
         "flavor": "[red]Details for this relic will be revealed in the future...[/red]",
         "rarity": "Ancient Relic",
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/silken_tress.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/silken_tress.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 240
+        "compendium_order": 251
     },
     {
         "id": "SILVER_CRUCIBLE",
@@ -4245,11 +4458,11 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/silver_crucible.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/silver_crucible.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 241
+        "compendium_order": 252
     },
     {
         "id": "SLING_OF_COURAGE",
@@ -4265,11 +4478,11 @@
             "min": 170,
             "max": 230
         },
-        "image_url": "/static/images/relics/sling_of_courage.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/sling_of_courage.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 154
+        "compendium_order": 163
     },
     {
         "id": "SMALL_CAPSULE",
@@ -4281,11 +4494,11 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/small_capsule.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/small_capsule.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 242
+        "compendium_order": 253
     },
     {
         "id": "SNECKO_EYE",
@@ -4297,11 +4510,11 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/snecko_eye.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/snecko_eye.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 243
+        "compendium_order": 254
     },
     {
         "id": "FAKE_SNECKO_EYE",
@@ -4317,11 +4530,11 @@
             "min": 42,
             "max": 57
         },
-        "image_url": "/static/images/relics/fake_snecko_eye.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/fake_snecko_eye.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 284
+        "compendium_order": 300
     },
     {
         "id": "SNECKO_SKULL",
@@ -4337,27 +4550,43 @@
             "min": 149,
             "max": 201
         },
-        "image_url": "/static/images/relics/snecko_skull.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/snecko_skull.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 33
+        "compendium_order": 36
+    },
+    {
+        "id": "SONG_BOW",
+        "name": "Song Bow",
+        "description": "Start each combat with [blue]6[/blue] [gold]Aim[/gold].",
+        "description_raw": "Start each combat with [blue]{AimPower}[/blue] [gold]Aim[/gold].",
+        "flavor": "PLACEHOLDER",
+        "rarity": "Starter Relic",
+        "rarity_key": "Starter",
+        "pool": "fool",
+        "merchant_price": null,
+        "image_url": "/static/images/beta/v0.114.0/relics/song_bow.webp",
+        "image_variants": null,
+        "name_variants": null,
+        "notes": null,
+        "compendium_order": 10
     },
     {
         "id": "SOZU",
         "name": "Sozu",
-        "description": "Gain [energy:1] at the start of each turn. You can no longer obtain potions.",
-        "description_raw": "Gain {Energy:energyIcons()} at the start of each turn. You can no longer obtain potions.",
+        "description": "Gain [energy:1] at the start of each turn. You can no longer obtain [gold]Potions[/gold].",
+        "description_raw": "Gain {Energy:energyIcons()} at the start of each turn. You can no longer obtain [gold]Potions[/gold].",
         "flavor": "[red]Details for this relic will be revealed in the future...[/red]",
         "rarity": "Ancient Relic",
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/sozu.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/sozu.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 244
+        "compendium_order": 255
     },
     {
         "id": "SPARKLING_ROUGE",
@@ -4373,11 +4602,11 @@
             "min": 191,
             "max": 259
         },
-        "image_url": "/static/images/relics/sparkling_rouge.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/sparkling_rouge.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 72
+        "compendium_order": 76
     },
     {
         "id": "SPIKED_GAUNTLETS",
@@ -4389,11 +4618,11 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/spiked_gauntlets.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/spiked_gauntlets.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 245
+        "compendium_order": 256
     },
     {
         "id": "STONE_CALENDAR",
@@ -4409,11 +4638,11 @@
             "min": 234,
             "max": 316
         },
-        "image_url": "/static/images/relics/stone_calendar.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/stone_calendar.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 119
+        "compendium_order": 126
     },
     {
         "id": "STONE_CRACKER",
@@ -4429,11 +4658,11 @@
             "min": 191,
             "max": 259
         },
-        "image_url": "/static/images/relics/stone_cracker.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/stone_cracker.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 73
+        "compendium_order": 77
     },
     {
         "id": "STONE_HUMIDIFIER",
@@ -4445,11 +4674,11 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/stone_humidifier.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/stone_humidifier.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 246
+        "compendium_order": 257
     },
     {
         "id": "STORYBOOK",
@@ -4461,11 +4690,27 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/storybook.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/storybook.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 247
+        "compendium_order": 258
+    },
+    {
+        "id": "STORYTELLER",
+        "name": "Storyteller",
+        "description": "Start each combat with [blue]12[/blue] [gold]Aim[/gold]. At the end of your turn, gain [blue]3[/blue] [gold]Aim[/gold].",
+        "description_raw": "Start each combat with [blue]{AimPower}[/blue] [gold]Aim[/gold]. At the end of your turn, gain [blue]{EndOfTurnAim}[/blue] [gold]Aim[/gold].",
+        "flavor": "PLACEHOLDER",
+        "rarity": "Starter Relic",
+        "rarity_key": "Starter",
+        "pool": "fool",
+        "merchant_price": null,
+        "image_url": "/static/images/beta/v0.114.0/relics/storyteller.webp",
+        "image_variants": null,
+        "name_variants": null,
+        "notes": null,
+        "compendium_order": 11
     },
     {
         "id": "STRAWBERRY",
@@ -4481,11 +4726,11 @@
             "min": 149,
             "max": 201
         },
-        "image_url": "/static/images/relics/strawberry.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/strawberry.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 34
+        "compendium_order": 37
     },
     {
         "id": "STRIKE_DUMMY",
@@ -4501,11 +4746,11 @@
             "min": 149,
             "max": 201
         },
-        "image_url": "/static/images/relics/strike_dummy.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/strike_dummy.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 35
+        "compendium_order": 38
     },
     {
         "id": "FAKE_STRIKE_DUMMY",
@@ -4521,11 +4766,11 @@
             "min": 42,
             "max": 57
         },
-        "image_url": "/static/images/relics/fake_strike_dummy.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/fake_strike_dummy.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 285
+        "compendium_order": 301
     },
     {
         "id": "STURDY_CLAMP",
@@ -4541,11 +4786,11 @@
             "min": 234,
             "max": 316
         },
-        "image_url": "/static/images/relics/sturdy_clamp.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/sturdy_clamp.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 120
+        "compendium_order": 127
     },
     {
         "id": "SWORD_OF_JADE",
@@ -4557,11 +4802,11 @@
         "rarity_key": "Event",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/sword_of_jade.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/sword_of_jade.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 286
+        "compendium_order": 302
     },
     {
         "id": "SWORD_OF_STONE",
@@ -4573,11 +4818,11 @@
         "rarity_key": "Event",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/sword_of_stone.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/sword_of_stone.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 287
+        "compendium_order": 303
     },
     {
         "id": "SYMBIOTIC_VIRUS",
@@ -4593,11 +4838,11 @@
             "min": 191,
             "max": 259
         },
-        "image_url": "/static/images/relics/symbiotic_virus.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/symbiotic_virus.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 74
+        "compendium_order": 78
     },
     {
         "id": "TANXS_WHISTLE",
@@ -4609,11 +4854,11 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/tanxs_whistle.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/tanxs_whistle.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 248
+        "compendium_order": 259
     },
     {
         "id": "TEA_OF_DISCOURTESY",
@@ -4625,11 +4870,11 @@
         "rarity_key": "Event",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/tea_of_discourtesy.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/tea_of_discourtesy.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 288
+        "compendium_order": 304
     },
     {
         "id": "THE_ABACUS",
@@ -4645,11 +4890,11 @@
             "min": 170,
             "max": 230
         },
-        "image_url": "/static/images/relics/the_abacus.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/the_abacus.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 155
+        "compendium_order": 164
     },
     {
         "id": "THE_BOOT",
@@ -4661,11 +4906,11 @@
         "rarity_key": "Event",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/the_boot.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/the_boot.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 289
+        "compendium_order": 305
     },
     {
         "id": "CHOSEN_CHEESE",
@@ -4677,11 +4922,11 @@
         "rarity_key": "Event",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/chosen_cheese.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/chosen_cheese.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 290
+        "compendium_order": 306
     },
     {
         "id": "THE_COURIER",
@@ -4693,11 +4938,11 @@
         "rarity_key": "Rare",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/the_courier.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/the_courier.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 121
+        "compendium_order": 128
     },
     {
         "id": "FAKE_MERCHANTS_RUG",
@@ -4709,11 +4954,11 @@
         "rarity_key": "Event",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/fake_merchants_rug.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/fake_merchants_rug.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 291
+        "compendium_order": 307
     },
     {
         "id": "THROWING_AXE",
@@ -4725,11 +4970,27 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/throwing_axe.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/throwing_axe.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 249
+        "compendium_order": 260
+    },
+    {
+        "id": "THUMBSCREW",
+        "name": "Thumbscrew",
+        "description": "Attacks that hit multiple times hit one additional time.",
+        "description_raw": "Attacks that hit multiple times hit one additional time.",
+        "flavor": "[red]Details for this relic will be revealed in the future...[/red]",
+        "rarity": "Event Relic",
+        "rarity_key": "Event",
+        "pool": "shared",
+        "merchant_price": null,
+        "image_url": "/static/images/beta/v0.114.0/relics/thumbscrew.webp",
+        "image_variants": null,
+        "name_variants": null,
+        "notes": null,
+        "compendium_order": 308
     },
     {
         "id": "TINGSHA",
@@ -4745,17 +5006,17 @@
             "min": 191,
             "max": 259
         },
-        "image_url": "/static/images/relics/tingsha.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/tingsha.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 75
+        "compendium_order": 79
     },
     {
         "id": "TINY_MAILBOX",
         "name": "Tiny Mailbox",
-        "description": "Whenever you [gold]Rest[/gold], procure [blue]2[/blue] random potions.",
-        "description_raw": "Whenever you [gold]Rest[/gold], procure [blue]2[/blue] random potions.",
+        "description": "Whenever you [gold]Rest[/gold], procure [blue]2[/blue] random [gold]Potions[/gold].",
+        "description_raw": "Whenever you [gold]Rest[/gold], procure [blue]2[/blue] random [gold]Potions[/gold].",
         "flavor": "[red]Details for this relic will be revealed in the future...[/red]",
         "rarity": "Uncommon Relic",
         "rarity_key": "Uncommon",
@@ -4765,27 +5026,27 @@
             "min": 191,
             "max": 259
         },
-        "image_url": "/static/images/relics/tiny_mailbox.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/tiny_mailbox.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 76
+        "compendium_order": 80
     },
     {
         "id": "TOASTY_MITTENS",
         "name": "Toasty Mittens",
-        "description": "At the start of your turn, [gold]Exhaust[/gold] the top card of your [gold]Draw Pile[/gold] and gain [blue]1[/blue] [gold]Strength[/gold].",
-        "description_raw": "At the start of your turn, [gold]Exhaust[/gold] the top card of your [gold]Draw Pile[/gold] and gain [blue]{StrengthPower}[/blue] [gold]Strength[/gold].",
+        "description": "At the start of your turn, [gold]Exhaust[/gold] [blue]1[/blue] card from your [gold]Hand[/gold] and gain [blue]1[/blue] [gold]Strength[/gold].",
+        "description_raw": "At the start of your turn, [gold]Exhaust[/gold] [blue]1[/blue] card from your [gold]Hand[/gold] and gain [blue]{StrengthPower}[/blue] [gold]Strength[/gold].",
         "flavor": "[red]Details for this relic will be revealed in the future...[/red]",
         "rarity": "Ancient Relic",
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/toasty_mittens.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/toasty_mittens.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 250
+        "compendium_order": 261
     },
     {
         "id": "TOOLBOX",
@@ -4801,11 +5062,27 @@
             "min": 170,
             "max": 230
         },
-        "image_url": "/static/images/relics/toolbox.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/toolbox.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 156
+        "compendium_order": 165
+    },
+    {
+        "id": "TORMENTOUS_COLLAR",
+        "name": "Tormentous Collar",
+        "description": "At the start of Elite combats, apply [blue]2[/blue] [gold]Weak[/gold] to ALL enemies.",
+        "description_raw": "At the start of Elite combats, apply [blue]{WeakPower}[/blue] [gold]Weak[/gold] to ALL enemies.",
+        "flavor": "[red]Details for this relic will be revealed in the future...[/red]",
+        "rarity": "Event Relic",
+        "rarity_key": "Event",
+        "pool": "shared",
+        "merchant_price": null,
+        "image_url": "/static/images/beta/v0.114.0/relics/tormentous_collar.webp",
+        "image_variants": null,
+        "name_variants": null,
+        "notes": null,
+        "compendium_order": 309
     },
     {
         "id": "TOUCH_OF_OROBAS",
@@ -4817,11 +5094,11 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/touch_of_orobas.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/touch_of_orobas.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 251
+        "compendium_order": 262
     },
     {
         "id": "TOUGH_BANDAGES",
@@ -4837,11 +5114,11 @@
             "min": 234,
             "max": 316
         },
-        "image_url": "/static/images/relics/tough_bandages.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/tough_bandages.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 122
+        "compendium_order": 129
     },
     {
         "id": "TOXIC_EGG",
@@ -4857,23 +5134,23 @@
             "min": 234,
             "max": 316
         },
-        "image_url": "/static/images/relics/toxic_egg.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/toxic_egg.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 123
+        "compendium_order": 130
     },
     {
         "id": "TOY_BOX",
         "name": "Toy Box",
-        "description": "Upon pickup, obtain [blue]4[/blue] [gold]Wax Relics[/gold]. Every [blue]3[/blue] combats, your left-most [gold]Wax Relic[/gold] will melt away.",
+        "description": "Upon pickup, obtain [blue]5[/blue] [gold]Wax Relics[/gold]. Every [blue]3[/blue] combats, your left-most [gold]Wax Relic[/gold] will melt away.",
         "description_raw": "Upon pickup, obtain [blue]{Relics}[/blue] [gold]Wax {Relics:plural:Relic|Relics}[/gold]. Every [blue]{Combats}[/blue] {Combats:plural:combat|combats}, your left-most [gold]Wax Relic[/gold] will melt away.",
         "flavor": "[red]Details for this relic will be revealed in the future...[/red]",
         "rarity": "Ancient Relic",
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/toy_box.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/toy_box.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": [
@@ -4881,7 +5158,7 @@
             "Wax Relic rarity: 50% Common, 33% Uncommon, 17% Rare (standard relic rarity roll).",
             "All wax relics melt after 12 total combats, then Toy Box is used up."
         ],
-        "compendium_order": 252
+        "compendium_order": 263
     },
     {
         "id": "TRI_BOOMERANG",
@@ -4893,11 +5170,11 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/tri_boomerang.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/tri_boomerang.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 253
+        "compendium_order": 264
     },
     {
         "id": "TUNGSTEN_ROD",
@@ -4913,11 +5190,11 @@
             "min": 234,
             "max": 316
         },
-        "image_url": "/static/images/relics/tungsten_rod.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/tungsten_rod.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 124
+        "compendium_order": 131
     },
     {
         "id": "TUNING_FORK",
@@ -4933,11 +5210,31 @@
             "min": 191,
             "max": 259
         },
-        "image_url": "/static/images/relics/tuning_fork.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/tuning_fork.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 77
+        "compendium_order": 81
+    },
+    {
+        "id": "TWINE",
+        "name": "Twine",
+        "description": "Whenever you [gold]Dislodge[/gold] an [gold]Arrow[/gold], gain [blue]4[/blue] [gold]Block[/gold].",
+        "description_raw": "Whenever you [gold]Dislodge[/gold] an [gold]Arrow[/gold], gain [blue]{Block}[/blue] [gold]Block[/gold].",
+        "flavor": "PLACEHOLDER",
+        "rarity": "Rare Relic",
+        "rarity_key": "Rare",
+        "pool": "fool",
+        "merchant_price": {
+            "base": 275,
+            "min": 234,
+            "max": 316
+        },
+        "image_url": "/static/images/beta/v0.114.0/relics/twine.webp",
+        "image_variants": null,
+        "name_variants": null,
+        "notes": null,
+        "compendium_order": 132
     },
     {
         "id": "TWISTED_FUNNEL",
@@ -4953,11 +5250,11 @@
             "min": 191,
             "max": 259
         },
-        "image_url": "/static/images/relics/twisted_funnel.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/twisted_funnel.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 78
+        "compendium_order": 82
     },
     {
         "id": "UNCEASING_TOP",
@@ -4973,11 +5270,11 @@
             "min": 234,
             "max": 316
         },
-        "image_url": "/static/images/relics/unceasing_top.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/unceasing_top.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 125
+        "compendium_order": 133
     },
     {
         "id": "UNDYING_SIGIL",
@@ -4993,11 +5290,11 @@
             "min": 170,
             "max": 230
         },
-        "image_url": "/static/images/relics/undying_sigil.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/undying_sigil.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 157
+        "compendium_order": 166
     },
     {
         "id": "UNSETTLING_LAMP",
@@ -5013,11 +5310,11 @@
             "min": 234,
             "max": 316
         },
-        "image_url": "/static/images/relics/unsettling_lamp.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/unsettling_lamp.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 126
+        "compendium_order": 134
     },
     {
         "id": "VAJRA",
@@ -5033,11 +5330,11 @@
             "min": 149,
             "max": 201
         },
-        "image_url": "/static/images/relics/vajra.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/vajra.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 36
+        "compendium_order": 39
     },
     {
         "id": "VAMBRACE",
@@ -5053,11 +5350,11 @@
             "min": 191,
             "max": 259
         },
-        "image_url": "/static/images/relics/vambrace.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/vambrace.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 79
+        "compendium_order": 83
     },
     {
         "id": "VELVET_CHOKER",
@@ -5069,11 +5366,11 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/velvet_choker.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/velvet_choker.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 254
+        "compendium_order": 265
     },
     {
         "id": "VENERABLE_TEA_SET",
@@ -5089,11 +5386,11 @@
             "min": 149,
             "max": 201
         },
-        "image_url": "/static/images/relics/venerable_tea_set.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/venerable_tea_set.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 37
+        "compendium_order": 40
     },
     {
         "id": "FAKE_VENERABLE_TEA_SET",
@@ -5109,11 +5406,11 @@
             "min": 42,
             "max": 57
         },
-        "image_url": "/static/images/relics/fake_venerable_tea_set.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/fake_venerable_tea_set.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 292
+        "compendium_order": 310
     },
     {
         "id": "VERY_HOT_COCOA",
@@ -5125,11 +5422,11 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/very_hot_cocoa.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/very_hot_cocoa.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 255
+        "compendium_order": 266
     },
     {
         "id": "VEXING_PUZZLEBOX",
@@ -5145,11 +5442,11 @@
             "min": 234,
             "max": 316
         },
-        "image_url": "/static/images/relics/vexing_puzzlebox.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/vexing_puzzlebox.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 127
+        "compendium_order": 135
     },
     {
         "id": "VITRUVIAN_MINION",
@@ -5165,11 +5462,11 @@
             "min": 170,
             "max": 230
         },
-        "image_url": "/static/images/relics/vitruvian_minion.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/vitruvian_minion.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 158
+        "compendium_order": 167
     },
     {
         "id": "WAR_HAMMER",
@@ -5181,11 +5478,11 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/war_hammer.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/war_hammer.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 256
+        "compendium_order": 267
     },
     {
         "id": "WAR_PAINT",
@@ -5201,11 +5498,11 @@
             "min": 149,
             "max": 201
         },
-        "image_url": "/static/images/relics/war_paint.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/war_paint.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 38
+        "compendium_order": 41
     },
     {
         "id": "WHETSTONE",
@@ -5221,11 +5518,11 @@
             "min": 149,
             "max": 201
         },
-        "image_url": "/static/images/relics/whetstone.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/whetstone.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 39
+        "compendium_order": 42
     },
     {
         "id": "WHISPERING_EARRING",
@@ -5237,17 +5534,17 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/whispering_earring.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/whispering_earring.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 257
+        "compendium_order": 268
     },
     {
         "id": "WHITE_BEAST_STATUE",
         "name": "White Beast Statue",
-        "description": "Potions always appear in combat rewards.",
-        "description_raw": "Potions always appear in combat rewards.",
+        "description": "[gold]Potions[/gold] always appear in combat rewards.",
+        "description_raw": "[gold]Potions[/gold] always appear in combat rewards.",
         "flavor": "[red]Details for this relic will be revealed in the future...[/red]",
         "rarity": "Rare Relic",
         "rarity_key": "Rare",
@@ -5257,11 +5554,11 @@
             "min": 234,
             "max": 316
         },
-        "image_url": "/static/images/relics/white_beast_statue.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/white_beast_statue.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 128
+        "compendium_order": 136
     },
     {
         "id": "WHITE_STAR",
@@ -5277,11 +5574,31 @@
             "min": 234,
             "max": 316
         },
-        "image_url": "/static/images/relics/white_star.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/white_star.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 129
+        "compendium_order": 137
+    },
+    {
+        "id": "WHITTLING_KNIFE",
+        "name": "Whittling Knife",
+        "description": "Whenever you shuffle your [gold]Draw Pile[/gold], gain [blue]5[/blue] [gold]Aim[/gold].",
+        "description_raw": "Whenever you shuffle your [gold]Draw Pile[/gold], gain [blue]{AimPower}[/blue] [gold]Aim[/gold].",
+        "flavor": "PLACEHOLDER",
+        "rarity": "Uncommon Relic",
+        "rarity_key": "Uncommon",
+        "pool": "fool",
+        "merchant_price": {
+            "base": 225,
+            "min": 191,
+            "max": 259
+        },
+        "image_url": "/static/images/beta/v0.114.0/relics/whittling_knife.webp",
+        "image_variants": null,
+        "name_variants": null,
+        "notes": null,
+        "compendium_order": 84
     },
     {
         "id": "WING_CHARM",
@@ -5297,11 +5614,11 @@
             "min": 170,
             "max": 230
         },
-        "image_url": "/static/images/relics/wing_charm.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/wing_charm.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 159
+        "compendium_order": 168
     },
     {
         "id": "WINGED_BOOTS",
@@ -5313,11 +5630,11 @@
         "rarity_key": "Ancient",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/winged_boots.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/winged_boots.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 258
+        "compendium_order": 269
     },
     {
         "id": "WONGO_CUSTOMER_APPRECIATION_BADGE",
@@ -5329,11 +5646,11 @@
         "rarity_key": "Event",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/wongo_customer_appreciation_badge.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/wongo_customer_appreciation_badge.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 293
+        "compendium_order": 311
     },
     {
         "id": "WONGOS_MYSTERY_TICKET",
@@ -5345,11 +5662,27 @@
         "rarity_key": "Event",
         "pool": "shared",
         "merchant_price": null,
-        "image_url": "/static/images/relics/wongos_mystery_ticket.webp",
+        "image_url": "/static/images/beta/v0.114.0/relics/wongos_mystery_ticket.webp",
         "image_variants": null,
         "name_variants": null,
         "notes": null,
-        "compendium_order": 294
+        "compendium_order": 312
+    },
+    {
+        "id": "WUPPY",
+        "name": "Wuppy",
+        "description": "[gold]Wuppy[/gold] has [blue]60[/blue]/[blue]60[/blue] HP. [gold]Wuppy[/gold] absorbs ALL attack damage in combat.",
+        "description_raw": "[gold]Wuppy[/gold] has [blue]{CurrentHp}[/blue]/[blue]{MaxHp}[/blue] HP. [gold]Wuppy[/gold] absorbs ALL attack damage in combat.",
+        "flavor": "[red]Details for this relic will be revealed in the future...[/red]",
+        "rarity": "Event Relic",
+        "rarity_key": "Event",
+        "pool": "shared",
+        "merchant_price": null,
+        "image_url": "/static/images/beta/v0.114.0/relics/wuppy.webp",
+        "image_variants": null,
+        "name_variants": null,
+        "notes": null,
+        "compendium_order": 313
     },
     {
         "id": "YUMMY_COOKIE",
@@ -5363,14 +5696,15 @@
         "merchant_price": null,
         "image_url": "/static/images/relics/yummy_cookie.webp",
         "image_variants": {
-            "Ironclad": "/static/images/relics/yummy_cookie_ironclad.webp",
-            "Silent": "/static/images/relics/yummy_cookie_silent.webp",
-            "Defect": "/static/images/relics/yummy_cookie_defect.webp",
+            "Ironclad": "/static/images/beta/v0.114.0/relics/yummy_cookie_ironclad.webp",
+            "Silent": "/static/images/beta/v0.114.0/relics/yummy_cookie_silent.webp",
+            "Defect": "/static/images/beta/v0.114.0/relics/yummy_cookie_defect.webp",
             "Necrobinder": "/static/images/relics/yummy_cookie_necrobinder.webp",
-            "Regent": "/static/images/relics/yummy_cookie_regent.webp"
+            "Regent": "/static/images/beta/v0.114.0/relics/yummy_cookie_regent.webp",
+            "Fool": "/static/images/beta/v0.114.0/relics/yummy_cookie_fool.webp"
         },
         "name_variants": null,
         "notes": null,
-        "compendium_order": 259
+        "compendium_order": 270
     }
 ]

@@ -3,11 +3,11 @@ import time
 import json
 import requests
 
-API_URL = "https://beta.spire-codex.com/api/"
+API_URL = "https://spire-codex.com/api/"
 ONE_WEEK_IN_SECONDS = 7 * 24 * 60 * 60
 
 def get_json(filename, api_endpoint, keys_to_keep=None):
-    url = API_URL + api_endpoint
+    url = API_URL + api_endpoint + "?channel=beta"
     needs_update = True
     if os.path.exists(filename):
         file_age = time.time() - os.path.getmtime(filename)
