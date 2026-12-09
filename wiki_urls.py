@@ -1,11 +1,11 @@
 import re
 import get_json
 
-with open("cards.json") as f:
-    _monster_json = get_json.get_json("monsters.json", "monsters", ["id", "name", "type", "image_url"])
-    _cards_json = get_json.get_json("cards.json", "cards", ["id", "name", "image_url_card", "image_url_card_upg"])
-    _relics_json = get_json.get_json("relics.json", "relics", ["id", "name", "image_url"])
+_monster_json = get_json.get_json("monsters.json", "monsters", ["id", "name", "type", "image_url"])
+_cards_json = get_json.get_json("cards.json", "cards", ["id", "name", "image_url_card", "image_url_card_upg"])
+_relics_json = get_json.get_json("relics.json", "relics", ["id", "name", "image_url"])
 _MONSTER_BY_ID = {r["id"]: r for r in _monster_json}
+_CARDS_BY_ID = {r["id"]: r for r in _cards_json}
 _CARDS_BY_NAME = {r["name"]: r for r in _cards_json}
 _RELICS_BY_NAME = {r["name"]: r for r in _relics_json}
 # ── Card name fixes ───────────────────────────────────────────────────────────
@@ -42,13 +42,21 @@ gif_cards = ["Mad Science"]\
 
 def wiki_image_url(card_name: str, character: str, upgraded: bool, beta: bool) -> str:
     if card_name in gif_cards:
-            return f"https://slaythespire.wiki.gg/images/StS2_Colorless-MadScience.gif"
+        return "https://slaythespire.wiki.gg/images/StS2_Colorless-MadScience.gif"
     if beta:
         beta_card = re.sub(r"[ ]", "_", card_name)
         beta_card = re.sub(r"[^a-zA-Z0-9_]", "", beta_card).lower()
         return f"https://cdn.spire-codex.com/game/v0.107.1/cards/beta/{beta_card}_plus.webp" if upgraded else f"https://cdn.spire-codex.com/game/v0.107.1/cards/beta/{beta_card}.webp"
-    image_url = _CARDS_BY_NAME.get(card_name).get("image_url_card_upg" if upgraded else "image_url_card")
-    return image_url
+    card_entry = None
+    if card_name in ("Strike", "Defend") and character:
+        card_entry = _CARDS_BY_ID.get(f"{card_name.upper()}_{character.upper()}")
+    if card_entry is None:
+        card_entry = _CARDS_BY_NAME.get(card_name)
+    if not card_entry:
+        return ""
+    if upgraded:
+        return card_entry.get("image_url_card_upg") or card_entry.get("image_url_card") or ""
+    return card_entry.get("image_url_card") or ""
 
 def wiki_enemy_image_url(enemy_name: str) -> str:
     if enemy_name == "Doormaker":
@@ -58,6 +66,8 @@ def wiki_enemy_image_url(enemy_name: str) -> str:
     elif enemy_name == "Rocket":
         return "https://slaythespire.wiki.gg/images/StS2_Rocket.png?c9aae6=&format=original"
     image_url = _MONSTER_BY_ID.get(enemy_name.upper(), {}).get("image_url")
+    if not image_url:
+        return ""
     return f"https://spire-codex.com{image_url}"
 
 def wiki_relic_image_url(relic_name: str) -> str:

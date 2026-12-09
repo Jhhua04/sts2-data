@@ -1,10 +1,10 @@
 import json
 import os
+import time
 import streamlit as st
 import parse_card_info
 import parse_enemy_info
 import parse_run_history
-import parse_relic_info
 
 
 def detect_player_ids(folder_path: str) -> set:
@@ -20,8 +20,7 @@ def detect_player_ids(folder_path: str) -> set:
         try:
             with open(file_path, "r", encoding="utf-8") as file:
                 data = json.load(file)
-            players = data.get("players", [{}])
-            for p in players:
+            for p in data.get("players", [{}]):
                 pid = p.get("id")
                 if pid is not None:
                     all_player_ids.add(pid)
@@ -34,47 +33,161 @@ def detect_player_ids(folder_path: str) -> set:
 
 
 @st.cache_data
-def load_all_run_data(folder_path, player_id):
-    parse_card_info.cards = {}
-    parse_card_info.mp_cards = {}
-    parse_relic_info.relics = {}
-    parse_relic_info.mp_relics = {}
-    parse_card_info.total_solo_runs = 0
-    parse_card_info.total_mp_runs = 0
+def detect_player_ids_from_bytes(uploaded_payload: tuple[tuple[str, bytes], ...]) -> set:
+    all_player_ids = set()
+    for file_name, raw_bytes in uploaded_payload:
+        if not file_name.endswith(".run"):
+            continue
+        try:
+            data = json.loads(raw_bytes.decode("utf-8"))
+            for p in data.get("players", [{}]):
+                pid = p.get("id")
+                if pid is not None:
+                    all_player_ids.add(pid)
+        except Exception as e:
+            print(
+                f"Error processing {file_name}: {e} "
+                f"on line {e.__traceback__.tb_lineno} in {os.path.basename(__file__)}"
+            )
+    return all_player_ids
 
-    parse_enemy_info.encounter_dict = {}
-    parse_enemy_info.monster_dict = {}
-    parse_enemy_info.encounter_to_monster = {}
-    parse_enemy_info.encounter_dict_mp = {}
-    parse_enemy_info.monster_dict_mp = {}
-    parse_enemy_info.encounter_killed_mp = {}
-    parse_enemy_info.encounter_category = {}
-    parse_enemy_info.monster_category = {}
-    parse_enemy_info.encounter_killed = {}
 
-    parse_run_history.solo_runs.clear()
-    parse_run_history.mp_runs.clear()
+def _parse_run_entries(run_entries, player_id, asc10_only: bool = False):
+    """Parse an iterable of (run_id, fallback_ts, data_dict) in a single stateless pass."""
+    cards = {}
+    mp_cards = {}
+    relics = {}
+    mp_relics = {}
+    total_solo_runs = 0
+    total_mp_runs = 0
 
-    parse_card_info.read_all_files_in_folder(folder_path, player_id)
-    parse_enemy_info.read_all_files_in_folder(folder_path, player_id)
-    parse_run_history.read_all_files_in_folder(folder_path, player_id)
-    
+    encounter_dict = {}
+    monster_dict = {}
+    encounter_to_monster = {}
+    encounter_dict_mp = {}
+    monster_dict_mp = {}
+    encounter_killed_mp = {}
+    encounter_category = {}
+    monster_category = {}
+    encounter_killed = {}
+
+    solo_runs = []
+    mp_runs = []
+
+    for run_id, fallback_ts, data in run_entries:
+        try:
+            if asc10_only and data.get("ascension", 0) != 10:
+                continue
+            if parse_card_info.process_run_data(data, cards, relics, is_multiplayer=False, player_id=player_id):
+                total_solo_runs += 1
+            if parse_card_info.process_run_data(data, mp_cards, mp_relics, is_multiplayer=True, player_id=player_id):
+                total_mp_runs += 1
+
+            parse_enemy_info.process_run_data(
+                data,
+                encounter_dict,
+                monster_dict,
+                encounter_killed,
+                encounter_to_monster,
+                encounter_category,
+                monster_category,
+                is_multiplayer=False,
+                player_id=player_id,
+            )
+            parse_enemy_info.process_run_data(
+                data,
+                encounter_dict_mp,
+                monster_dict_mp,
+                encounter_killed_mp,
+                encounter_to_monster,
+                encounter_category,
+                monster_category,
+                is_multiplayer=True,
+                player_id=player_id,
+            )
+
+            parse_run_history.process_run_data(
+                data, run_id, fallback_ts, solo_runs, mp_runs, player_id=player_id
+            )
+        except Exception as e:
+            print(
+                f"Error processing {run_id}.run: {e} "
+                f"on line {e.__traceback__.tb_lineno} in {os.path.basename(__file__)}"
+            )
+
+    solo_runs.sort(key=lambda r: r["timestamp"], reverse=True)
+    mp_runs.sort(key=lambda r: r["timestamp"], reverse=True)
+
     return (
-        dict(parse_card_info.cards),
-        dict(parse_card_info.mp_cards),
-        dict(parse_relic_info.relics),
-        dict(parse_relic_info.mp_relics),
-        parse_card_info.total_solo_runs,
-        parse_card_info.total_mp_runs,
-        dict(parse_enemy_info.encounter_dict),
-        dict(parse_enemy_info.monster_dict),
-        dict(parse_enemy_info.encounter_to_monster),
-        dict(parse_enemy_info.encounter_dict_mp),
-        dict(parse_enemy_info.monster_dict_mp),
-        dict(parse_enemy_info.encounter_killed_mp),
-        dict(parse_enemy_info.encounter_category),
-        dict(parse_enemy_info.monster_category),
-        dict(parse_enemy_info.encounter_killed),
-        list(parse_run_history.solo_runs),
-        list(parse_run_history.mp_runs),
+        cards,
+        mp_cards,
+        relics,
+        mp_relics,
+        total_solo_runs,
+        total_mp_runs,
+        encounter_dict,
+        monster_dict,
+        encounter_to_monster,
+        encounter_dict_mp,
+        monster_dict_mp,
+        encounter_killed_mp,
+        encounter_category,
+        monster_category,
+        encounter_killed,
+        solo_runs,
+        mp_runs,
     )
+
+
+def _iter_folder_runs(folder_path: str):
+    if not os.path.exists(folder_path):
+        print(f"Folder not found: {folder_path}")
+        return
+    for file_name in os.listdir(folder_path):
+        if not file_name.endswith(".run"):
+            continue
+        file_path = os.path.join(folder_path, file_name)
+        try:
+            with open(file_path, "r", encoding="utf-8") as f:
+                data = json.load(f)
+            run_id = os.path.splitext(file_name)[0]
+            fallback_ts = int(os.path.getmtime(file_path))
+            yield run_id, fallback_ts, data
+        except Exception as e:
+            print(f"Error reading {file_name}: {e}")
+
+
+def _iter_uploaded_runs(uploaded_payload: tuple[tuple[str, bytes], ...]):
+    now_ts = int(time.time())
+    for file_name, raw_bytes in uploaded_payload:
+        if not file_name.endswith(".run"):
+            continue
+        try:
+            data = json.loads(raw_bytes.decode("utf-8"))
+            run_id = os.path.splitext(os.path.basename(file_name))[0]
+            yield run_id, now_ts, data
+        except Exception as e:
+            print(f"Error reading {file_name}: {e}")
+
+
+CACHE_VERSION = 4
+
+
+@st.cache_data
+def load_all_run_data(
+    folder_path: str,
+    player_id,
+    asc10_only: bool = False,
+    cache_version: int = CACHE_VERSION,
+):
+    return _parse_run_entries(_iter_folder_runs(folder_path), player_id, asc10_only=asc10_only)
+
+
+@st.cache_data
+def load_uploaded_run_data(
+    uploaded_payload: tuple[tuple[str, bytes], ...],
+    player_id,
+    asc10_only: bool = False,
+    cache_version: int = CACHE_VERSION,
+):
+    return _parse_run_entries(_iter_uploaded_runs(uploaded_payload), player_id, asc10_only=asc10_only)

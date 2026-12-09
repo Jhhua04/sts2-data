@@ -17,7 +17,10 @@ DESCRIPTION_REGEX = re.compile(r'\[.*?\]')
 def get_relic_descriptions(relic_name: str) -> str:
     if relic_name in _description_cache:
         return _description_cache[relic_name]
-    description = _RELIC_BY_ID[relic_name]["description"]
+    entry = _RELIC_BY_ID.get(relic_name)
+    if not entry:
+        return ""
+    description = entry.get("description", "")
     cleaned = DESCRIPTION_REGEX.sub('', description)
     _description_cache[relic_name] = cleaned
     return cleaned
@@ -71,7 +74,9 @@ def handle_ancient_relic_choices(point, relic_dict: dict):
         if current_relic_id in _SEAGLASS_IDS:
             current_relic_id = "RELIC.SEA_GLASS"
         if relic.get('was_chosen') and current_relic_id == "RELIC.TOUCH_OF_OROBAS":
-            current_relic_id = player_stats[0].get('relic_choices')[1].get('choice')
+            relic_choices = player_stats[0].get('relic_choices') or []
+            if len(relic_choices) > 1 and relic_choices[1].get('choice'):
+                current_relic_id = relic_choices[1].get('choice')
         r = _ensure_relic(current_relic_id, relic_dict)
         if relic.get('was_chosen') == True:
             r.times_taken += 1
@@ -81,8 +86,8 @@ def record_relic_wins(player_data, relic_dict: dict):
     """Mark every relic the player held at run end as a win."""
     for r in player_data[0].get('relics', []):
         relic_id = r.get('id')
-        relic_obj =_ensure_relic(relic_id, relic_dict)
         if relic_id:
+            relic_obj = _ensure_relic(relic_id, relic_dict)
             relic_obj.times_won += 1
 
 

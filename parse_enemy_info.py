@@ -18,94 +18,205 @@ monster_dict_mp = {}
 encounter_killed_mp = {}
 
 
-with open("cards.json") as f:
-    _monster_json = get_json.get_json("monsters.json", "monsters", ["id", "name", "type", "image_url"])
+_monster_json = get_json.get_json("monsters.json", "monsters", ["id", "name", "type", "image_url"])
 _MONSTER_BY_ID = {r["id"]: r for r in _monster_json}
+_COMPANION_MONSTERS = {"OSTY", "BYRDINE_MONSTER", "WUPPY", "BYRDPIP", "PAELS_LEGION"}
+_CATEGORY_PRIORITY = {"weak": 0, "normal": 1, "elite": 2, "boss": 3}
 
 def get_averages(dict):
     for key in dict:
         avg = sum(dict[key]) / len(dict[key])
         print(f"{key}: {round(avg)}") 
 
-def process_encounter(point, encounter_dict, monster_dict, is_multiplayer, category="normal", player_id=PLAYER_ID):
+def _parse_player_id(player_id):
+    try:
+        return int(player_id)
+    except (TypeError, ValueError):
+        return None
+
+
+def process_encounter(
+    point,
+    enc_dict,
+    mon_dict,
+    is_multiplayer,
+    category="normal",
+    player_id=PLAYER_ID,
+    enc_to_mon=None,
+    enc_cat=None,
+    mon_cat=None,
+):
+    if enc_to_mon is None:
+        enc_to_mon = encounter_to_monster
+    if enc_cat is None:
+        enc_cat = encounter_category
+    if mon_cat is None:
+        mon_cat = monster_category
+
     rooms = point.get('rooms', [{}])
+    if not rooms:
+        return
     encounter_type = rooms[0].get('model_id')
-    monsters = rooms[0].get("monster_ids")
-    if monsters[0] == "MONSTER.DOOR":
-        monsters[0] = "MONSTER.DOORMAKER"
+    monsters = rooms[0].get("monster_ids") or []
+    if not encounter_type or not monsters:
+        return
+
+    monsters = ["MONSTER.DOORMAKER" if i == 0 and m == "MONSTER.DOOR" else m for i, m in enumerate(monsters)]
+
     if is_multiplayer:
+        target_pid = _parse_player_id(player_id)
+        if target_pid is None:
+            return
         my_stats = next(
-                        (p for p in point.get('player_stats', []) if p.get('player_id') == int(player_id)),
-                        None
-                    )
+            (p for p in point.get('player_stats', []) if p.get('player_id') == target_pid),
+            None,
+        )
         if my_stats is None:
             return
-        point = {**point, 'player_stats': [my_stats]}
-    damage_taken = point.get('player_stats')[0].get("damage_taken")
-    
+        damage_taken = my_stats.get("damage_taken")
+        potions_used = len(my_stats.get("potion_used") or [])
+    else:
+        player_stats = point.get('player_stats') or [{}]
+        damage_taken = player_stats[0].get("damage_taken")
+        potions_used = len(player_stats[0].get("potion_used") or [])
+
+    if damage_taken is None:
+        return
+
+    turns_taken = rooms[0].get("turns_taken")
+    fight_entry = {
+        "dmg": damage_taken,
+        "turns": turns_taken,
+        "potions": potions_used,
+    }
+
     encounter_type = encounter_type.split('.')[-1]
-    if encounter_type not in encounter_to_monster:
-        encounter_to_monster[encounter_type] = []
-        for monster in monsters:
-            monster = monster.split('.')[-1]
-            if monster in {"OSTY", "BYRDINE_MONSTER", "WUPPY"}:
-                continue
-            encounter_to_monster[encounter_type].append(monster)
-    if encounter_type not in encounter_dict:
-        encounter_dict[encounter_type] = []
-    encounter_dict[encounter_type].append(damage_taken)
-    encounter_category[encounter_type] = category
+    if category == "normal" and encounter_type.upper().endswith("_WEAK"):
+        category = "weak"
+    if encounter_type not in enc_to_mon:
+        enc_to_mon[encounter_type] = [
+            m.split('.')[-1] for m in monsters if m.split('.')[-1] not in _COMPANION_MONSTERS
+        ]
+    enc_dict.setdefault(encounter_type, []).append(fight_entry)
+    enc_cat[encounter_type] = category
 
     dupe = set()
     for monster in monsters:
         monster = monster.split('.')[-1]
-        if monster not in monster_dict:
-            monster_dict[monster] = []
-        if monster in dupe:
+        if monster in _COMPANION_MONSTERS or monster in dupe:
             continue
-        monster_dict[monster].append(damage_taken)
+        mon_dict.setdefault(monster, []).append(fight_entry)
         dupe.add(monster)
-        monster_category[monster] = category
+        prev_cat = mon_cat.get(monster)
+        if prev_cat is None or _CATEGORY_PRIORITY.get(category, 0) > _CATEGORY_PRIORITY.get(prev_cat, 0):
+            mon_cat[monster] = category
 
-def process_unknown_encounter(point, encounter_dict, monster_dict, is_multiplayer: bool, player_id=PLAYER_ID):
+
+def process_unknown_encounter(
+    point,
+    enc_dict,
+    mon_dict,
+    is_multiplayer: bool,
+    player_id=PLAYER_ID,
+    enc_to_mon=None,
+    enc_cat=None,
+    mon_cat=None,
+):
     rooms = point.get('rooms', [{}])
-    if rooms[0].get('room_type') == "monster":
-        process_encounter(point, encounter_dict, monster_dict, is_multiplayer, player_id)
+    if rooms and rooms[0].get('room_type') == "monster":
+        process_encounter(
+            point,
+            enc_dict,
+            mon_dict,
+            is_multiplayer,
+            category="normal",
+            player_id=player_id,
+            enc_to_mon=enc_to_mon,
+            enc_cat=enc_cat,
+            mon_cat=mon_cat,
+        )
 
-def read_file(file_path, encounter_dict, monster_dict, is_multiplayer: bool, player_id=PLAYER_ID):
+
+def process_run_data(
+    data: dict,
+    enc_dict: dict,
+    mon_dict: dict,
+    killed_dict: dict,
+    enc_to_mon: dict,
+    enc_cat: dict,
+    mon_cat: dict,
+    is_multiplayer: bool,
+    player_id=PLAYER_ID,
+):
+    map_data = data.get('map_point_history', [])
+    if not map_data or not map_data[0]:
+        return
+
+    if data.get('was_abandoned') == True:
+        return
+
+    run_is_multiplayer = len(map_data[0][0].get('player_stats', [])) > 1
+    if run_is_multiplayer != is_multiplayer:
+        return
+
+    if is_multiplayer:
+        target_pid = _parse_player_id(player_id)
+        if target_pid is None:
+            return
+        if not any(p.get('id') == target_pid for p in data.get('players', [])):
+            return
+
+    killed_by = data.get('killed_by_encounter', "")
+    if killed_by and killed_by != "NONE.NONE":
+        killed_key = killed_by.split('.')[-1]
+        killed_dict[killed_key] = killed_dict.get(killed_key, 0) + 1
+
+    for act in map_data:
+        for point in act:
+            point_type = point.get("map_point_type")
+            if point_type in ("monster", "elite", "boss"):
+                cat = "normal" if point_type == "monster" else point_type
+                process_encounter(
+                    point,
+                    enc_dict,
+                    mon_dict,
+                    is_multiplayer,
+                    category=cat,
+                    player_id=player_id,
+                    enc_to_mon=enc_to_mon,
+                    enc_cat=enc_cat,
+                    mon_cat=mon_cat,
+                )
+            elif point_type == "unknown":
+                process_unknown_encounter(
+                    point,
+                    enc_dict,
+                    mon_dict,
+                    is_multiplayer,
+                    player_id=player_id,
+                    enc_to_mon=enc_to_mon,
+                    enc_cat=enc_cat,
+                    mon_cat=mon_cat,
+                )
+
+
+def read_file(file_path, enc_dict, mon_dict, is_multiplayer: bool, player_id=PLAYER_ID):
     try:
         with open(file_path, 'r', encoding='utf-8') as file:
             data = json.load(file)
 
-        map_data = data.get('map_point_history', [])
-        if not map_data:
-            return
-            
-        # Validation for abandoned or multiplayer
-        if data.get('was_abandoned') == True:
-            return
-        
-        run_is_multiplayer = len(map_data[0][0].get('player_stats')) > 1
-        if run_is_multiplayer != is_multiplayer:
-            return
-
-        killed_by = data.get('killed_by_encounter', "")
-        if killed_by and killed_by != "NONE.NONE" and is_multiplayer:
-            encounter_killed_mp[killed_by.split('.')[-1]] = encounter_killed.get(killed_by.split('.')[-1], 0) + 1
-        elif killed_by and killed_by != "NONE.NONE" and is_multiplayer == False:
-            encounter_killed[killed_by.split('.')[-1]] = encounter_killed.get(killed_by.split('.')[-1], 0) + 1
-        
-        for act in map_data:
-            for point in act:
-                if point.get("map_point_type") in ["monster", "elite", "boss"]:
-                    cat = point.get("map_point_type")  # "monster" -> normal, "elite", "boss"
-                    if cat == "monster":
-                        cat = "normal"
-                    #print(cat)
-                    process_encounter(point, encounter_dict, monster_dict, is_multiplayer, cat, player_id)
-                elif point.get("map_point_type") == "unknown":
-                    process_unknown_encounter(point, encounter_dict, monster_dict, is_multiplayer)
-        
+        killed_dict = encounter_killed_mp if is_multiplayer else encounter_killed
+        process_run_data(
+            data,
+            enc_dict,
+            mon_dict,
+            killed_dict,
+            encounter_to_monster,
+            encounter_category,
+            monster_category,
+            is_multiplayer,
+            player_id,
+        )
     except (FileNotFoundError, json.JSONDecodeError, Exception) as e:
         print(f"Error processing {os.path.basename(file_path)}: {e} on line {e.__traceback__.tb_lineno} in {os.path.basename(__file__)}")
 

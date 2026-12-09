@@ -56,19 +56,19 @@ def _get_deck(player_entry: dict) -> list:
 
 # ── File reader ───────────────────────────────────────────────────────────────
 
-def read_file(file_path: str, player_id=PLAYER_ID):
+def _parse_player_id(player_id):
     try:
-        with open(file_path, "r", encoding="utf-8") as f:
-            data = json.load(f)
-    except (FileNotFoundError, json.JSONDecodeError, Exception) as e:
-        print(f"Run history: error reading {os.path.basename(file_path)}: {e}")
-        return
+        return int(player_id)
+    except (TypeError, ValueError):
+        return None
 
+
+def process_run_data(data: dict, run_id: str, fallback_ts: int, solo_list: list, mp_list: list, player_id=PLAYER_ID):
     if data.get("was_abandoned"):
         return
 
     map_data = data.get("map_point_history", [])
-    if not map_data:
+    if not map_data or not map_data[0]:
         return
 
     is_multiplayer = len(map_data[0][0].get("player_stats", [])) > 1
@@ -77,26 +77,28 @@ def read_file(file_path: str, player_id=PLAYER_ID):
     floor = _floor_reached(map_data)
     killed = _killed_by(data.get("killed_by_encounter", ""))
     asc = data.get("ascension", 0)
-    run_id = os.path.splitext(os.path.basename(file_path))[0]
 
     # Derive timestamp from filename (STS2 saves are Unix-timestamp named)
     try:
         ts = int(run_id)
     except ValueError:
-        ts = int(os.path.getmtime(file_path))
+        ts = fallback_ts
 
     players = data.get("players", [{}])
 
     if is_multiplayer:
+        target_pid = _parse_player_id(player_id)
+        if target_pid is None:
+            return
         my_player = next(
-            (p for p in players if p.get("id") == int(player_id)), None
+            (p for p in players if p.get("id") == target_pid), None
         )
         if my_player is None:
             return
         char = _clean_class(my_player.get("character", ""))
         ds = _deck_size(my_player)
         deck = _get_deck(my_player)
-        mp_runs.append({
+        mp_list.append({
             "run_id": run_id,
             "is_multiplayer": True,
             "win": win,
@@ -113,7 +115,7 @@ def read_file(file_path: str, player_id=PLAYER_ID):
         char = _clean_class(player.get("character", ""))
         ds = _deck_size(player)
         deck = _get_deck(player)
-        solo_runs.append({
+        solo_list.append({
             "run_id": run_id,
             "is_multiplayer": False,
             "win": win,
@@ -125,6 +127,19 @@ def read_file(file_path: str, player_id=PLAYER_ID):
             "timestamp": ts,
             "killed_by": killed,
         })
+
+
+def read_file(file_path: str, player_id=PLAYER_ID):
+    try:
+        with open(file_path, "r", encoding="utf-8") as f:
+            data = json.load(f)
+    except (FileNotFoundError, json.JSONDecodeError, Exception) as e:
+        print(f"Run history: error reading {os.path.basename(file_path)}: {e}")
+        return
+
+    run_id = os.path.splitext(os.path.basename(file_path))[0]
+    fallback_ts = int(os.path.getmtime(file_path))
+    process_run_data(data, run_id, fallback_ts, solo_runs, mp_runs, player_id)
 
 
 def read_all_files_in_folder(folder_path: str, player_id):

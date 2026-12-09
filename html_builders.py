@@ -1,5 +1,6 @@
 import datetime
 import html
+import math
 import plotly.graph_objects as go
 import re
 from wiki_urls import wiki_enemy_image_url, wiki_image_url, wiki_relic_image_url
@@ -18,26 +19,20 @@ _FILLER_PREFIXES = re.compile(
     r'^(test_subject|encounter|unknown)[_\s]+', re.IGNORECASE
 )
 
+_CATEGORY_SUFFIXES = re.compile(r'_(boss|elite|normal|weak)$', re.IGNORECASE)
+
 def clean_encounter_name(raw_id: str) -> str:
     """Return a clean display name for an encounter ID.
 
     Rules:
-    - Strip known filler prefixes (Test_Subject_, etc.)
-    - If the ID ends with _BOSS or _ELITE, replace the suffix with ' Boss'
-      or ' Elite' so it reads naturally.
-    - Otherwise fall back to normal title-casing.
+    - Strip trailing _BOSS, _ELITE, _NORMAL, or _WEAK suffixes.
+    - Strip known filler prefixes (Test_Subject_, etc.).
+    - Convert SCREAMING_SNAKE or CamelCase into spaced title case.
     """
     part = raw_id.split('.')[-1]  # drop any ENCOUNTER. prefix
 
-    # Detect and strip trailing _BOSS / _ELITE (case-insensitive)
-    suffix = ""
-    part_upper = part.upper()
-    if part_upper.endswith("_BOSS"):
-        suffix = " Boss"
-        part = part[:-5]
-    elif part_upper.endswith("_ELITE"):
-        suffix = " Elite"
-        part = part[:-6]
+    # Strip trailing _BOSS / _ELITE / _NORMAL / _WEAK (case-insensitive)
+    part = _CATEGORY_SUFFIXES.sub("", part)
 
     # Strip generic filler prefixes
     part = _FILLER_PREFIXES.sub("", part)
@@ -47,38 +42,90 @@ def clean_encounter_name(raw_id: str) -> str:
     part = part.replace("_", " ").strip()
     # Then split CamelCase
     part = re.sub(r'(?<=[a-z])(?=[A-Z])', ' ', part)
-    return part.title() + suffix
+    return part.title()
 
 
 # =============================================================================
 # HTML BUILDERS
 # =============================================================================
 
+def _dmg_color(val: float) -> str:
+    if val == 0:
+        return "#00b7ff"
+    if val <= 8:
+        return "#2ecc71"
+    if val <= 18:
+        return "#f0a500"
+    return "#e74c3c"
+
+
+def _fmt_num(val: float) -> str:
+    return str(int(val)) if float(val).is_integer() else f"{val:.1f}"
+
+
+def _format_win_delta(win_delta) -> tuple[str, str, float, float]:
+    """Return (label, color, left_pct, width_pct) for a center-zero diverging win-delta bar."""
+    if win_delta is None or (isinstance(win_delta, float) and math.isnan(win_delta)):
+        return "—", "#888", 50.0, 0.0
+    delta = float(win_delta)
+    if delta > 0.05:
+        w = min(delta / 50.0 * 50.0, 50.0)
+        return f"+{delta:.1f}%", "#2ecc71", 50.0, w
+    if delta < -0.05:
+        w = min(-delta / 50.0 * 50.0, 50.0)
+        return f"{delta:.1f}%", "#e74c3c", 50.0 - w, w
+    return "0.0%", "#9ca3af", 50.0, 0.0
+
+
 def build_enemy_grid_html(rows, mode: str) -> str:
     tiles = []
     for row in rows:
         name = html.escape(str(row["Name"]))
         encounters = int(row["Encounters"])
-        avg_dmg = float(row["Avg Damage Taken"])
+        min_dmg = int(row["Min Damage"])
+        med_dmg = float(row["Median Damage"])
+        max_dmg = int(row["Max Damage"])
+        avg_turns = float(row["Avg Turns"])
+        avg_potions = float(row["Avg Potions"])
         deaths_to = int(row.get("Deaths to", 0))
         members = row.get("Members", "")
 
-        if avg_dmg <= 8:
-            dmg_colour = "#2ecc71"
-        elif avg_dmg <= 18:
-            dmg_colour = "#f0a500"
-        else:
-            dmg_colour = "#e74c3c"
+        min_colour = _dmg_color(min_dmg)
+        med_colour = _dmg_color(med_dmg)
+        max_colour = _dmg_color(max_dmg)
+        med_fmt = _fmt_num(med_dmg)
 
-        dmg_bar_w = min(avg_dmg / 40 * 100, 100)
+        stats_html = (
+            f'    <div class="stat-row">'
+            f'      <span class="stat-label-enemy">Encountered</span>'
+            f'      <span class="stat-val-plain">{encounters}</span>'
+            f'    </div>'
+            + (
+                f'    <div class="stat-row">'
+                f'      <span class="stat-label-enemy">Killed By</span>'
+                f'      <span class="stat-val-plain">{deaths_to}</span>'
+                f'    </div>'
+                if mode == "Encounters" else ""
+            )
+            +   f'<span class="stat-label-enemy">Damage Taken</span>'
+            f'    <div class="dmg-triplet">'
+            f'      <div class="dmg-cell"><span class="dmg-sub">Min</span><span class="dmg-num" style="color:{min_colour}">{min_dmg}</span></div>'
+            f'      <div class="dmg-cell dmg-med"><span class="dmg-sub">Med</span><span class="dmg-num" style="color:{med_colour}">{med_fmt}</span></div>'
+            f'      <div class="dmg-cell"><span class="dmg-sub">Max</span><span class="dmg-num" style="color:{max_colour}">{max_dmg}</span></div>'
+            f'    </div>'
+            f'    <div class="stat-row">'
+            f'      <span class="stat-label-enemy">Avg Turns</span>'
+            f'      <span class="stat-val-plain">{avg_turns:.1f}</span>'
+            f'    </div>'
+            f'    <div class="stat-row">'
+            f'      <span class="stat-label-enemy">Avg Potions</span>'
+            f'      <span class="stat-val-plain">{avg_potions:.2f}</span>'
+            f'    </div>'
+        )
 
         # ── ENCOUNTER TILE: large card, full-size portraits side by side ──────
         if mode == "Encounters" and members:
             member_list = [m.strip() for m in members.split(",") if m.strip()]
-            seen: dict = {}
-            for m in member_list:
-                seen[m] = seen.get(m, 0) + 1
-
             portrait_parts = []
             for m in member_list:
                 murl = wiki_enemy_image_url(m)
@@ -103,21 +150,7 @@ def build_enemy_grid_html(rows, mode: str) -> str:
                 f'  <div class="enc-portraits-row">{portraits_html}</div>'
                 f'  <div class="card-body">'
                 f'    <div class="card-name enc-name">{name.replace("_", " ")}</div>'
-                f'    <div class="stat-row">'
-                f'      <span class="stat-label-enemy">Encountered</span>'
-                f'      <span class="stat-val-plain">{encounters}</span>'
-                f'    </div>'
-                f'    <div class="stat-row">'
-                f'      <span class="stat-label-enemy">Killed By</span>'
-                f'      <span class="stat-val-plain">{deaths_to}</span>'
-                f'    </div>'
-                f'    <div class="stat-row">'
-                f'      <span class="stat-label">Dmg</span>'
-                f'      <div class="bar-wrap">'
-                f'        <div class="bar-fill" style="width:{dmg_bar_w:.1f}%;background:{dmg_colour}"></div>'
-                f'      </div>'
-                f'      <span class="stat-val" style="color:{dmg_colour}">{avg_dmg:.1f}</span>'
-                f'    </div>'
+                f'{stats_html}'
                 f'  </div>'
                 f'</div>'
             )
@@ -140,17 +173,7 @@ def build_enemy_grid_html(rows, mode: str) -> str:
                 f'  </div>'
                 f'  <div class="card-body">'
                 f'    <div class="card-name enc-name">{name.replace("_", " ")}</div>'
-                f'    <div class="stat-row">'
-                f'      <span class="stat-label-enemy">Encountered</span>'
-                f'      <span class="stat-val-plain">{encounters}</span>'
-                f'    </div>'
-                f'    <div class="stat-row">'
-                f'      <span class="stat-label">Dmg</span>'
-                f'      <div class="bar-wrap">'
-                f'        <div class="bar-fill" style="width:{dmg_bar_w:.1f}%;background:{dmg_colour}"></div>'
-                f'      </div>'
-                f'      <span class="stat-val" style="color:{dmg_colour}">{avg_dmg:.1f}</span>'
-                f'    </div>'
+                f'{stats_html}'
                 f'  </div>'
                 f'</div>'
             )
@@ -168,12 +191,48 @@ _TYPE_COLORS = {
 }
 
 
+def build_baseline_bar_html(
+    overall_wr: float,
+    char_wr: dict[str, float],
+    selected_char: str | None = None,
+) -> str:
+    """Build a compact horizontal summary bar showing overall and per-character baseline win rates."""
+    pills = []
+    overall_active = not selected_char or selected_char == "Colorless"
+    overall_opacity = "1" if overall_active else "0.45"
+    pills.append(
+        f'<span style="background:#a3a3a322;color:#d4d4d8;border:1px solid #a3a3a355;'
+        f'border-radius:6px;padding:3px 9px;font-size:12px;font-weight:600;opacity:{overall_opacity};'
+        f'font-variant-numeric:tabular-nums">Overall: {overall_wr:.1f}%</span>'
+    )
+    for ch in ("Ironclad", "Silent", "Regent", "Necrobinder", "Defect", "Fool"):
+        if ch not in char_wr:
+            continue
+        color = _CHAR_COLORS.get(ch, "#aaa")
+        is_active = not selected_char or selected_char == ch
+        opacity = "1" if is_active else "0.35"
+        ring = f"box-shadow:0 0 0 1px {color};" if selected_char == ch else ""
+        pills.append(
+            f'<span style="background:{color}22;color:{color};border:1px solid {color}55;{ring}'
+            f'border-radius:6px;padding:3px 9px;font-size:12px;font-weight:600;opacity:{opacity};'
+            f'font-variant-numeric:tabular-nums">{html.escape(ch)}: {char_wr[ch]:.1f}%</span>'
+        )
+    return (
+        '<div style="display:flex;flex-wrap:wrap;align-items:center;gap:8px;'
+        'background:#16162a;border:1px solid #2a2a4a;border-radius:10px;padding:8px 12px;margin:4px 0 0">'
+        '<span style="font-size:12px;font-weight:600;color:#8888aa;margin-right:4px">Baseline Win Rates</span>'
+        + "".join(pills)
+        + '</div>'
+    )
+
+
 def build_card_grid_html(rows, upgraded: bool, beta: bool) -> str:
     """Build the card grid tiles for the Cards page.
 
     `rows` is an iterable of dict-like records (e.g. from
     `df.to_dict("records")`) with keys: Card Name, Card Class, Type,
-    Rarity, Cost, Offered, Picked, Wins, Pick Rate (%), Win Rate (%).
+    Rarity, Cost, Offered, Picked, Wins, Pick Rate (%), Win Rate (%),
+    Win Delta (%), Baseline (%).
     """
     tiles = []
     for row in rows:
@@ -188,6 +247,8 @@ def build_card_grid_html(rows, upgraded: bool, beta: bool) -> str:
         wins = int(row["Wins"])
         pick_rate = float(row["Pick Rate (%)"])
         win_rate = float(row["Win Rate (%)"])
+        baseline = float(row.get("Baseline (%)", 0.0))
+        win_delta = row.get("Win Delta (%)")
 
         # Raw (unescaped) values are used for URL building and dict
         # lookups so HTML-escaping doesn't corrupt slugs or miss
@@ -195,15 +256,7 @@ def build_card_grid_html(rows, upgraded: bool, beta: bool) -> str:
         img_url = wiki_image_url(raw_name, raw_character, upgraded, beta)
         initials = "".join(w[0] for w in raw_name.split()[:2]).upper()
 
-        if win_rate >= 50:
-            wr_colour = "#2ecc71"
-        elif win_rate >= 25:
-            wr_colour = "#f0a500"
-        else:
-            wr_colour = "#e74c3c"
-
-        pr_bar = min(pick_rate, 100)
-        wr_bar = min(win_rate, 100)
+        delta_text, delta_color, delta_left, delta_width = _format_win_delta(win_delta)
 
         badge_color = _CHAR_COLORS.get(raw_character, "#555")
         type_color = _TYPE_COLORS.get(raw_type, "#555")
@@ -211,11 +264,11 @@ def build_card_grid_html(rows, upgraded: bool, beta: bool) -> str:
             f'<div class="tt-title">{name}</div>'
             f'<div class="tt-char" style="color:{badge_color}">{character}</div>'
             f'<table class="tt-table">'
-            f'<tr><td>Offered</td><td>{offered}</td></tr>'
-            f'<tr><td>Picked</td><td>{picked}</td></tr>'
+            f'<tr><td>Picked</td><td>{picked} / {offered} ({pick_rate:.1f}%)</td></tr>'
             f'<tr><td>Wins with card</td><td>{wins}</td></tr>'
-            f'<tr><td>Pick rate</td><td>{pick_rate:.1f}%</td></tr>'
-            f'<tr><td>Win rate</td><td style="color:{wr_colour};font-weight:600">{win_rate:.1f}%</td></tr>'
+            f'<tr><td>Win rate</td><td>{win_rate:.1f}%</td></tr>'
+            f'<tr><td>Baseline</td><td>{baseline:.1f}%</td></tr>'
+            f'<tr><td>Win delta</td><td style="color:{delta_color};font-weight:600">{delta_text}</td></tr>'
             f'</table>'
         ).replace('"', '&quot;')
 
@@ -234,13 +287,18 @@ def build_card_grid_html(rows, upgraded: bool, beta: bool) -> str:
             f'border:1px solid {type_color}55">{card_type}</div>'
             f'    <div class="stat-row">'
             f'      <span class="stat-label">Pick</span>'
-            f'      <div class="bar-wrap"><div class="bar-fill bar-blue" style="width:{pr_bar}%"></div></div>'
-            f'      <span class="stat-val">{pick_rate:.1f}%</span>'
+            f'      <span class="stat-ratio">{picked} / {offered}</span>'
             f'    </div>'
             f'    <div class="stat-row">'
             f'      <span class="stat-label">Win</span>'
-            f'      <div class="bar-wrap"><div class="bar-fill" style="width:{wr_bar}%;background:{wr_colour}"></div></div>'
-            f'      <span class="stat-val" style="color:{wr_colour}">{win_rate:.1f}%</span>'
+            f'      <div class="delta-bar-col">'
+            f'        <div class="delta-bar-wrap">'
+            f'          <div class="delta-bar-mid"></div>'
+            f'          <div class="delta-bar-fill" style="left:{delta_left:.1f}%;width:{delta_width:.1f}%;background:{delta_color}"></div>'
+            f'        </div>'
+            f'        <span class="delta-base-label">Base {baseline:.1f}%</span>'
+            f'      </div>'
+            f'      <span class="stat-val-delta" style="color:{delta_color}">{delta_text}</span>'
             f'    </div>'
             f'  </div>'
             f'</div>'
@@ -256,16 +314,11 @@ def build_relic_grid_html(rows) -> str:
         picked = int(row["Taken"])
         wins = int(row["Wins"])
         win_rate = float(row["Win Rate (%)"])
+        baseline = float(row.get("Baseline (%)", 0.0))
+        win_delta = row.get("Win Delta (%)")
         description = html.escape(str(row["Description"]))
 
-        if win_rate >= 50:
-            wr_colour = "#2ecc71"
-        elif win_rate >= 25:
-            wr_colour = "#f0a500"
-        else:
-            wr_colour = "#e74c3c"
-
-        wr_bar = min(win_rate, 100)
+        delta_text, delta_color, delta_left, delta_width = _format_win_delta(win_delta)
 
         img_url = wiki_relic_image_url(raw_name)
         initials = "".join(w[0] for w in raw_name.split()[:2]).upper()
@@ -275,7 +328,9 @@ def build_relic_grid_html(rows) -> str:
             f'<table class="tt-table">'
             f'<tr><td>Taken</td><td>{picked}</td></tr>'
             f'<tr><td>Wins with relic</td><td>{wins}</td></tr>'
-            f'<tr><td>Win rate</td><td style="color:{wr_colour};font-weight:600">{win_rate:.1f}%</td></tr>'
+            f'<tr><td>Win rate</td><td>{win_rate:.1f}%</td></tr>'
+            f'<tr><td>Baseline</td><td>{baseline:.1f}%</td></tr>'
+            f'<tr><td>Win delta</td><td style="color:{delta_color};font-weight:600">{delta_text}</td></tr>'
             f'</table>'
         ).replace('"', '&quot;')
 
@@ -290,12 +345,18 @@ def build_relic_grid_html(rows) -> str:
             f'    <div class="card-name">{name}</div>'
             f'    <div class="stat-row">'
             f'      <span class="stat-label">Taken</span>'
-            f'      <span class="stat-val">{picked}</span>'
+            f'      <span class="stat-ratio">{picked}</span>'
             f'    </div>'
             f'    <div class="stat-row">'
             f'      <span class="stat-label">Win</span>'
-            f'      <div class="bar-wrap"><div class="bar-fill" style="width:{wr_bar:.1f}%;background:{wr_colour}"></div></div>'
-            f'      <span class="stat-val" style="color:{wr_colour}">{win_rate:.1f}%</span>'
+            f'      <div class="delta-bar-col">'
+            f'        <div class="delta-bar-wrap">'
+            f'          <div class="delta-bar-mid"></div>'
+            f'          <div class="delta-bar-fill" style="left:{delta_left:.1f}%;width:{delta_width:.1f}%;background:{delta_color}"></div>'
+            f'        </div>'
+            f'        <span class="delta-base-label">Base {baseline:.1f}%</span>'
+            f'      </div>'
+            f'      <span class="stat-val-delta" style="color:{delta_color}">{delta_text}</span>'
             f'    </div>'
             f'  </div>'
             f'</div>'
@@ -507,24 +568,17 @@ def build_run_history_table_html(filtered) -> str:
         )
         row_bg = "#1a1a2e" if i % 2 == 0 else "#16162a"
         deck_cards = r.get("deck") or []
-        deck_cards_url = []
-        for name in deck_cards:
-            if name:
-                is_upgraded = name.endswith("+")
-                url_name = name.rstrip("+").lower().replace(" ", "_").replace("-", "_")
-                url_name = re.sub(r'[^a-zA-Z0-9_+]', '', url_name)
-                if url_name in ("strike", "defend"):
-                    url_name += "_" + r.get("character", "").lower()
-                if is_upgraded:
-                    url_name += "_upg"
-                deck_cards_url.append(url_name)
-            else:
-                deck_cards_url.append(name)
-        deck_items_html = "".join(
-            f'<div class="deck-card" data-img="https://cdn.spire-codex.com/cards-full/stable/{url_name}.webp">{html.escape(orig_name)}</div>'
-            for orig_name, url_name in zip(deck_cards, deck_cards_url) 
-            if orig_name
-        )
+        deck_items = []
+        for orig_name in deck_cards:
+            if not orig_name:
+                continue
+            is_upgraded = orig_name.endswith("+")
+            base_name = orig_name.rstrip("+")
+            img_url = html.escape(wiki_image_url(base_name, raw_char, is_upgraded, False), quote=True)
+            deck_items.append(
+                f'<div class="deck-card" data-img="{img_url}">{html.escape(orig_name)}</div>'
+            )
+        deck_items_html = "".join(deck_items)
         rows_html.append(
             f'<tr style="background:{row_bg}">'
             f'  <td style="padding:8px 12px;color:#888;font-size:13px">{dt}</td>'

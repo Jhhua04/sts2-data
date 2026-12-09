@@ -17,8 +17,7 @@ total_solo_runs = 0
 total_mp_runs = 0
 
 # --- Load cards.json ONCE at module load time ---
-with open("cards.json") as f:
-    _cards_json = get_json.get_json("cards.json", "cards", ["id", "name", "description", "color", "cost", "is_x_cost", "type", "rarity"])
+_cards_json = get_json.get_json("cards.json", "cards", ["id", "name", "description", "color", "cost", "is_x_cost", "type", "rarity"])
 
 _CARD_BY_ID = {r["id"]: r for r in _cards_json}
 _SKIP_RARITIES = {"Basic", "Curse", "Quest", "Status", "Token"}
@@ -27,13 +26,11 @@ DESCRIPTION_REGEX = re.compile(r'\[.*?\]')
 def get_card_info(card_name: str):
     card_info = _CARD_BY_ID[card_name.upper().replace(" ", "_")]
     cleaned_description = DESCRIPTION_REGEX.sub('', card_info["description"])
-    if card_info["color"] == "event":
-        card_info["color"] = "colorless"
-    if card_info["is_x_cost"]:
-        card_info["cost"] = "X"
+    color = "colorless" if card_info["color"] == "event" else card_info["color"]
+    cost = "X" if card_info["is_x_cost"] else card_info["cost"]
     return (
-        card_info["color"].title(),
-        card_info["cost"],
+        color.title(),
+        cost,
         card_info["is_x_cost"],
         card_info["type"],
         card_info["rarity"],
@@ -209,6 +206,81 @@ def handle_unknown_choices(point, card_dict: dict, relic_dict: dict):
             handle_relic_choices(point, relic_dict)
 
 
+def _parse_player_id(player_id):
+    try:
+        return int(player_id)
+    except (TypeError, ValueError):
+        return None
+
+
+def process_run_data(data: dict, card_dict: dict, relic_dict: dict, is_multiplayer: bool, player_id=PLAYER_ID) -> bool:
+    """
+    Process a single parsed run dict into the given card_dict and relic_dict.
+    Returns True if the run matched and was counted, False otherwise.
+    """
+    map_data = data.get('map_point_history', [])
+    if not map_data or not map_data[0]:
+        return False
+
+    if data.get('was_abandoned') == True:
+        return False
+
+    run_is_multiplayer = len(map_data[0][0].get('player_stats', [])) > 1
+    if run_is_multiplayer != is_multiplayer:
+        return False
+
+    players = data.get('players', [{}])
+    target_pid = None
+    my_player = None
+    if is_multiplayer:
+        target_pid = _parse_player_id(player_id)
+        if target_pid is None:
+            return False
+        my_player = next((p for p in players if p.get('id') == target_pid), None)
+        if my_player is None:
+            return False
+
+    _handlers = {
+        'ancient': lambda p: handle_ancient_choices(p, card_dict, relic_dict),
+        'monster': lambda p: handle_enemy_card_choices(p, card_dict, relic_dict),
+        'boss': lambda p: (handle_enemy_card_choices(p, card_dict, relic_dict), handle_relic_choices(p, relic_dict)),
+        'shop': lambda p: handle_shop_choices(p, card_dict, relic_dict),
+        'elite': lambda p: handle_elite_choices(p, card_dict, relic_dict),
+        'treasure': lambda p: handle_relic_choices(p, relic_dict),
+        'unknown': lambda p: handle_unknown_choices(p, card_dict, relic_dict),
+    }
+
+    for act in map_data:
+        for point in act:
+            if is_multiplayer:
+                my_stats = next(
+                    (p for p in point.get('player_stats', []) if p.get('player_id') == target_pid),
+                    None
+                )
+                if my_stats is None:
+                    continue  # skip points where we can't find our player
+                point = {**point, 'player_stats': [my_stats]}
+
+            handler = _handlers.get(point.get('map_point_type'))
+            if handler:
+                handler(point)
+
+    if data.get('win') == True:
+        winning_player = [my_player] if is_multiplayer else players[:1]
+        if winning_player:
+            unique_in_deck = set()
+            for c in winning_player[0].get('deck', []):
+                card_id = c.get('id')
+                if card_id and card_id not in unique_in_deck:
+                    unique_in_deck.add(card_id)
+                    card_obj = _ensure_card(card_id, card_dict)
+                    if card_obj:
+                        card_obj.times_won += 1
+            parse_relic_info.record_relic_wins(winning_player, relic_dict)
+
+    return True
+
+
 def _read_file(file_path, card_dict: dict, relic_dict: dict, is_multiplayer: bool, player_id=PLAYER_ID):
     """
     Core file reading logic shared by both singleplayer and multiplayer.
@@ -219,63 +291,12 @@ def _read_file(file_path, card_dict: dict, relic_dict: dict, is_multiplayer: boo
         with open(file_path, 'r', encoding='utf-8') as file:
             data = json.load(file)
 
-        map_data = data.get('map_point_history', [])
-        if not map_data:
-            return
-
-        if data.get('was_abandoned') == True:
-            return
-
-        run_is_multiplayer = len(map_data[0][0].get('player_stats')) > 1
-        if run_is_multiplayer != is_multiplayer:
-            return
-
-        if is_multiplayer:
-            total_mp_runs += 1
-        else:
-            total_solo_runs += 1
-
-        _handlers = {
-            'ancient': lambda p: handle_ancient_choices(p, card_dict, relic_dict),
-            'monster': lambda p: handle_enemy_card_choices(p, card_dict, relic_dict),
-            'boss': lambda p: (handle_enemy_card_choices(p, card_dict, relic_dict), handle_relic_choices(p, relic_dict)),
-            'shop': lambda p: handle_shop_choices(p, card_dict, relic_dict),
-            'elite': lambda p: handle_elite_choices(p, card_dict, relic_dict),
-            'treasure': lambda p: handle_relic_choices(p, relic_dict),
-            'unknown': lambda p: handle_unknown_choices(p, card_dict, relic_dict),
-        }
-
-        for act in map_data:
-            for point in act:
-                if is_multiplayer:
-                    my_stats = next(
-                        (p for p in point.get('player_stats', []) if p.get('player_id') == int(player_id)),
-                        None
-                    )
-                    if my_stats is None:
-                        continue  # skip points where we can't find our player
-                    point = {**point, 'player_stats': [my_stats]}
-
-                handler = _handlers.get(point.get('map_point_type'))
-                if handler:
-                    handler(point)
-
-        if data.get('win') == True:
-            player_data = data.get('players', [{}])
+        counted = process_run_data(data, card_dict, relic_dict, is_multiplayer, player_id)
+        if counted:
             if is_multiplayer:
-                for player in player_data:
-                    if player.get('id') == PLAYER_ID:
-                        player_data = [player]
-                        break
-            unique_in_deck = set()
-            for c in player_data[0].get('deck', []):
-                card_id = c.get('id')
-                if card_id and card_id not in unique_in_deck:
-                    unique_in_deck.add(card_id)
-                    card_obj = _ensure_card(card_id, card_dict)
-                    if card_obj:
-                        card_obj.times_won += 1
-            parse_relic_info.record_relic_wins(player_data, relic_dict)
+                total_mp_runs += 1
+            else:
+                total_solo_runs += 1
 
     except (FileNotFoundError, json.JSONDecodeError, Exception) as e:
         print(f"Error processing {os.path.basename(file_path)}: {e} on line {e.__traceback__.tb_lineno} in {os.path.basename(__file__)}")
