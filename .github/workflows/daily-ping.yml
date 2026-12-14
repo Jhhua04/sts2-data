@@ -1,7 +1,7 @@
 name: Ping Streamlit App Daily
 on:
   schedule:
-    - cron: '0 */8 * * *'
+    - cron: '12 */6 * * *'
   workflow_dispatch:
 
 jobs:
